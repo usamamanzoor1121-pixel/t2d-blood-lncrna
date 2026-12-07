@@ -1,0 +1,246 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "EXT_ID:33015620 AND SRC:MED",
+  "internalQuery": "EXT_ID:33015620 AND SRC:MED",
+  "resultType": "CORE",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "33015620",
+    "source": "MED",
+    "pmid": "33015620",
+    "pmcid": "PMC7518324",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC7518324"
+     ]
+    },
+    "doi": "10.1093/nargab/lqaa078",
+    "title": "<i>ComBat-seq</i>: batch effect adjustment for RNA-seq count data.",
+    "authorString": "Zhang Y, Parmigiani G, Johnson WE.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Zhang Y",
+       "lastName": "Zhang",
+       "firstName": "Yuqing",
+       "initials": "Y",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8519-9463"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Bioinformatics and Clinical Data Science, Gilead Sciences, Inc., 333 Lakeside Dr, Foster City, CA 94404, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Parmigiani G",
+       "lastName": "Parmigiani",
+       "firstName": "Giovanni",
+       "initials": "G",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8783-5961"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Data Sciences, Dana-Farber Cancer Institute, 450 Brookline Ave, Boston, MA 02215, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Johnson WE",
+       "lastName": "Johnson",
+       "firstName": "W Evan",
+       "initials": "WE",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-6247-6595"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Division of Computational Biomedicine, Boston University School of Medicine, 72 East Concord Street, Boston, MA 02118, USA."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-6247-6595"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8519-9463"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8783-5961"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "3",
+     "volume": "2",
+     "journalIssueId": 2992859,
+     "dateOfPublication": "2020 Sep",
+     "monthOfPublication": 9,
+     "yearOfPublication": 2020,
+     "journal": {
+      "medlineAbbreviation": "NAR Genom Bioinform",
+      "title": "NAR genomics and bioinformatics",
+      "essn": "2631-9268",
+      "issn": "2631-9268",
+      "isoabbreviation": "NAR Genom Bioinform",
+      "nlmid": "101756213"
+     },
+     "printPublicationDate": "2020-09-01"
+    },
+    "pubYear": "2020",
+    "pageInfo": "lqaa078",
+    "abstractText": "The benefit of integrating batches of genomic data to increase statistical power is often hindered by batch effects, or unwanted variation in data caused by differences in technical factors across batches. It is therefore critical to effectively address batch effects in genomic data to overcome these challenges. Many existing methods for batch effects adjustment assume the data follow a continuous, bell-shaped Gaussian distribution. However in RNA-seq studies the data are typically skewed, over-dispersed counts, so this assumption is not appropriate and may lead to erroneous results. Negative binomial regression models have been used previously to better capture the properties of counts. We developed a batch correction method, ComBat-seq, using a negative binomial regression model that retains the integer nature of count data in RNA-seq studies, making the batch adjusted data compatible with common differential expression software packages that require integer counts. We show in realistic simulations that the ComBat-seq adjusted data results in better statistical power and control of false positives in differential expression compared to data adjusted by the other available methods. We further demonstrated in a real data example that ComBat-seq successfully removes batch effects and recovers the biological signal in the data.",
+    "affiliation": "Department of Bioinformatics and Clinical Data Science, Gilead Sciences, Inc., 333 Lakeside Dr, Foster City, CA 94404, USA.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print-Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "NIGMS NIH HHS",
+       "acronym": "GM",
+       "grantId": "R01 GM127430",
+       "orderIn": 0
+      },
+      {
+       "agency": "NCI NIH HHS",
+       "acronym": "CA",
+       "grantId": "U01 CA220413",
+       "orderIn": 0
+      },
+      {
+       "agency": "NIGMS NIH HHS",
+       "acronym": "GM",
+       "grantId": "R01 GM083084",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Science Foundation",
+       "grantId": "NSF-DMS 1810829",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "5U01 CA220413-03",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "5R01GM127430-02",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "4P30CA006516-51",
+       "orderIn": 0
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nargab/lqaa078"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC7518324"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC7518324?pdf=render"
+      }
+     ]
+    },
+    "commentCorrectionList": {
+     "commentCorrection": [
+      {
+       "source": "PPR",
+       "id": "PPR108827",
+       "type": "Preprint in",
+       "note": "CrossRef Pre-print loader",
+       "orderIn": 10002
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 1326,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "geo"
+     ]
+    },
+    "dateOfCreation": "2020-10-05",
+    "dateOfRevision": "2020-11-19",
+    "electronicPublicationDate": "2020-09-21",
+    "firstPublicationDate": "2020-09-21",
+    "firstIndexDate": "2020-10-16",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:08.911511+00:00",
+ "_query": "EXT_ID:33015620 AND SRC:MED"
+}

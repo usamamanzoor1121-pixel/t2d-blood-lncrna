@@ -1,0 +1,356 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "TITLE:\"Hobotnica\" AND SRC:MED",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "36204675",
+    "source": "MED",
+    "pmid": "36204675",
+    "pmcid": "PMC9513410",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC9513410"
+     ]
+    },
+    "doi": "10.12688/f1000research.74846.2",
+    "title": "Hobotnica: exploring molecular signature quality.",
+    "authorString": "Stupnikov A, Sizykh A, Budkina A, Favorov A, Afsari B, Wheelan S, Marchionni L, Medvedeva Y.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Stupnikov A",
+       "lastName": "Stupnikov",
+       "firstName": "Alexey",
+       "initials": "A",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7605-410X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Moscow Institute of Physics and Technology, Moscow, Russian Federation."
+         },
+         {
+          "affiliation": "National Medical Research Center for Endocrinology, Moscow, Russian Federation."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Sizykh A",
+       "lastName": "Sizykh",
+       "firstName": "Alexey",
+       "initials": "A",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-4412-3403"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Moscow Institute of Physics and Technology, Moscow, Russian Federation."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Budkina A",
+       "lastName": "Budkina",
+       "firstName": "Anna",
+       "initials": "A",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0009-0006-1135-5896"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Moscow Institute of Physics and Technology, Moscow, Russian Federation."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Favorov A",
+       "lastName": "Favorov",
+       "firstName": "Alexander",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Johns Hopkins University, Baltimore, USA."
+         },
+         {
+          "affiliation": "Vavilov Institute for General Genetics RAS, Moscow, Russian Federation."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Afsari B",
+       "lastName": "Afsari",
+       "firstName": "Bahman",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8717-7199"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Johns Hopkins University, Baltimore, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Wheelan S",
+       "lastName": "Wheelan",
+       "firstName": "Sarah",
+       "initials": "S",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Johns Hopkins University, Baltimore, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Marchionni L",
+       "lastName": "Marchionni",
+       "firstName": "Luigi",
+       "initials": "L",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Weill Cornell Medicine, New York, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Medvedeva Y",
+       "lastName": "Medvedeva",
+       "firstName": "Yulia",
+       "initials": "Y",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Moscow Institute of Physics and Technology, Moscow, Russian Federation."
+         },
+         {
+          "affiliation": "National Medical Research Center for Endocrinology, Moscow, Russian Federation."
+         },
+         {
+          "affiliation": "Center of Biotechnology RAS, Moscow, Russian Federation."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7605-410X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8717-7199"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-4412-3403"
+      },
+      {
+       "type": "ORCID",
+       "value": "0009-0006-1135-5896"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "volume": "10",
+     "journalIssueId": 3106069,
+     "dateOfPublication": "2021 ",
+     "monthOfPublication": 0,
+     "yearOfPublication": 2021,
+     "journal": {
+      "medlineAbbreviation": "F1000Res",
+      "title": "F1000Research",
+      "essn": "2046-1402",
+      "issn": "2046-1402",
+      "nlmid": "101594320",
+      "isoabbreviation": "F1000Res"
+     },
+     "printPublicationDate": "2021-01-01"
+    },
+    "pubYear": "2021",
+    "pageInfo": "1260",
+    "abstractText": "A Molecular Features Set (MFS), is a result of a vast diversity of bioinformatics pipelines. The lack of a \"gold standard\" for most experimental data modalities makes it difficult to provide valid estimation for a particular MFS's quality. Yet, this goal can partially be achieved by analyzing inner-sample Distance Matrices (DM) and their power to distinguish between phenotypes. The quality of a DM can be assessed by summarizing its power to quantify the differences of inner-phenotype and outer-phenotype distances. This estimation of the DM quality can be construed as a measure of the MFS's quality.\u00a0 Here we propose Hobotnica, an approach to estimate MFSs quality by their ability to stratify data, and assign them significance scores, that allow for collating various signatures and comparing their quality for contrasting groups.",
+    "affiliation": "Moscow Institute of Physics and Technology, Moscow, Russian Federation.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic-eCollection",
+    "pubTypeList": {
+     "pubType": [
+      "methods-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "R01DE027809",
+       "orderIn": 0
+      },
+      {
+       "agency": "NIDCR NIH HHS",
+       "acronym": "DE",
+       "grantId": "R01 DE027809",
+       "orderIn": 0
+      },
+      {
+       "agency": "NCI NIH HHS",
+       "acronym": "CA",
+       "grantId": "P30 CA006973",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "P30CA006973",
+       "orderIn": 0
+      },
+      {
+       "agency": "Ministry of Science and Higher Education of the Russian Federation",
+       "grantId": "075-15-2020-899",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Computational Biology"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Phenotype"
+      }
+     ]
+    },
+    "keywordList": {
+     "keyword": [
+      "Differential gene expression",
+      "Rank Statistics",
+      "Molecular Signature",
+      "Distance Matrix",
+      "Gene Signature"
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://f1000research.com/articles/10-1260/pdf"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.12688/f1000research.74846.2"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9513410"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9513410?pdf=render"
+      }
+     ]
+    },
+    "commentCorrectionList": {
+     "commentCorrection": [
+      {
+       "source": "PPR",
+       "id": "PPR532335",
+       "type": "Preprint in",
+       "note": "Link created based on a title-first author match",
+       "orderIn": 10002
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 4,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "geo",
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2022-10-11",
+    "dateOfCreation": "2022-10-10",
+    "dateOfRevision": "2026-09-03",
+    "electronicPublicationDate": "2021-12-08",
+    "firstPublicationDate": "2021-12-08",
+    "firstIndexDate": "2022-10-07",
+    "fullTextReceivedDate": "2025-02-04",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:32.044580+00:00",
+ "_query": "TITLE:\"Hobotnica\" AND SRC:MED"
+}
