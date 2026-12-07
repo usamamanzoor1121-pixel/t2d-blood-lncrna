@@ -1,9 +1,0 @@
-cohort,tissue_as_reported,n_T2D,n_Control,n_total,n_de_methods,role,note,group_sizes_from
-GSE181143,whole blood,55,75,130,4,primary,,per_sample_covariates.csv
-GSE221521,Blood,74,50,124,4,primary,,per_sample_covariates.csv
-GSE114192,whole blood,52,36,88,4,primary,,per_sample_covariates.csv
-GSE184050,peripheral blood,25,33,58,2,primary,GEO tissue field reads 'peripheral blood'; whole-blood status not established,per_sample_covariates.csv
-GSE153315,Whole Blood,20,10,30,4,primary,,per_sample_covariates.csv
-GSE280402,whole blood,8,8,16,4,primary,sample titles not joinable to count-matrix columns; no covariates attachable,Stage 6 report
-GSE154881,Blood,5,5,10,4,primary,,per_sample_covariates.csv
-GSE185011,Peripheral blood mononuclear cells,5,5,10,2,"PBMC - sensitivity only, never pooled","peripheral blood mononuclear cells, not whole blood",per_sample_covariates.csv
