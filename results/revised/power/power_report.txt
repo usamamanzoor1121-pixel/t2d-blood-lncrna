@@ -1,0 +1,82 @@
+================================================================================================================
+MDE SOLVER VALIDATION
+================================================================================================================
+  max relative difference vs statsmodels at nominal alpha: 1.7961% (across finite statsmodels answers)
+
+================================================================================================================
+MINIMUM DETECTABLE EFFECT SIZE PER COHORT
+================================================================================================================
+genome-wide alpha used: 0.05 / 39,541 = 1.265e-06
+MDE is the smallest true effect detectable with the stated power, given the
+cohort's ACTUAL group sizes and its OWN measured per-gene within-group SD.
+
+   cohort  n_case  n_ctrl  sd_median  mde_d_nominal_80  mde_log2fc_nominal_80  mde_foldchange_nominal_80  mde_d_genomewide_80  mde_log2fc_genomewide_80  mde_foldchange_genomewide_80
+GSE221521      74      50      0.834             0.517                  0.431                      1.348                1.088                     0.907                         1.876
+GSE280402       8       8      0.922             1.506                  1.389                      2.618                4.461                     4.113                        17.299
+GSE154881       5       5      0.923             2.021                  1.866                      3.645                8.694                     8.028                       261.081
+GSE153315      20      10      1.823             1.124                  2.049                      4.139                2.708                     4.936                        30.609
+GSE185011       5       5      0.312             2.021                  0.630                      1.548                8.694                     2.712                         6.554
+GSE184050      25      33      0.555             0.756                  0.419                      1.337                1.664                     0.923                         1.897
+GSE181143      55      75      0.976             0.501                  0.489                      1.403                1.053                     1.027                         2.038
+GSE114192      52      36      0.812             0.614                  0.499                      1.413                1.314                     1.067                         2.095
+
+Same, at 90% power:
+   cohort  mde_d_nominal_90  mde_foldchange_nominal_90  mde_d_genomewide_90  mde_foldchange_genomewide_90
+GSE221521             0.598                      1.413                1.169                         1.966
+GSE280402             1.745                      3.049                4.700                        20.146
+GSE154881             2.342                      4.477                9.016                       320.679
+GSE153315             1.302                      5.178                2.885                        38.296
+GSE185011             2.342                      1.659                9.016                         7.026
+GSE184050             0.875                      1.400                1.783                         1.985
+GSE181143             0.580                      1.480                1.132                         2.150
+GSE114192             0.711                      1.492                1.410                         2.212
+
+================================================================================================================
+SENSITIVITY: MDE vs SAMPLE SIZE  (balanced groups, typical SD = 0.878 log2 units)
+================================================================================================================
+        MDE fold-change @80% power, genomewide alpha  MDE fold-change @80% power, nominal alpha
+n_case                                                                                         
+5                                             198.36                                       3.42
+8                                              15.10                                       2.50
+10                                              8.75                                       2.24
+20                                              3.56                                       1.74
+25                                              3.00                                       1.64
+50                                              2.08                                       1.41
+74                                              1.80                                       1.33
+100                                             1.65                                       1.27
+200                                             1.42                                       1.19
+400                                             1.28                                       1.13
+
+================================================================================================================
+APPROXIMATE POWER OF THE STOUFFER META-ANALYSIS (weights = sqrt(n), as published)
+================================================================================================================
+alpha_label    genomewide  nominal  equivalent_fold_change
+true_cohens_d                                             
+0.2                 0.003    0.565                   1.129
+0.3                 0.048    0.890                   1.200
+0.5                 0.678    1.000                   1.356
+0.8                 1.000    1.000                   1.627
+1.0                 1.000    1.000                   1.838
+1.5                 1.000    1.000                   2.491
+
+Dependence on the largest cohorts (review item 14):
+ true_cohens_d     cohort_set  k_cohorts  expected_meta_z  approx_power
+         0.500  all_8_cohorts          8            5.308         0.678
+         0.500  the_3_largest          3            4.551         0.384
+         0.500 the_3_smallest          3            1.500         0.000
+         0.800  all_8_cohorts          8            8.493         1.000
+         0.800  the_3_largest          3            7.281         0.993
+         0.800 the_3_smallest          3            2.400         0.007
+
+================================================================================================================
+WHAT THIS LICENSES, AND WHAT IT DOES NOT
+================================================================================================================
+These numbers are a DESIGN PROPERTY of the cohort set, computed before any
+reference to the observed results, exactly as Phase 0.4 requires. They
+establish an upper bound on what the analysis could have detected. They do
+NOT constitute evidence that no effect exists: a non-significant result for a
+gene whose MDE exceeds any plausible T2D effect is uninformative about that
+gene, not evidence against it. Conversely, where the meta-analysis had good
+power for an effect size and still found nothing, the null is informative for
+effects of at least that magnitude - which is the honest form of the
+manuscript's claim.

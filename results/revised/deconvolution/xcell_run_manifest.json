@@ -1,0 +1,10 @@
+{
+  "GSE221521": {"n_samples": 124, "n_genes_in": 59471, "n_scores": 67, "seconds": 14.7},
+  "GSE280402": {"n_samples": 16, "n_genes_in": 61471, "n_scores": 67, "seconds": 2.1},
+  "GSE154881": {"n_samples": 10, "n_genes_in": 59431, "n_scores": 67, "seconds": 1.3},
+  "GSE153315": {"n_samples": 30, "n_genes_in": 55763, "n_scores": 67, "seconds": 4.1},
+  "GSE185011": {"n_samples": 10, "n_genes_in": 39896, "n_scores": 67, "seconds": 1.5},
+  "GSE184050": {"n_samples": 58, "n_genes_in": 24737, "n_scores": 67, "seconds": 9.5},
+  "GSE181143": {"n_samples": 130, "n_genes_in": 38633, "n_scores": 67, "seconds": 14.8},
+  "GSE114192": {"n_samples": 88, "n_genes_in": 62786, "n_scores": 67, "seconds": 12.1}
+}

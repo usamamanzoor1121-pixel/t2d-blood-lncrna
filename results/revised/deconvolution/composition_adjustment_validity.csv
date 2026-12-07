@@ -1,0 +1,9 @@
+cohort,n_samples,n_celltypes_used,pcs_for_adjustment,residual_df,max_abs_r_pc_vs_condition,r2_condition_explained_by_pcs,pc1_variance_explained,adjustment_recommended,reasons,tissue_note
+GSE114192,88,58,2,84,0.23321055879575617,0.08612300171382603,0.18387599237910193,True,passes all checks,whole blood
+GSE153315,30,63,2,26,0.19483721993748987,0.038239818779352786,0.28670280460123404,True,passes all checks,whole blood
+GSE154881,10,50,2,6,0.6621701369032159,0.669116474062799,0.48530240772699845,False,n=10 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split,whole blood
+GSE181143,130,64,2,126,0.19283383758996983,0.04725245875128192,0.22314315107607802,True,passes all checks,whole blood
+GSE184050,58,59,2,54,0.15252353656192807,0.02446615694533283,0.18496255132401182,True,passes all checks,whole blood
+GSE185011,10,53,2,6,0.4822493828680237,0.36288791783785723,0.2877045863023867,False,"n=10 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split | PBMC preparation: granulocyte scores are not interpretable, so composition PCs mean something different here than in the whole-blood cohorts (reported, not used to veto on its own)",PBMC (mononuclear only; granulocyte scores are not interpretable)
+GSE221521,124,60,2,120,0.18685346949610873,0.03851346866060956,0.19660557669061973,True,passes all checks,whole blood
+GSE280402,16,57,2,12,0.3580826573356294,0.23496595880337456,0.22794658707658966,False,n=16 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split,whole blood

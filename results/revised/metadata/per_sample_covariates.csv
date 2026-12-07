@@ -1,0 +1,451 @@
+sample_id,cohort,diagnosis,age,sex,bmi,hba1c,tissue,timepoint,site,group,donor_id,gsm,title
+RNA1,GSE221521,T2D,,,,,Blood,,,,,GSM6881210,"leukocytes, DM group RNA1"
+RNA104,GSE221521,T2D,,,,,Blood,,,,,GSM6881212,"leukocytes, DM group RNA104"
+RNA108,GSE221521,T2D,,,,,Blood,,,,,GSM6881213,"leukocytes, DM group RNA108"
+RNA109,GSE221521,Control,,,,,Blood,,,,,GSM6881214,"leukocytes, Control group RNA109"
+RNA110,GSE221521,T2D,,,,,Blood,,,,,GSM6881216,"leukocytes, DM group RNA110"
+RNA114,GSE221521,T2D,,,,,Blood,,,,,GSM6881217,"leukocytes, DM group RNA114"
+RNA115,GSE221521,T2D,,,,,Blood,,,,,GSM6881218,"leukocytes, DM group RNA115"
+RNA117,GSE221521,Control,,,,,Blood,,,,,GSM6881221,"leukocytes, Control group RNA117"
+RNA124,GSE221521,Control,,,,,Blood,,,,,GSM6881222,"leukocytes, Control group RNA124"
+RNA126,GSE221521,T2D,,,,,Blood,,,,,GSM6881223,"leukocytes, DM group RNA126"
+RNA132,GSE221521,T2D,,,,,Blood,,,,,GSM6881224,"leukocytes, DM group RNA132"
+RNA133,GSE221521,Control,,,,,Blood,,,,,GSM6881225,"leukocytes, Control group RNA133"
+RNA145,GSE221521,T2D,,,,,Blood,,,,,GSM6881228,"leukocytes, DM group RNA145"
+RNA151,GSE221521,T2D,,,,,Blood,,,,,GSM6881230,"leukocytes, DM group RNA151"
+RNA152,GSE221521,T2D,,,,,Blood,,,,,GSM6881231,"leukocytes, DM group RNA152"
+RNA160,GSE221521,Control,,,,,Blood,,,,,GSM6881234,"leukocytes, Control group RNA160"
+RNA165,GSE221521,T2D,,,,,Blood,,,,,GSM6881235,"leukocytes, DM group RNA165"
+RNA167,GSE221521,Control,,,,,Blood,,,,,GSM6881236,"leukocytes, Control group RNA167"
+RNA179,GSE221521,T2D,,,,,Blood,,,,,GSM6881238,"leukocytes, DM group RNA179"
+RNA2,GSE221521,T2D,,,,,Blood,,,,,GSM6881242,"leukocytes, DM group RNA2"
+RNA205,GSE221521,T2D,,,,,Blood,,,,,GSM6881245,"leukocytes, DM group RNA205"
+RNA209,GSE221521,T2D,,,,,Blood,,,,,GSM6881246,"leukocytes, DM group RNA209"
+RNA213,GSE221521,T2D,,,,,Blood,,,,,GSM6881247,"leukocytes, DM group RNA213"
+RNA218,GSE221521,Control,,,,,Blood,,,,,GSM6881248,"leukocytes, Control group RNA218"
+RNA219,GSE221521,T2D,,,,,Blood,,,,,GSM6881249,"leukocytes, DM group RNA219"
+RNA220,GSE221521,Control,,,,,Blood,,,,,GSM6881250,"leukocytes, Control group RNA220"
+RNA224,GSE221521,Control,,,,,Blood,,,,,GSM6881252,"leukocytes, Control group RNA224"
+RNA242,GSE221521,Control,,,,,Blood,,,,,GSM6881254,"leukocytes, Control group RNA242"
+RNA252,GSE221521,Control,,,,,Blood,,,,,GSM6881256,"leukocytes, Control group RNA252"
+RNA257,GSE221521,Control,,,,,Blood,,,,,GSM6881259,"leukocytes, Control group RNA257"
+RNA259,GSE221521,Control,,,,,Blood,,,,,GSM6881260,"leukocytes, Control group RNA259"
+RNA26,GSE221521,T2D,,,,,Blood,,,,,GSM6881261,"leukocytes, DM group RNA26"
+RNA267,GSE221521,Control,,,,,Blood,,,,,GSM6881262,"leukocytes, Control group RNA267"
+RNA275,GSE221521,Control,,,,,Blood,,,,,GSM6881264,"leukocytes, Control group RNA275"
+RNA277,GSE221521,T2D,,,,,Blood,,,,,GSM6881265,"leukocytes, DM group RNA277"
+RNA278,GSE221521,Control,,,,,Blood,,,,,GSM6881266,"leukocytes, Control group RNA278"
+RNA288,GSE221521,T2D,,,,,Blood,,,,,GSM6881267,"leukocytes, DM group RNA288"
+RNA29,GSE221521,T2D,,,,,Blood,,,,,GSM6881268,"leukocytes, DM group RNA29"
+RNA292,GSE221521,Control,,,,,Blood,,,,,GSM6881269,"leukocytes, Control group RNA292"
+RNA295,GSE221521,T2D,,,,,Blood,,,,,GSM6881271,"leukocytes, DM group RNA295"
+RNA298,GSE221521,Control,,,,,Blood,,,,,GSM6881272,"leukocytes, Control group RNA298"
+RNA3,GSE221521,T2D,,,,,Blood,,,,,GSM6881273,"leukocytes, DM group RNA3"
+RNA302,GSE221521,T2D,,,,,Blood,,,,,GSM6881274,"leukocytes, DM group RNA302"
+RNA310,GSE221521,Control,,,,,Blood,,,,,GSM6881278,"leukocytes, Control group RNA310"
+RNA315,GSE221521,Control,,,,,Blood,,,,,GSM6881280,"leukocytes, Control group RNA315"
+RNA318,GSE221521,Control,,,,,Blood,,,,,GSM6881282,"leukocytes, Control group RNA318"
+RNA319,GSE221521,T2D,,,,,Blood,,,,,GSM6881283,"leukocytes, DM group RNA319"
+RNA325,GSE221521,Control,,,,,Blood,,,,,GSM6881285,"leukocytes, Control group RNA325"
+RNA328,GSE221521,T2D,,,,,Blood,,,,,GSM6881286,"leukocytes, DM group RNA328"
+RNA330,GSE221521,Control,,,,,Blood,,,,,GSM6881287,"leukocytes, Control group RNA330"
+RNA331,GSE221521,T2D,,,,,Blood,,,,,GSM6881289,"leukocytes, DM group RNA331"
+RNA334,GSE221521,T2D,,,,,Blood,,,,,GSM6881290,"leukocytes, DM group RNA334"
+RNA336,GSE221521,T2D,,,,,Blood,,,,,GSM6881292,"leukocytes, DM group RNA336"
+RNA338,GSE221521,Control,,,,,Blood,,,,,GSM6881293,"leukocytes, Control group RNA338"
+RNA339,GSE221521,Control,,,,,Blood,,,,,GSM6881295,"leukocytes, Control group RNA339"
+RNA345,GSE221521,Control,,,,,Blood,,,,,GSM6881296,"leukocytes, Control group RNA345"
+RNA35,GSE221521,T2D,,,,,Blood,,,,,GSM6881297,"leukocytes, DM group RNA35"
+RNA358,GSE221521,T2D,,,,,Blood,,,,,GSM6881298,"leukocytes, DM group RNA358"
+RNA364,GSE221521,Control,,,,,Blood,,,,,GSM6881299,"leukocytes, Control group RNA364"
+RNA365,GSE221521,T2D,,,,,Blood,,,,,GSM6881301,"leukocytes, DM group RNA365"
+RNA368,GSE221521,T2D,,,,,Blood,,,,,GSM6881302,"leukocytes, DM group RNA368"
+RNA37,GSE221521,T2D,,,,,Blood,,,,,GSM6881303,"leukocytes, DM group RNA37"
+RNA38,GSE221521,T2D,,,,,Blood,,,,,GSM6881305,"leukocytes, DM group RNA38"
+RNA383,GSE221521,T2D,,,,,Blood,,,,,GSM6881307,"leukocytes, DM group RNA383"
+RNA386,GSE221521,T2D,,,,,Blood,,,,,GSM6881309,"leukocytes, DM group RNA386"
+RNA392,GSE221521,T2D,,,,,Blood,,,,,GSM6881311,"leukocytes, DM group RNA392"
+RNA396,GSE221521,Control,,,,,Blood,,,,,GSM6881313,"leukocytes, Control group RNA396"
+RNA400,GSE221521,Control,,,,,Blood,,,,,GSM6881314,"leukocytes, Control group RNA400"
+RNA409,GSE221521,T2D,,,,,Blood,,,,,GSM6881315,"leukocytes, DM group RNA409"
+RNA41,GSE221521,T2D,,,,,Blood,,,,,GSM6881316,"leukocytes, DM group RNA41"
+RNA418,GSE221521,T2D,,,,,Blood,,,,,GSM6881317,"leukocytes, DM group RNA418"
+RNA419,GSE221521,Control,,,,,Blood,,,,,GSM6881318,"leukocytes, Control group RNA419"
+RNA425,GSE221521,Control,,,,,Blood,,,,,GSM6881320,"leukocytes, Control group RNA425"
+RNA437,GSE221521,Control,,,,,Blood,,,,,GSM6881322,"leukocytes, Control group RNA437"
+RNA441,GSE221521,Control,,,,,Blood,,,,,GSM6881324,"leukocytes, Control group RNA441"
+RNA442,GSE221521,T2D,,,,,Blood,,,,,GSM6881326,"leukocytes, DM group RNA442"
+RNA449,GSE221521,Control,,,,,Blood,,,,,GSM6881327,"leukocytes, Control group RNA449"
+RNA454,GSE221521,T2D,,,,,Blood,,,,,GSM6881328,"leukocytes, DM group RNA454"
+RNA455,GSE221521,Control,,,,,Blood,,,,,GSM6881329,"leukocytes, Control group RNA455"
+RNA456,GSE221521,Control,,,,,Blood,,,,,GSM6881331,"leukocytes, Control group RNA456"
+RNA457,GSE221521,T2D,,,,,Blood,,,,,GSM6881332,"leukocytes, DM group RNA457"
+RNA466,GSE221521,T2D,,,,,Blood,,,,,GSM6881333,"leukocytes, DM group RNA466"
+RNA469,GSE221521,Control,,,,,Blood,,,,,GSM6881334,"leukocytes, Control group RNA469"
+RNA47,GSE221521,Control,,,,,Blood,,,,,GSM6881335,"leukocytes, Control group RNA47"
+RNA471,GSE221521,T2D,,,,,Blood,,,,,GSM6881336,"leukocytes, DM group RNA471"
+RNA476,GSE221521,T2D,,,,,Blood,,,,,GSM6881338,"leukocytes, DM group RNA476"
+RNA479,GSE221521,Control,,,,,Blood,,,,,GSM6881339,"leukocytes, Control group RNA479"
+RNA48,GSE221521,Control,,,,,Blood,,,,,GSM6881340,"leukocytes, Control group RNA48"
+RNA482,GSE221521,Control,,,,,Blood,,,,,GSM6881341,"leukocytes, Control group RNA482"
+RNA483,GSE221521,T2D,,,,,Blood,,,,,GSM6881342,"leukocytes, DM group RNA483"
+RNA484,GSE221521,Control,,,,,Blood,,,,,GSM6881344,"leukocytes, Control group RNA484"
+RNA488,GSE221521,T2D,,,,,Blood,,,,,GSM6881345,"leukocytes, DM group RNA488"
+RNA49,GSE221521,Control,,,,,Blood,,,,,GSM6881346,"leukocytes, Control group RNA49"
+RNA499,GSE221521,T2D,,,,,Blood,,,,,GSM6881347,"leukocytes, DM group RNA499"
+RNA500,GSE221521,Control,,,,,Blood,,,,,GSM6881350,"leukocytes, Control group RNA500"
+RNA504,GSE221521,T2D,,,,,Blood,,,,,GSM6881351,"leukocytes, DM group RNA504"
+RNA505,GSE221521,Control,,,,,Blood,,,,,GSM6881352,"leukocytes, Control group RNA505"
+RNA51,GSE221521,Control,,,,,Blood,,,,,GSM6881353,"leukocytes, Control group RNA51"
+RNA511,GSE221521,Control,,,,,Blood,,,,,GSM6881354,"leukocytes, Control group RNA511"
+RNA516,GSE221521,Control,,,,,Blood,,,,,GSM6881356,"leukocytes, Control group RNA516"
+RNA519,GSE221521,T2D,,,,,Blood,,,,,GSM6881357,"leukocytes, DM group RNA519"
+RNA52,GSE221521,T2D,,,,,Blood,,,,,GSM6881358,"leukocytes, DM group RNA52"
+RNA521,GSE221521,T2D,,,,,Blood,,,,,GSM6881359,"leukocytes, DM group RNA521"
+RNA528,GSE221521,T2D,,,,,Blood,,,,,GSM6881360,"leukocytes, DM group RNA528"
+RNA53,GSE221521,T2D,,,,,Blood,,,,,GSM6881362,"leukocytes, DM group RNA53"
+RNA57,GSE221521,Control,,,,,Blood,,,,,GSM6881364,"leukocytes, Control group RNA57"
+RNA58,GSE221521,T2D,,,,,Blood,,,,,GSM6881365,"leukocytes, DM group RNA58"
+RNA6,GSE221521,T2D,,,,,Blood,,,,,GSM6881366,"leukocytes, DM group RNA6"
+RNA60,GSE221521,T2D,,,,,Blood,,,,,GSM6881367,"leukocytes, DM group RNA60"
+RNA62,GSE221521,T2D,,,,,Blood,,,,,GSM6881369,"leukocytes, DM group RNA62"
+RNA63,GSE221521,T2D,,,,,Blood,,,,,GSM6881370,"leukocytes, DM group RNA63"
+RNA64,GSE221521,T2D,,,,,Blood,,,,,GSM6881371,"leukocytes, DM group RNA64"
+RNA66,GSE221521,T2D,,,,,Blood,,,,,GSM6881372,"leukocytes, DM group RNA66"
+RNA67,GSE221521,T2D,,,,,Blood,,,,,GSM6881373,"leukocytes, DM group RNA67"
+RNA69,GSE221521,T2D,,,,,Blood,,,,,GSM6881375,"leukocytes, DM group RNA69"
+RNA7,GSE221521,T2D,,,,,Blood,,,,,GSM6881376,"leukocytes, DM group RNA7"
+RNA72,GSE221521,T2D,,,,,Blood,,,,,GSM6881377,"leukocytes, DM group RNA72"
+RNA74,GSE221521,T2D,,,,,Blood,,,,,GSM6881378,"leukocytes, DM group RNA74"
+RNA75,GSE221521,T2D,,,,,Blood,,,,,GSM6881379,"leukocytes, DM group RNA75"
+RNA87,GSE221521,T2D,,,,,Blood,,,,,GSM6881383,"leukocytes, DM group RNA87"
+RNA89,GSE221521,T2D,,,,,Blood,,,,,GSM6881384,"leukocytes, DM group RNA89"
+RNA90,GSE221521,Control,,,,,Blood,,,,,GSM6881385,"leukocytes, Control group RNA90"
+RNA95,GSE221521,T2D,,,,,Blood,,,,,GSM6881388,"leukocytes, DM group RNA95"
+RNA97,GSE221521,T2D,,,,,Blood,,,,,GSM6881389,"leukocytes, DM group RNA97"
+T2D_1,GSE154881,T2D,54.0,,,,Blood,,,,,GSM4681811,T2D_1
+T2D_2,GSE154881,T2D,48.0,,,,Blood,,,,,GSM4681812,T2D_2
+T2D_3,GSE154881,T2D,65.0,,,,Blood,,,,,GSM4681813,T2D_3
+T2D_4,GSE154881,T2D,68.0,,,,Blood,,,,,GSM4681814,T2D_4
+T2D_5,GSE154881,T2D,47.0,,,,Blood,,,,,GSM4681815,T2D_5
+HV_1,GSE154881,Control,28.0,,,,Blood,,,,,GSM4681806,HV_1
+HV_2,GSE154881,Control,35.0,,,,Blood,,,,,GSM4681807,HV_2
+HV_3,GSE154881,Control,49.0,,,,Blood,,,,,GSM4681808,HV_3
+HV_4,GSE154881,Control,62.0,,,,Blood,,,,,GSM4681809,HV_4
+HV_5,GSE154881,Control,57.0,,,,Blood,,,,,GSM4681810,HV_5
+s1,GSE153315,T2D,44.0,male,,,Whole Blood,,,non-responder_T2D,,GSM4640257,S1
+s2,GSE153315,T2D,37.0,male,,,Whole Blood,,,responder_T2D,,GSM4640258,S2
+s3,GSE153315,T2D,60.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640259,S3
+s4,GSE153315,T2D,56.0,female,,,Whole Blood,,,responder_T2D,,GSM4640260,S4
+s5,GSE153315,T2D,55.0,female,,,Whole Blood,,,responder_T2D,,GSM4640261,S5
+s6,GSE153315,T2D,60.0,female,,,Whole Blood,,,responder_T2D,,GSM4640262,S6
+s7,GSE153315,T2D,59.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640263,S7
+s8,GSE153315,T2D,61.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640264,S8
+s9,GSE153315,T2D,66.0,male,,,Whole Blood,,,non-responder_T2D,,GSM4640265,S9
+s10,GSE153315,T2D,49.0,female,,,Whole Blood,,,responder_T2D,,GSM4640266,S10
+s11,GSE153315,T2D,63.0,female,,,Whole Blood,,,responder_T2D,,GSM4640267,S11
+s12,GSE153315,T2D,47.0,male,,,Whole Blood,,,non-responder_T2D,,GSM4640268,S12
+s13,GSE153315,T2D,55.0,male,,,Whole Blood,,,non-responder_T2D,,GSM4640269,S13
+s14,GSE153315,T2D,37.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640270,S14
+s15,GSE153315,T2D,29.0,male,,,Whole Blood,,,responder_T2D,,GSM4640271,S15
+s16,GSE153315,T2D,55.0,male,,,Whole Blood,,,responder_T2D,,GSM4640272,S16
+s17,GSE153315,T2D,35.0,female,,,Whole Blood,,,responder_T2D,,GSM4640273,S17
+s18,GSE153315,T2D,52.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640274,S18
+s19,GSE153315,T2D,60.0,female,,,Whole Blood,,,responder_T2D,,GSM4640275,S19
+s20,GSE153315,T2D,55.0,female,,,Whole Blood,,,non-responder_T2D,,GSM4640276,S20
+s21,GSE153315,Control,35.0,female,,,Whole Blood,,,control,,GSM4640277,S21
+s22,GSE153315,Control,51.0,female,,,Whole Blood,,,control,,GSM4640278,S22
+s23,GSE153315,Control,33.0,male,,,Whole Blood,,,control,,GSM4640279,S23
+s24,GSE153315,Control,47.0,male,,,Whole Blood,,,control,,GSM4640280,S24
+s25,GSE153315,Control,29.0,female,,,Whole Blood,,,control,,GSM4640281,S25
+s26,GSE153315,Control,37.0,female,,,Whole Blood,,,control,,GSM4640282,S26
+s27,GSE153315,Control,52.0,male,,,Whole Blood,,,control,,GSM4640283,S27
+s28,GSE153315,Control,50.0,male,,,Whole Blood,,,control,,GSM4640284,S28
+s29,GSE153315,Control,61.0,male,,,Whole Blood,,,control,,GSM4640285,S29
+s30,GSE153315,Control,43.0,male,,,Whole Blood,,,control,,GSM4640286,S30
+HC1,GSE185011,Control,61.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603427,Peripheral blood_HC_rep1
+HC2,GSE185011,Control,49.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603428,Peripheral blood_HC_rep2
+HC3,GSE185011,Control,55.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603429,Peripheral blood_HC_rep3
+HC4,GSE185011,Control,69.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603430,Peripheral blood_HC_rep4
+HC5,GSE185011,Control,47.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603431,Peripheral blood_HC_rep5
+T2DM1,GSE185011,T2D,61.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603432,Peripheral blood_T2DM_rep1
+T2DM2,GSE185011,T2D,54.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603433,Peripheral blood_T2DM_rep2
+T2DM3,GSE185011,T2D,56.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603434,Peripheral blood_T2DM_rep3
+T2DM4,GSE185011,T2D,59.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603435,Peripheral blood_T2DM_rep4
+T2DM5,GSE185011,T2D,64.0,,,,Peripheral blood mononuclear cells,,,,,GSM5603436,Peripheral blood_T2DM_rep5
+case_sample_1,GSE184050,T2D,64.0,female,,,peripheral blood,baseline,,,,GSM5576716,T2D case sample 1
+case_sample_2,GSE184050,T2D,47.0,female,,,peripheral blood,baseline,,,,GSM5576717,T2D case sample 2
+case_sample_3,GSE184050,T2D,67.0,male,,,peripheral blood,baseline,,,,GSM5576718,T2D case sample 3
+case_sample_4,GSE184050,T2D,52.0,female,,,peripheral blood,baseline,,,,GSM5576719,T2D case sample 4
+case_sample_5,GSE184050,T2D,61.0,female,,,peripheral blood,baseline,,,,GSM5576720,T2D case sample 5
+case_sample_6,GSE184050,T2D,54.0,female,,,peripheral blood,baseline,,,,GSM5576721,T2D case sample 6
+case_sample_7,GSE184050,T2D,48.0,male,,,peripheral blood,baseline,,,,GSM5576722,T2D case sample 7
+case_sample_8,GSE184050,T2D,62.0,female,,,peripheral blood,baseline,,,,GSM5576723,T2D case sample 8
+case_sample_9,GSE184050,T2D,30.0,female,,,peripheral blood,baseline,,,,GSM5576724,T2D case sample 9
+case_sample_10,GSE184050,T2D,64.0,female,,,peripheral blood,baseline,,,,GSM5576725,T2D case sample 10
+case_sample_11,GSE184050,T2D,64.0,male,,,peripheral blood,baseline,,,,GSM5576726,T2D case sample 11
+case_sample_12,GSE184050,T2D,45.0,male,,,peripheral blood,baseline,,,,GSM5576727,T2D case sample 12
+case_sample_13,GSE184050,T2D,48.0,female,,,peripheral blood,baseline,,,,GSM5576728,T2D case sample 13
+case_sample_14,GSE184050,T2D,67.0,female,,,peripheral blood,baseline,,,,GSM5576729,T2D case sample 14
+case_sample_15,GSE184050,T2D,55.0,female,,,peripheral blood,baseline,,,,GSM5576730,T2D case sample 15
+case_sample_16,GSE184050,T2D,41.0,female,,,peripheral blood,baseline,,,,GSM5576731,T2D case sample 16
+case_sample_17,GSE184050,T2D,59.0,male,,,peripheral blood,baseline,,,,GSM5576732,T2D case sample 17
+case_sample_18,GSE184050,T2D,28.0,female,,,peripheral blood,baseline,,,,GSM5576733,T2D case sample 18
+case_sample_19,GSE184050,T2D,51.0,female,,,peripheral blood,baseline,,,,GSM5576734,T2D case sample 19
+case_sample_20,GSE184050,T2D,52.0,female,,,peripheral blood,baseline,,,,GSM5576735,T2D case sample 20
+case_sample_21,GSE184050,T2D,52.0,female,,,peripheral blood,baseline,,,,GSM5576736,T2D case sample 21
+case_sample_22,GSE184050,T2D,65.0,female,,,peripheral blood,baseline,,,,GSM5576737,T2D case sample 22
+case_sample_23,GSE184050,T2D,33.0,female,,,peripheral blood,baseline,,,,GSM5576738,T2D case sample 23
+case_sample_24,GSE184050,T2D,68.0,female,,,peripheral blood,baseline,,,,GSM5576739,T2D case sample 24
+case_sample_25,GSE184050,T2D,34.0,female,,,peripheral blood,baseline,,,,GSM5576740,T2D case sample 25
+control_sample_1,GSE184050,Control,56.0,female,,,peripheral blood,baseline,,,,GSM5576766,Healthy control sample 1
+control_sample_2,GSE184050,Control,57.0,female,,,peripheral blood,baseline,,,,GSM5576767,Healthy control sample 2
+control_sample_3,GSE184050,Control,58.0,female,,,peripheral blood,baseline,,,,GSM5576768,Healthy control sample 3
+control_sample_4,GSE184050,Control,56.0,female,,,peripheral blood,baseline,,,,GSM5576769,Healthy control sample 4
+control_sample_5,GSE184050,Control,63.0,female,,,peripheral blood,baseline,,,,GSM5576770,Healthy control sample 5
+control_sample_6,GSE184050,Control,50.0,female,,,peripheral blood,baseline,,,,GSM5576771,Healthy control sample 6
+control_sample_7,GSE184050,Control,40.0,female,,,peripheral blood,baseline,,,,GSM5576772,Healthy control sample 7
+control_sample_8,GSE184050,Control,48.0,female,,,peripheral blood,baseline,,,,GSM5576773,Healthy control sample 8
+control_sample_9,GSE184050,Control,61.0,female,,,peripheral blood,baseline,,,,GSM5576774,Healthy control sample 9
+control_sample_10,GSE184050,Control,43.0,female,,,peripheral blood,baseline,,,,GSM5576775,Healthy control sample 10
+control_sample_11,GSE184050,Control,45.0,female,,,peripheral blood,baseline,,,,GSM5576776,Healthy control sample 11
+control_sample_12,GSE184050,Control,40.0,female,,,peripheral blood,baseline,,,,GSM5576777,Healthy control sample 12
+control_sample_13,GSE184050,Control,62.0,male,,,peripheral blood,baseline,,,,GSM5576778,Healthy control sample 13
+control_sample_14,GSE184050,Control,30.0,female,,,peripheral blood,baseline,,,,GSM5576779,Healthy control sample 14
+control_sample_15,GSE184050,Control,77.0,male,,,peripheral blood,baseline,,,,GSM5576780,Healthy control sample 15
+control_sample_16,GSE184050,Control,58.0,female,,,peripheral blood,baseline,,,,GSM5576781,Healthy control sample 16
+control_sample_17,GSE184050,Control,65.0,female,,,peripheral blood,baseline,,,,GSM5576782,Healthy control sample 17
+control_sample_18,GSE184050,Control,44.0,female,,,peripheral blood,baseline,,,,GSM5576783,Healthy control sample 18
+control_sample_19,GSE184050,Control,43.0,female,,,peripheral blood,baseline,,,,GSM5576784,Healthy control sample 19
+control_sample_20,GSE184050,Control,83.0,male,,,peripheral blood,baseline,,,,GSM5576785,Healthy control sample 20
+control_sample_21,GSE184050,Control,40.0,male,,,peripheral blood,baseline,,,,GSM5576786,Healthy control sample 21
+control_sample_22,GSE184050,Control,40.0,male,,,peripheral blood,baseline,,,,GSM5576787,Healthy control sample 22
+control_sample_23,GSE184050,Control,46.0,female,,,peripheral blood,baseline,,,,GSM5576788,Healthy control sample 23
+control_sample_24,GSE184050,Control,60.0,female,,,peripheral blood,baseline,,,,GSM5576789,Healthy control sample 24
+control_sample_25,GSE184050,Control,50.0,female,,,peripheral blood,baseline,,,,GSM5576790,Healthy control sample 25
+control_sample_26,GSE184050,Control,63.0,female,,,peripheral blood,baseline,,,,GSM5576791,Healthy control sample 26
+control_sample_27,GSE184050,Control,69.0,female,,,peripheral blood,baseline,,,,GSM5576792,Healthy control sample 27
+control_sample_28,GSE184050,Control,48.0,female,,,peripheral blood,baseline,,,,GSM5576793,Healthy control sample 28
+control_sample_29,GSE184050,Control,86.0,female,,,peripheral blood,baseline,,,,GSM5576794,Healthy control sample 29
+control_sample_30,GSE184050,Control,47.0,female,,,peripheral blood,baseline,,,,GSM5576795,Healthy control sample 30
+control_sample_31,GSE184050,Control,39.0,female,,,peripheral blood,baseline,,,,GSM5576796,Healthy control sample 31
+control_sample_32,GSE184050,Control,56.0,female,,,peripheral blood,baseline,,,,GSM5576797,Healthy control sample 32
+control_sample_33,GSE184050,Control,50.0,female,,,peripheral blood,baseline,,,,GSM5576798,Healthy control sample 33
+MSTDI_001,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_001,GSM5491157,Sample_61_non Diabetes_non TB [MSTDI_001]
+MSTDI_002,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_002,GSM5491158,Sample_62_non Diabetes_non TB [MSTDI_002]
+MSTDI_003,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_003,GSM5491159,Sample_63_non Diabetes_non TB [MSTDI_003]
+MSTDI_004,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_004,GSM5491160,Sample_64_non Diabetes_non TB [MSTDI_004]
+MSTDI_005,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_005,GSM5491161,Sample_65_non Diabetes_non TB [MSTDI_005]
+MSTDI_006,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_006,GSM5491162,Sample_66_non Diabetes_non TB [MSTDI_006]
+MSTDI_007,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_007,GSM5491163,Sample_67_non Diabetes_non TB [MSTDI_007]
+MSTDI_008,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_008,GSM5491164,Sample_68_non Diabetes_non TB [MSTDI_008]
+MSTDI_009,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_009,GSM5491165,Sample_69_non Diabetes_non TB [MSTDI_009]
+MSTDI_010,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_010,GSM5491166,Sample_70_non Diabetes_non TB [MSTDI_010]
+MSTDI_011,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_011,GSM5491167,Sample_71_non Diabetes_non TB [MSTDI_011]
+MSTDI_012,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_012,GSM5491168,Sample_72_non Diabetes_non TB [MSTDI_012]
+MSTDI_013,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_013,GSM5491169,Sample_73_non Diabetes_non TB [MSTDI_013]
+MSTDI_014,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_014,GSM5491170,Sample_74_non Diabetes_non TB [MSTDI_014]
+MSTDI_015,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_015,GSM5491171,Sample_75_non Diabetes_non TB [MSTDI_015]
+MSTDI_016,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_016,GSM5491172,Sample_76_non Diabetes_non TB [MSTDI_016]
+MSTDI_017,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_017,GSM5491173,Sample_77_non Diabetes_non TB [MSTDI_017]
+MSTDI_018,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_018,GSM5491174,Sample_78_non Diabetes_non TB [MSTDI_018]
+MSTDI_019,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_019,GSM5491175,Sample_79_non Diabetes_non TB [MSTDI_019]
+MSTDI_020,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_020,GSM5491176,Sample_80_non Diabetes_non TB [MSTDI_020]
+MSTDI_021,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_021,GSM5491177,Sample_81_non Diabetes_non TB [MSTDI_021]
+MSTDI_022,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_022,GSM5491178,Sample_82_non Diabetes_non TB [MSTDI_022]
+MSTDI_023,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_023,GSM5491179,Sample_83_non Diabetes_non TB [MSTDI_023]
+MSTDI_024,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_024,GSM5491180,Sample_84_non Diabetes_non TB [MSTDI_024]
+MSTDI_025,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_025,GSM5491181,Sample_85_non Diabetes_non TB [MSTDI_025]
+MSTDI_026,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_026,GSM5491182,Sample_86_non Diabetes_non TB [MSTDI_026]
+MSTDI_027,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_027,GSM5491183,Sample_87_non Diabetes_non TB [MSTDI_027]
+MSTDI_028,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_028,GSM5491184,Sample_88_non Diabetes_non TB [MSTDI_028]
+MSTDI_029,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_029,GSM5491185,Sample_89_non Diabetes_non TB [MSTDI_029]
+MSTDI_030,GSE181143,Control,,,,,whole blood,0,"Chennai, India",,MSTDI_030,GSM5491186,Sample_90_non Diabetes_non TB [MSTDI_030]
+MSTDI_031,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_031,GSM5491187,Sample_91_Diabetes_non TB [MSTDI_031]
+MSTDI_032,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_032,GSM5491188,Sample_92_Diabetes_non TB [MSTDI_032]
+MSTDI_033,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_033,GSM5491189,Sample_93_Diabetes_non TB [MSTDI_033]
+MSTDI_034,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_034,GSM5491190,Sample_94_Diabetes_non TB [MSTDI_034]
+MSTDI_035,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_035,GSM5491191,Sample_95_Diabetes_non TB [MSTDI_035]
+MSTDI_036,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_036,GSM5491192,Sample_96_Diabetes_non TB [MSTDI_036]
+MSTDI_037,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_037,GSM5491193,Sample_97_Diabetes_non TB [MSTDI_037]
+MSTDI_038,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_038,GSM5491194,Sample_98_Diabetes_non TB [MSTDI_038]
+MSTDI_039,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_039,GSM5491195,Sample_99_Diabetes_non TB [MSTDI_039]
+MSTDI_040,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_040,GSM5491196,Sample_100_Diabetes_non TB [MSTDI_040]
+MSTDI_041,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_041,GSM5491197,Sample_101_Diabetes_non TB [MSTDI_041]
+MSTDI_042,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_042,GSM5491198,Sample_102_Diabetes_non TB [MSTDI_042]
+MSTDI_043,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_043,GSM5491199,Sample_103_Diabetes_non TB [MSTDI_043]
+MSTDI_044,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_044,GSM5491200,Sample_104_Diabetes_non TB [MSTDI_044]
+MSTDI_045,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_045,GSM5491201,Sample_105_Diabetes_non TB [MSTDI_045]
+MSTDI_046,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_046,GSM5491202,Sample_106_Diabetes_non TB [MSTDI_046]
+MSTDI_047,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_047,GSM5491203,Sample_107_Diabetes_non TB [MSTDI_047]
+MSTDI_048,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_048,GSM5491204,Sample_108_Diabetes_non TB [MSTDI_048]
+MSTDI_049,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_049,GSM5491205,Sample_109_Diabetes_non TB [MSTDI_049]
+MSTDI_050,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_050,GSM5491206,Sample_110_Diabetes_non TB [MSTDI_050]
+MSTDI_051,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_051,GSM5491207,Sample_111_Diabetes_non TB [MSTDI_051]
+MSTDI_052,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_052,GSM5491208,Sample_112_Diabetes_non TB [MSTDI_052]
+MSTDI_053,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_053,GSM5491209,Sample_113_Diabetes_non TB [MSTDI_053]
+MSTDI_054,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_054,GSM5491210,Sample_114_Diabetes_non TB [MSTDI_054]
+MSTDI_055,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_055,GSM5491211,Sample_115_Diabetes_non TB [MSTDI_055]
+MSTDI_056,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_056,GSM5491212,Sample_116_Diabetes_non TB [MSTDI_056]
+MSTDI_057,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_057,GSM5491213,Sample_117_Diabetes_non TB [MSTDI_057]
+MSTDI_058,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_058,GSM5491214,Sample_118_Diabetes_non TB [MSTDI_058]
+MSTDI_059,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_059,GSM5491215,Sample_119_Diabetes_non TB [MSTDI_059]
+MSTDI_060,GSE181143,T2D,,,,,whole blood,0,"Chennai, India",,MSTDI_060,GSM5491216,Sample_120_Diabetes_non TB [MSTDI_060]
+B505224_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505224,GSM5491398,Sample_181_Diabetes_non TB [B505224_BAS]
+B505225_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505225,GSM5491399,Sample_182_Diabetes_non TB [B505225_BAS]
+B505226_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505226,GSM5491402,Sample_183_Diabetes_non TB [B505226_BAS]
+B505227_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505227,GSM5491404,Sample_184_Diabetes_non TB [B505227_BAS]
+B505229_BAS,GSE181143,Control,,male,,,whole blood,0,"Salvador, Brazil",,B505229,GSM5491405,Sample_185_non Diabetes_non TB [B505229_BAS]
+B505237_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505237,GSM5491407,Sample_186_non Diabetes_non TB [B505237_BAS]
+B505238_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505238,GSM5491409,Sample_187_non Diabetes_non TB [B505238_BAS]
+B505239_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505239,GSM5491411,Sample_188_Diabetes_non TB [B505239_BAS]
+B505241_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505241,GSM5491413,Sample_189_Diabetes_non TB [B505241_BAS]
+B505242_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505242,GSM5491416,Sample_190_Diabetes_non TB [B505242_BAS]
+B505246_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505246,GSM5491417,Sample_191_non Diabetes_non TB [B505246_BAS]
+B505247_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505247,GSM5491419,Sample_192_non Diabetes_non TB [B505247_BAS]
+B505248_BAS,GSE181143,Control,,male,,,whole blood,0,"Salvador, Brazil",,B505248,GSM5491421,Sample_193_non Diabetes_non TB [B505248_BAS]
+B505250_BAS,GSE181143,Control,,male,,,whole blood,0,"Salvador, Brazil",,B505250,GSM5491424,Sample_194_non Diabetes_non TB [B505250_BAS]
+B505252_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505252,GSM5491426,Sample_195_non Diabetes_non TB [B505252_BAS]
+B505259_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505259,GSM5491428,Sample_196_non Diabetes_non TB [B505259_BAS]
+B505265_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505265,GSM5491430,Sample_197_Diabetes_non TB [B505265_BAS]
+B505273_BAS,GSE181143,Control,,male,,,whole blood,0,"Salvador, Brazil",,B505273,GSM5491431,Sample_198_non Diabetes_non TB [B505273_BAS]
+B505276_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505276,GSM5491433,Sample_199_Diabetes_non TB [B505276_BAS]
+B505277_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505277,GSM5491435,Sample_200_Diabetes_non TB [B505277_BAS]
+B505278_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505278,GSM5491437,Sample_201_non Diabetes_non TB [B505278_BAS]
+B505279_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505279,GSM5491439,Sample_202_non Diabetes_non TB [B505279_BAS]
+B505285_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505285,GSM5491441,Sample_203_non Diabetes_non TB [B505285_BAS]
+B505291_BAS,GSE181143,T2D,,male,,,whole blood,0,"Salvador, Brazil",,B505291,GSM5491443,Sample_204_Diabetes_non TB [B505291_BAS]
+B505292_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505292,GSM5491445,Sample_205_non Diabetes_non TB [B505292_BAS]
+B505294_BAS,GSE181143,Control,,female,,,whole blood,0,"Salvador, Brazil",,B505294,GSM5491447,Sample_206_non Diabetes_non TB [B505294_BAS]
+B505316_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505316,GSM5491449,Sample_207_Diabetes_non TB [B505316_BAS]
+B505319_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505319,GSM5491451,Sample_208_Diabetes_non TB [B505319_BAS]
+B505320_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505320,GSM5491453,Sample_209_Diabetes_non TB [B505320_BAS]
+B505336_BAS,GSE181143,T2D,,female,,,whole blood,0,"Salvador, Brazil",,B505336,GSM5491455,Sample_210_Diabetes_non TB [B505336_BAS]
+PUN_B_99_10043,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10043,GSM5491501,non_Diabetes_non_TB_45 [PUN_B_99_10043]
+PUN_B_99_10086,GSE181143,T2D,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10086,GSM5491510,Diabetes_non_TB_54 [PUN_B_99_10086]
+PUN_B_99_10204,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10204,GSM5491519,Diabetes_non_TB_63 [PUN_B_99_10204]
+PUN_B_99_10358,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10358,GSM5491528,non_Diabetes_non_TB_72 [PUN_B_99_10358]
+PUN_B_99_10047,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10047,GSM5491502,non_Diabetes_non_TB_46 [PUN_B_99_10047]
+PUN_B_99_10104,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10104,GSM5491511,non_Diabetes_non_TB_55 [PUN_B_99_10104]
+PUN_B_99_10219,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10219,GSM5491520,non_Diabetes_non_TB_64 [PUN_B_99_10219]
+PUN_B_99_10363,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10363,GSM5491529,non_Diabetes_non_TB_73 [PUN_B_99_10363]
+PUN_B_99_10051_01,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10051,GSM5491503,Diabetes_non_TB_47 [PUN_B_99_10051_01]
+PUN_B_99_10110,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10110,GSM5491512,non_Diabetes_non_TB_56 [PUN_B_99_10110]
+PUN_B_99_10227,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10227,GSM5491521,non_Diabetes_non_TB_65 [PUN_B_99_10227]
+PUN_B_99_10366,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10366,GSM5491530,non_Diabetes_non_TB_74 [PUN_B_99_10366]
+PUN_B_99_10051_03,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10051,GSM5491504,non_Diabetes_non_TB_48 [PUN_B_99_10051_03]
+PUN_B_99_10117,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10117,GSM5491513,non_Diabetes_non_TB_57 [PUN_B_99_10117]
+PUN_B_99_10253,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10253,GSM5491522,non_Diabetes_non_TB_66 [PUN_B_99_10253]
+PUN_B_99_10400,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10400,GSM5491531,non_Diabetes_non_TB_75 [PUN_B_99_10400]
+PUN_B_99_10054,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10054,GSM5491505,non_Diabetes_non_TB_49 [PUN_B_99_10054]
+PUN_B_99_10122,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10122,GSM5491514,non_Diabetes_non_TB_58 [PUN_B_99_10122]
+PUN_B_99_10268,GSE181143,T2D,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10268,GSM5491523,Diabetes_non_TB_67 [PUN_B_99_10268]
+PUN_B_99_10410,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10410,GSM5491532,non_Diabetes_non_TB_76 [PUN_B_99_10410]
+PUN_B_99_10015,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10015,GSM5491497,non_Diabetes_non_TB_41 [PUN_B_99_10015]
+PUN_B_99_10056,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10056,GSM5491506,non_Diabetes_non_TB_50 [PUN_B_99_10056]
+PUN_B_99_10139,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10139,GSM5491515,non_Diabetes_non_TB_59 [PUN_B_99_10139]
+PUN_B_99_10305,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10305,GSM5491524,Diabetes_non_TB_68 [PUN_B_99_10305]
+PUN_B_99_10415,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10415,GSM5491533,non_Diabetes_non_TB_77 [PUN_B_99_10415]
+PUN_B_99_10018_01,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10018,GSM5491498,Diabetes_non_TB_42 [PUN_B_99_10018_01]
+PUN_B_99_10062,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10062,GSM5491507,non_Diabetes_non_TB_51 [PUN_B_99_10062]
+PUN_B_99_10140,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10140,GSM5491516,non_Diabetes_non_TB_60 [PUN_B_99_10140]
+PUN_B_99_10318,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10318,GSM5491525,non_Diabetes_non_TB_69 [PUN_B_99_10318]
+PUN_B_99_10440_02,GSE181143,T2D,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10440,GSM5491534,Diabetes_non_TB_78 [PUN_B_99_10440_02]
+PUN_B_99_10018_04,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10018,GSM5491499,non_Diabetes_non_TB_43 [PUN_B_99_10018_04]
+PUN_B_99_10064,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10064,GSM5491508,non_Diabetes_non_TB_52 [PUN_B_99_10064]
+PUN_B_99_10153,GSE181143,T2D,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10153,GSM5491517,Diabetes_non_TB_61 [PUN_B_99_10153]
+PUN_B_99_10325,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10325,GSM5491526,non_Diabetes_non_TB_70 [PUN_B_99_10325]
+PUN_B_99_10440_03,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10440,GSM5491535,Diabetes_non_TB_79 [PUN_B_99_10440_03]
+PUN_B_99_10036,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10036,GSM5491500,non_Diabetes_non_TB_44 [PUN_B_99_10036]
+PUN_B_99_10066,GSE181143,Control,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10066,GSM5491509,non_Diabetes_non_TB_53 [PUN_B_99_10066]
+PUN_B_99_10198,GSE181143,T2D,,female,,,whole blood,0,"Pune, India",,PUN_B_99_10198,GSM5491518,Diabetes_non_TB_62 [PUN_B_99_10198]
+PUN_B_99_10328,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10328,GSM5491527,non_Diabetes_non_TB_71 [PUN_B_99_10328]
+PUN_B_99_10443,GSE181143,Control,,male,,,whole blood,0,"Pune, India",,PUN_B_99_10443,GSM5491536,non_Diabetes_non_TB_80 [PUN_B_99_10443]
+GSM3137416,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137416,DM_only_Romania (RSEQ009)
+GSM3137422,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137422,DM_only_South_Africa (RSEQ024)
+GSM3137427,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137427,DM_only_South_Africa (RSEQ032)
+GSM3137428,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137428,DM_only_South_Africa (RSEQ033)
+GSM3137433,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137433,Healthy_Control_South_Africa (RSEQ045)
+GSM3137440,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137440,Healthy_Control_South_Africa (RSEQ065)
+GSM3137443,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137443,DM_only_South_Africa (RSEQ068)
+GSM3137448,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137448,Healthy_Control_South_Africa (RSEQ075)
+GSM3137452,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137452,DM_only_Romania (RSEQ085)
+GSM3137453,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137453,DM_only_Romania (RSEQ088)
+GSM3137454,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137454,Healthy_Control_South_Africa (RSEQ090)
+GSM3137456,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137456,Healthy_Control_Romania (RSEQ093)
+GSM3137458,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137458,DM_only_South_Africa (RSEQ101)
+GSM3137461,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137461,Healthy_Control_South_Africa (RSEQ116)
+GSM3137469,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137469,Healthy_Control_Romania (RSEQ140)
+GSM3137472,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137472,DM_only_South_Africa (RSEQ148)
+GSM3137473,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137473,Healthy_Control_South_Africa (RSEQ149)
+GSM3137475,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137475,Healthy_Control_Romania (RSEQ152)
+GSM3137477,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137477,Healthy_Control_Romania (RSEQ154)
+GSM3137480,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137480,Healthy_Control_South_Africa (RSEQ161)
+GSM3137481,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137481,DM_only_Romania (RSEQ162)
+GSM3137485,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137485,DM_only_South_Africa (RSEQ170)
+GSM3137488,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137488,DM_only_South_Africa (RSEQ175)
+GSM3137493,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137493,DM_only_South_Africa (RSEQ185)
+GSM3137494,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137494,Healthy_Control_South_Africa (RSEQ186)
+GSM3137495,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137495,DM_only_South_Africa (RSEQ192)
+GSM3137496,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137496,DM_only_Romania (RSEQ194)
+GSM3137499,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137499,DM_only_Romania (RSEQ200)
+GSM3137502,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137502,Healthy_Control_South_Africa (RSEQ215)
+GSM3137503,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137503,Healthy_Control_Romania (RSEQ216)
+GSM3137504,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137504,Healthy_Control_Romania (RSEQ217)
+GSM3137508,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137508,Healthy_Control_Romania (RSEQ222)
+GSM3137512,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137512,Healthy_Control_South_Africa (RSEQ230)
+GSM3137513,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137513,DM_only_Romania (RSEQ231)
+GSM3137514,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137514,DM_only_South_Africa (RSEQ232)
+GSM3137515,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137515,DM_only_South_Africa (RSEQ235)
+GSM3137516,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137516,Healthy_Control_South_Africa (RSEQ236)
+GSM3137519,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137519,Healthy_Control_South_Africa (RSEQ240)
+GSM3137522,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137522,DM_only_South_Africa (RSEQ249)
+GSM3137523,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137523,DM_only_South_Africa (RSEQ250)
+GSM3137525,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137525,DM_only_Romania (RSEQ254)
+GSM3137526,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137526,DM_only_South_Africa (RSEQ255)
+GSM3137527,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137527,DM_only_South_Africa (RSEQ258)
+GSM3137529,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137529,Healthy_Control_Romania (RSEQ262)
+GSM3137534,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137534,DM_only_South_Africa (RSEQ269)
+GSM3137537,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137537,DM_only_South_Africa (RSEQ279)
+GSM3137538,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137538,DM_only_South_Africa (RSEQ283)
+GSM3137539,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137539,Healthy_Control_South_Africa (RSEQ284)
+GSM3137547,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137547,DM_only_South_Africa (RSEQ302)
+GSM3137550,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137550,Healthy_Control_South_Africa (RSEQ316)
+GSM3137556,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137556,DM_only_Romania (RSEQ329)
+GSM3137557,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137557,Healthy_Control_Romania (RSEQ330)
+GSM3137559,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137559,DM_only_Romania (RSEQ332)
+GSM3137562,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137562,DM_only_South_Africa (RSEQ340)
+GSM3137565,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137565,DM_only_South_Africa (RSEQ344)
+GSM3137566,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137566,DM_only_South_Africa (RSEQ348)
+GSM3137570,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137570,Healthy_Control_Romania (RSEQ358)
+GSM3137571,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137571,DM_only_South_Africa (RSEQ361)
+GSM3137579,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137579,Healthy_Control_South_Africa (RSEQ372)
+GSM3137580,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137580,DM_only_South_Africa (RSEQ373)
+GSM3137581,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137581,Healthy_Control_South_Africa (RSEQ378)
+GSM3137587,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137587,Healthy_Control_South_Africa (RSEQ390)
+GSM3137588,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137588,Healthy_Control_Romania (RSEQ392)
+GSM3137591,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137591,DM_only_South_Africa (RSEQ399)
+GSM3137594,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137594,DM_only_Romania (RSEQ402)
+GSM3137595,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137595,DM_only_Romania (RSEQ403)
+GSM3137597,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137597,DM_only_Romania (RSEQ407)
+GSM3137598,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137598,DM_only_South_Africa (RSEQ408)
+GSM3137603,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137603,Healthy_Control_South_Africa (RSEQ418)
+GSM3137608,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137608,DM_only_Romania (RSEQ433)
+GSM3137612,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137612,DM_only_South_Africa (RSEQ439)
+GSM3137615,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137615,DM_only_South_Africa (RSEQ445)
+GSM3137621,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137621,DM_only_Romania (RSEQ459)
+GSM3137626,GSE114192,Control,,,,,whole blood,,Romania,,,GSM3137626,Healthy_Control_Romania (RSEQ468)
+GSM3137628,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137628,DM_only_South_Africa (RSEQ475)
+GSM3137631,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137631,DM_only_Romania (RSEQ479)
+GSM3137633,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137633,DM_only_South_Africa (RSEQ484)
+GSM3137636,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137636,Healthy_Control_South_Africa (RSEQ490)
+GSM3137642,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137642,DM_only_South_Africa (RSEQ508)
+GSM3137643,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137643,DM_only_Romania (RSEQ509)
+GSM3137644,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137644,Healthy_Control_South_Africa (RSEQ510)
+GSM3137646,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137646,Healthy_Control_South_Africa (RSEQ512)
+GSM3137647,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137647,Healthy_Control_South_Africa (RSEQ513)
+GSM3137653,GSE114192,T2D,,,,,whole blood,,South_Africa,,,GSM3137653,DM_only_South_Africa (RSEQ523)
+GSM3137656,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137656,DM_only_Romania (RSEQ527)
+GSM3137657,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137657,Healthy_Control_South_Africa (RSEQ528)
+GSM3137658,GSE114192,Control,,,,,whole blood,,South_Africa,,,GSM3137658,Healthy_Control_South_Africa (RSEQ529)
+GSM3137659,GSE114192,T2D,,,,,whole blood,,Romania,,,GSM3137659,DM_only_Romania (RSEQ530)

@@ -1,0 +1,152 @@
+========================================================================================================
+DIFFERENTIAL EXPRESSION BEFORE vs AFTER CELL-COMPOSITION ADJUSTMENT
+========================================================================================================
+adjusted model(s) found: ['adj-PC1+PC2']
+
+PER COHORT x METHOD
+--------------------------------------------------------------------------------------------------------
+   cohort      method  identical_gene_universe  n_genes_compared  n_sig_unadjusted  n_sig_adjusted  n_lost_after_adjustment  n_gained_after_adjustment  pct_lost  spearman_log2FC
+GSE114192      DESeq2                     True             14377              2880             454                     2459                         33    85.382            0.769
+GSE114192       edgeR                     True             14377              2440             212                     2238                         10    91.721            0.775
+GSE114192  limma_voom                     True             14377              1718             212                     1520                         14    88.475            0.786
+GSE153315      DESeq2                     True             18437               835             290                      629                         84    75.329            0.852
+GSE153315       edgeR                     True             18437               263               5                      259                          1    98.479            0.880
+GSE153315  limma_voom                     True             18437                 0               1                        0                          1       NaN            0.914
+GSE181143      DESeq2                     True             10970                 1               3                        1                          3   100.000            0.421
+GSE181143       edgeR                     True             10970                 0               0                        0                          0       NaN            0.436
+GSE181143  limma_voom                     True             10970                 0               2                        0                          2       NaN            0.556
+GSE184050 limma_trend                     True             24737                 0               0                        0                          0       NaN            0.817
+GSE221521      DESeq2                     True             17095                 7               2                        6                          1    85.714            0.744
+GSE221521       edgeR                     True             17095                41               2                       39                          0    95.122            0.732
+GSE221521  limma_voom                     True             17095                 0               0                        0                          0       NaN            0.785
+
+BY BIOTYPE  (coding vs non-coding reported separately, per Phase 2.4)
+--------------------------------------------------------------------------------------------------------
+                       n_genes  n_sig_unadjusted  n_sig_adjusted  n_lost  n_gained  pct_lost
+coarse_class                                                                                
+protein_coding          156910              7177             972    6317       112      88.0
+unannotated              23956               430             112     335        17      77.9
+other                     4876               223              38     190         5      85.2
+lncRNA                   11248               184              25     165         6      89.7
+pseudogene                9322               150              32     123         5      82.0
+lncRNA|pseudogene         1015                19               4      19         4     100.0
+lncRNA|protein_coding       40                 1               0       1         0     100.0
+other|pseudogene             7                 1               0       1         0     100.0
+
+THE MANUSCRIPT'S OWN NAMED CANDIDATES, BEFORE vs AFTER
+--------------------------------------------------------------------------------------------------------
+           gene      coarse_class    cohort      method  log2FC_unadj  log2FC_adj  pvalue_unadj  pvalue_adj  log2FC_shrunk_pct
+ENSG00000261799            lncRNA GSE114192      DESeq2       -0.3520     -0.2191        0.0000      0.0006            37.7709
+ENSG00000261799            lncRNA GSE114192       edgeR       -0.3540     -0.2196        0.0001      0.0021            37.9619
+ENSG00000261799            lncRNA GSE114192  limma_voom       -0.3558     -0.2151        0.0001      0.0006            39.5242
+          EPHA2    protein_coding GSE153315      DESeq2        0.4246      0.4472        0.5064      0.4662            -5.3376
+          EPHA2    protein_coding GSE153315       edgeR        0.3246      0.4166        0.6313      0.5320           -28.3411
+          EPHA2    protein_coding GSE153315  limma_voom       -0.1376     -0.3671        0.8378      0.5438          -166.8605
+          EPHA2    protein_coding GSE184050 limma_trend        0.2034      0.0461        0.4905      0.8581            77.3202
+          EPHA2    protein_coding GSE221521      DESeq2       -0.4595     -0.2950        0.0177      0.1088            35.8036
+          EPHA2    protein_coding GSE221521       edgeR       -0.4354     -0.3010        0.0291      0.1108            30.8631
+          EPHA2    protein_coding GSE221521  limma_voom       -0.2636     -0.2662        0.2124      0.1902            -0.9692
+     GABPB1-AS1            lncRNA GSE114192      DESeq2        0.2110      0.2575        0.2015      0.0968           -22.0388
+     GABPB1-AS1            lncRNA GSE114192       edgeR        0.2135      0.2610        0.1990      0.0960           -22.2448
+     GABPB1-AS1            lncRNA GSE114192  limma_voom        0.2350      0.3027        0.1735      0.0565           -28.7896
+     GABPB1-AS1            lncRNA GSE153315      DESeq2        1.2898      1.0141        0.0112      0.0315            21.3725
+     GABPB1-AS1            lncRNA GSE153315       edgeR        1.2961      1.0274        0.0381      0.0650            20.7295
+     GABPB1-AS1            lncRNA GSE153315  limma_voom        0.5764      0.7962        0.3756      0.1664           -38.1299
+     GABPB1-AS1            lncRNA GSE184050 limma_trend        0.1857      0.2367        0.1278      0.0381           -27.4634
+     GABPB1-AS1            lncRNA GSE221521      DESeq2        0.2741      0.3120        0.0320      0.0158           -13.7977
+     GABPB1-AS1            lncRNA GSE221521       edgeR        0.2751      0.3018        0.0316      0.0199            -9.6977
+     GABPB1-AS1            lncRNA GSE221521  limma_voom        0.2912      0.3082        0.0213      0.0171            -5.8380
+          H2AFY       unannotated GSE153315      DESeq2       -0.6556     -0.7663        0.0423      0.0036           -16.8933
+          H2AFY       unannotated GSE153315       edgeR       -0.6944     -0.7689        0.0386      0.0077           -10.7268
+          H2AFY       unannotated GSE153315  limma_voom       -0.6838     -0.5062        0.0236      0.0249            25.9749
+          H2AFY       unannotated GSE184050 limma_trend       -0.1778     -0.1876        0.0264      0.0133            -5.5012
+          LAS1L    protein_coding GSE114192      DESeq2        0.0393     -0.0430        0.5372      0.4348            -9.3922
+          LAS1L    protein_coding GSE114192       edgeR        0.0413     -0.0402        0.5299      0.4881             2.6484
+          LAS1L    protein_coding GSE114192  limma_voom        0.0258     -0.0451        0.6836      0.4120           -74.6253
+          LAS1L    protein_coding GSE153315      DESeq2       -0.0614     -0.0589        0.8749      0.8606             4.0676
+          LAS1L    protein_coding GSE153315       edgeR       -0.0672     -0.0763        0.8789      0.8364           -13.5527
+          LAS1L    protein_coding GSE153315  limma_voom       -0.1466     -0.0328        0.7315      0.9240            77.6617
+          LAS1L    protein_coding GSE184050 limma_trend       -0.1911     -0.1926        0.0248      0.0248            -0.7842
+          LAS1L    protein_coding GSE221521      DESeq2       -0.1191     -0.0596        0.0346      0.2315            49.9230
+          LAS1L    protein_coding GSE221521       edgeR       -0.1247     -0.0668        0.0340      0.1994            46.4177
+          LAS1L    protein_coding GSE221521  limma_voom       -0.1252     -0.0746        0.0348      0.1539            40.3639
+      MACROH2A1    protein_coding GSE114192      DESeq2       -0.0095      0.0120        0.8815      0.8356           -26.5415
+      MACROH2A1    protein_coding GSE114192       edgeR       -0.0065      0.0158        0.9180      0.7773          -142.2412
+      MACROH2A1    protein_coding GSE114192  limma_voom       -0.0066      0.0164        0.9161      0.7628          -150.4529
+      MACROH2A1    protein_coding GSE181143      DESeq2        0.0302     -0.2029        0.8992      0.2360          -572.7254
+      MACROH2A1    protein_coding GSE181143       edgeR        0.0300     -0.2015        0.9036      0.2791          -571.5799
+      MACROH2A1    protein_coding GSE181143  limma_voom        0.3432     -0.2845        0.2323      0.1013            17.0889
+      MACROH2A1    protein_coding GSE221521      DESeq2        0.0947      0.0052        0.1534      0.9010            94.4803
+      MACROH2A1    protein_coding GSE221521       edgeR        0.0907     -0.0014        0.1675      0.9721            98.4935
+      MACROH2A1    protein_coding GSE221521  limma_voom        0.1155     -0.0060        0.0875      0.8766            94.7886
+      SIGLEC17P lncRNA|pseudogene GSE114192      DESeq2        0.0576     -0.0882        0.6998      0.5562           -53.0855
+      SIGLEC17P lncRNA|pseudogene GSE114192       edgeR        0.0554     -0.0830        0.7142      0.5875           -49.8584
+      SIGLEC17P lncRNA|pseudogene GSE114192  limma_voom       -0.0929     -0.1614        0.5432      0.2932           -73.8230
+      SIGLEC17P lncRNA|pseudogene GSE153315      DESeq2       -1.8208     -1.0169        0.0090      0.1658            44.1511
+      SIGLEC17P lncRNA|pseudogene GSE153315       edgeR       -0.8597     -1.0042        0.2964      0.2074           -16.8164
+      SIGLEC17P lncRNA|pseudogene GSE153315  limma_voom       -0.9755     -0.3932        0.3088      0.6342            59.6890
+      SIGLEC17P lncRNA|pseudogene GSE184050 limma_trend        0.1292      0.0200        0.6196      0.9336            84.5288
+      SIGLEC17P lncRNA|pseudogene GSE221521      DESeq2       -0.3345     -0.2780        0.0047      0.0165            16.8688
+      SIGLEC17P lncRNA|pseudogene GSE221521       edgeR       -0.3393     -0.2836        0.0054      0.0169            16.4177
+      SIGLEC17P lncRNA|pseudogene GSE221521  limma_voom       -0.3331     -0.2692        0.0092      0.0335            19.1734
+         TM9SF4    protein_coding GSE114192      DESeq2       -0.1456     -0.1075        0.0079      0.0475            26.1945
+         TM9SF4    protein_coding GSE114192       edgeR       -0.1456     -0.1053        0.0120      0.0593            27.6618
+         TM9SF4    protein_coding GSE114192  limma_voom       -0.1565     -0.1181        0.0067      0.0320            24.5577
+         TM9SF4    protein_coding GSE153315      DESeq2       -0.1899     -0.1670        0.6061      0.6233            12.0610
+         TM9SF4    protein_coding GSE153315       edgeR       -0.2489     -0.1820        0.5581      0.6469            26.8798
+         TM9SF4    protein_coding GSE153315  limma_voom       -0.4728     -0.2306        0.3190      0.5457            51.2333
+         TM9SF4    protein_coding GSE181143      DESeq2       -0.2566     -0.1275        0.3123      0.6218            50.2941
+         TM9SF4    protein_coding GSE181143       edgeR       -0.2290     -0.1104        0.3774      0.6732            51.8034
+         TM9SF4    protein_coding GSE181143  limma_voom       -0.5177     -0.3618        0.2293      0.3970            30.1058
+         TM9SF4    protein_coding GSE184050 limma_trend        0.0098     -0.0542        0.9170      0.4378          -452.2613
+         TM9SF4    protein_coding GSE221521      DESeq2       -0.0752     -0.1591        0.3386      0.0176          -111.6717
+         TM9SF4    protein_coding GSE221521       edgeR       -0.0808     -0.1666        0.3076      0.0136          -106.2674
+         TM9SF4    protein_coding GSE221521  limma_voom       -0.0623     -0.1648        0.4457      0.0146          -164.3183
+          TPCN1    protein_coding GSE114192      DESeq2       -0.1894     -0.1476        0.0031      0.0229            22.0787
+          TPCN1    protein_coding GSE114192       edgeR       -0.1920     -0.1477        0.0045      0.0261            23.0706
+          TPCN1    protein_coding GSE114192  limma_voom       -0.1951     -0.1503        0.0036      0.0217            22.9951
+          TPCN1    protein_coding GSE153315      DESeq2        0.1663      0.1301        0.7093      0.7623            21.7689
+          TPCN1    protein_coding GSE153315       edgeR        0.0590      0.0630        0.8969      0.8837            -6.7511
+          TPCN1    protein_coding GSE153315  limma_voom        0.0127      0.1353        0.9792      0.7654          -968.9066
+          TPCN1    protein_coding GSE181143      DESeq2       -0.5747     -0.7447        0.1151      0.0448           -29.5806
+          TPCN1    protein_coding GSE181143       edgeR       -0.5503     -0.7052        0.1154      0.0443           -28.1324
+          TPCN1    protein_coding GSE181143  limma_voom       -0.8650     -1.2957        0.0883      0.0091           -49.7878
+          TPCN1    protein_coding GSE184050 limma_trend        0.3145      0.2273        0.0268      0.0560            27.7344
+          TPCN1    protein_coding GSE221521      DESeq2       -0.0022     -0.0695        0.9833      0.4770         -3107.8137
+          TPCN1    protein_coding GSE221521       edgeR       -0.0119     -0.0806        0.9087      0.4075          -579.0349
+          TPCN1    protein_coding GSE221521  limma_voom       -0.0387     -0.1532        0.7449      0.1542          -295.2923
+          ZBED3    protein_coding GSE114192      DESeq2       -0.3013     -0.3472        0.0263      0.0134           -15.2419
+          ZBED3    protein_coding GSE114192       edgeR       -0.3006     -0.3442        0.0358      0.0200           -14.5061
+          ZBED3    protein_coding GSE114192  limma_voom       -0.3705     -0.3875        0.0085      0.0068            -4.5940
+          ZBED3    protein_coding GSE153315      DESeq2        0.1366     -0.0013        0.8140      0.9980            99.0731
+          ZBED3    protein_coding GSE153315       edgeR        0.0053     -0.0165        0.9937      0.9781          -209.1185
+          ZBED3    protein_coding GSE153315  limma_voom       -0.4329     -0.3683        0.5376      0.4889            14.9169
+          ZBED3    protein_coding GSE181143      DESeq2       -0.2741     -0.1107        0.0174      0.2303            59.6063
+          ZBED3    protein_coding GSE181143       edgeR       -0.2763     -0.1175        0.0275      0.2258            57.4567
+          ZBED3    protein_coding GSE181143  limma_voom       -0.2506     -0.1307        0.0190      0.1691            47.8610
+          ZBED3    protein_coding GSE184050 limma_trend       -0.1874     -0.2271        0.3069      0.2154           -21.1815
+          ZBED3    protein_coding GSE221521      DESeq2       -0.1134     -0.0566        0.3171      0.5882            50.0902
+          ZBED3    protein_coding GSE221521       edgeR       -0.1159     -0.0624        0.3060      0.5454            46.1071
+          ZBED3    protein_coding GSE221521  limma_voom       -0.0245     -0.0559        0.8230      0.6022          -128.0291
+
+median % shrinkage of |log2FC| after composition adjustment, per candidate:
+gene
+ENSG00000261799    38.0
+TM9SF4             26.2
+SIGLEC17P          16.6
+ZBED3              14.9
+LAS1L               3.4
+EPHA2              -1.0
+H2AFY              -8.1
+GABPB1-AS1        -17.9
+MACROH2A1         -26.5
+TPCN1             -28.1
+
+INTERPRETATION GUARDRAIL (review Phase 2.4)
+--------------------------------------------------------------------------------------------------------
+A candidate that loses significance after composition adjustment is evidence
+that its apparent association tracked a shift in leukocyte composition rather
+than a T2D-specific expression change. The converse does NOT hold: surviving
+adjustment does not establish a T2D-specific effect, because xCell scores are
+estimated enrichment, not measured composition, and residual confounding
+remains. Neither direction is evidence about biology on its own.

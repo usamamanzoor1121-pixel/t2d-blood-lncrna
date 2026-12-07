@@ -1,0 +1,63 @@
+========================================================================================================
+CELL-COMPOSITION PCA AND ADJUSTMENT-VALIDITY ASSESSMENT
+========================================================================================================
+input: 466 samples, 64 cell-type enrichment scores
+excluded from PCA (composites of the others): ['ImmuneScore', 'MicroenvironmentScore', 'StromaScore']
+
+NOTE: xCell outputs ENRICHMENT SCORES, not proportions. They are used here
+only within cohort (PCA, covariates); never reported as cell fractions and
+never compared across cohorts as absolute values.
+
+========================================================================================================
+PC VARIANCE AND ASSOCIATION WITH CASE/CONTROL STATUS
+========================================================================================================
+   cohort  PC  variance_explained  cumulative_variance_explained  r_with_condition  p_with_condition
+GSE114192 PC1              0.1839                         0.1839            0.1781            0.0968
+GSE114192 PC2              0.1273                         0.3112           -0.2332            0.0288
+GSE114192 PC3              0.0763                         0.3874            0.1116            0.3005
+GSE153315 PC1              0.2867                         0.2867            0.1948            0.3022
+GSE153315 PC2              0.1224                         0.4091            0.0167            0.9303
+GSE153315 PC3              0.0881                         0.4972            0.3138            0.0913
+GSE154881 PC1              0.4853                         0.4853           -0.6622            0.0370
+GSE154881 PC2              0.1473                         0.6326           -0.4803            0.1601
+GSE154881 PC3              0.1048                         0.7375            0.4345            0.2096
+GSE181143 PC1              0.2231                         0.2231           -0.1003            0.2560
+GSE181143 PC2              0.0812                         0.3043           -0.1928            0.0279
+GSE181143 PC3              0.0629                         0.3672            0.0299            0.7352
+GSE184050 PC1              0.1850                         0.1850           -0.1525            0.2530
+GSE184050 PC2              0.1316                         0.3166           -0.0347            0.7961
+GSE184050 PC3              0.0913                         0.4079           -0.0816            0.5426
+GSE185011 PC1              0.2877                         0.2877            0.4822            0.1581
+GSE185011 PC2              0.2222                         0.5099            0.3610            0.3054
+GSE185011 PC3              0.1388                         0.6487            0.7157            0.0199
+GSE221521 PC1              0.1966                         0.1966            0.0600            0.5080
+GSE221521 PC2              0.1844                         0.3810            0.1869            0.0377
+GSE221521 PC3              0.0792                         0.4602            0.0789            0.3837
+GSE280402 PC1              0.2279                         0.2279            0.3267            0.2168
+GSE280402 PC2              0.1566                         0.3846            0.3581            0.1733
+GSE280402 PC3              0.1274                         0.5120           -0.1977            0.4630
+
+========================================================================================================
+IS A COMPOSITION-ADJUSTED MODEL DEFENSIBLE PER COHORT?
+========================================================================================================
+   cohort  n_samples  residual_df  max_abs_r_pc_vs_condition  r2_condition_explained_by_pcs  pc1_variance_explained  adjustment_recommended
+GSE114192         88           84                      0.233                          0.086                   0.184                    True
+GSE153315         30           26                      0.195                          0.038                   0.287                    True
+GSE154881         10            6                      0.662                          0.669                   0.485                   False
+GSE181143        130          126                      0.193                          0.047                   0.223                    True
+GSE184050         58           54                      0.153                          0.024                   0.185                    True
+GSE185011         10            6                      0.482                          0.363                   0.288                   False
+GSE221521        124          120                      0.187                          0.039                   0.197                    True
+GSE280402         16           12                      0.358                          0.235                   0.228                   False
+
+[GSE114192] PASS — passes all checks
+[GSE153315] PASS — passes all checks
+[GSE154881] NOT RECOMMENDED — n=10 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split
+[GSE181143] PASS — passes all checks
+[GSE184050] PASS — passes all checks
+[GSE185011] NOT RECOMMENDED — n=10 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split | PBMC preparation: granulocyte scores are not interpretable, so composition PCs mean something different here than in the whole-blood cohorts (reported, not used to veto on its own)
+[GSE221521] PASS — passes all checks
+[GSE280402] NOT RECOMMENDED — n=16 < 20: PCA on a composition matrix of this few samples is unstable and the leading PC can simply track the case/control split
+
+cohorts where composition adjustment will be run: ['GSE114192', 'GSE153315', 'GSE181143', 'GSE184050', 'GSE221521']
+cohorts excluded from adjustment: ['GSE154881', 'GSE185011', 'GSE280402']

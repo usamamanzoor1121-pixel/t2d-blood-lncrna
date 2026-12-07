@@ -1,0 +1,53 @@
+====================================================================================================
+MARKER-GENE LINEAGE SCORES  (approximate; relative within cohort, never absolute)
+====================================================================================================
+
+Marker symbol resolution across symbol vintages (Stage 3 showed the cohorts
+do not share a gene-symbol namespace):
+  marker lookups attempted : 216
+  matched exactly          : 214
+  matched via HGNC alias   : 0
+  not found in the matrix  : 2
+  markers absent from some cohorts:
+    TRAC: missing in GSE114192,GSE184050
+
+====================================================================================================
+NEUTROPHIL SURROGATE (FCGR3B / CXCR2 / CSF3R) — T2D vs Control, per cohort
+====================================================================================================
+   cohort  n_markers_found  mean_T2D  mean_Control      diff  cohens_d   pvalue                                              tissue_note
+GSE221521                3  0.149570     -0.221364  0.370934  0.395169 0.049937                                              whole blood
+GSE280402                3 -0.113082      0.113082 -0.226164 -0.239339 0.644026                                              whole blood
+GSE154881                3 -0.534210      0.534210 -1.068420 -2.119756 0.010327                                              whole blood
+GSE153315                3 -0.224717      0.449433 -0.674150 -0.814188 0.065631                                              whole blood
+GSE185011                3  0.448083     -0.448083  0.896165  1.003136 0.180878 PBMC (mononuclear only - no granulocytes by preparation)
+GSE184050                3  0.061351     -0.046478  0.107830  0.120745 0.643565                                              whole blood
+GSE181143                3 -0.044251      0.032450 -0.076701 -0.112080 0.509381                                              whole blood
+GSE114192                3 -0.141756      0.204759 -0.346515 -0.377931 0.086460                                              whole blood
+
+====================================================================================================
+ALL LINEAGE PANELS — nominal group differences (uncorrected p)
+====================================================================================================
+Cohen's d (T2D - Control), positive = higher in T2D:
+cohort                GSE114192  GSE153315  GSE154881  GSE181143  GSE184050  GSE185011  GSE221521  GSE280402
+panel                                                                                                       
+B_cell                     0.42      -0.44      -1.29       0.08       0.06       1.29      -0.07      -0.44
+CD8_T_cell                 0.23      -0.51      -0.46      -0.03      -0.11       0.52      -0.41      -0.17
+NK_cell                   -0.22      -0.35      -1.88      -0.09       0.08       0.62      -0.20      -0.61
+T_cell                     0.59      -0.39      -1.13       0.10       0.32       0.50      -0.31      -0.35
+dendritic_cell            -0.12      -0.52      -0.12      -0.29      -0.48       0.34       0.10      -0.13
+erythrocyte                0.64       0.05      -0.83       0.08       0.64       1.13       0.04       0.24
+monocyte                   0.20      -0.62      -1.10       0.28      -0.30      -4.07       0.27      -0.78
+neutrophil_surrogate      -0.38      -0.81      -2.12      -0.11       0.12       1.00       0.40      -0.24
+platelet                   0.67      -0.07      -0.55       0.27      -0.05      -0.30      -0.23      -0.32
+
+panel x cohort combinations with nominal p < 0.05: 9 of 72
+   cohort                panel  cohens_d   pvalue
+GSE185011             monocyte -4.065255 0.000205
+GSE114192             platelet  0.668076 0.002572
+GSE114192          erythrocyte  0.635194 0.003717
+GSE114192               T_cell  0.585983 0.005279
+GSE154881 neutrophil_surrogate -2.119756 0.010327
+GSE184050          erythrocyte  0.644481 0.020997
+GSE154881              NK_cell -1.884466 0.029582
+GSE221521           CD8_T_cell -0.408276 0.037313
+GSE221521 neutrophil_surrogate  0.395169 0.049937

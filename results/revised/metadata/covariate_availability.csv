@@ -1,0 +1,9 @@
+cohort,n_analysed,series_matrix,id_mapping,n_mapped,age_n,sex_n,bmi_n,hba1c_n,extra_fields,notes,adjustable_model
+GSE221521,124,present,map_gse221521,124,0,0,0,0,cell_type;tissue,,none available
+GSE280402,16,present,UNMAPPABLE,0,0,0,0,0,disease_raw;sex;tissue,"GEO sample titles are subject-indexed ('Whole blood, RNAseq, T2D, subj5') while the supplementary count matrix's columns are subject CODES ('K_O', 'K12', 'T2D102', 'T2D_D'); the two orderings also differ (series: 7 T2D, 8 Control, 1 T2D; matrix: 8 Control then 8 T2D), so row-order joining would be wrong. Sex IS published per GSM but cannot be attached to an expression column without additional information from the original authors.",none available
+GSE154881,10,present,map_title_exact,10,10,0,0,0,age;disease_raw;tissue,,~condition + age
+GSE153315,30,present,map_title_lower,30,30,30,0,0,age;disease_raw;group;sex;tissue,,~condition + age + sex
+GSE185011,10,present,map_gse185011,10,10,0,0,0,age;tissue,,~condition + age
+GSE184050,58,present,map_gse184050,58,58,58,0,0,age;disease_raw;individual;sample_type;sex;timepoint;tissue,,~condition + age + sex
+GSE181143,130,present,map_gse181143,130,0,70,0,0,disease_raw;donor_id;sex;site;timepoint;tissue,,partial only (sex 70/130)
+GSE114192,88,present,map_gsm,88,0,0,0,0,disease_raw;patient_id;site;tissue,,none available
