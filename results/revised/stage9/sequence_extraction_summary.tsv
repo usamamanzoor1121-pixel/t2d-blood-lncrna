@@ -1,0 +1,8 @@
+set_id	n_genes_requested	n_mapped_to_gencode	n_unmapped	unmapped_genes	n_sequences_extracted	n_sequences_missing	missing_genes	mean_length_bp	mean_gc_fraction
+B1_stability_60	60	60	0		60	0		2201.0	0.5075571709828866
+B2_all_four_methods	3	3	0		3	0		2201.0	0.457519309404816
+B2b_single_method	45	45	0		45	0		2201.0	0.5121712352970871
+B3_cohort_dependent	28	28	0		28	0		2201.0	0.4901181281235802
+B4_granule_9	9	9	0		9	0		2201.0	0.48477964561562925
+B4b_granule_minus_PCB	7	7	0		7	0		2201.0	0.4847796456156292
+C_lncRNA	7	7	0		7	0		2201.0	0.5319010839228921

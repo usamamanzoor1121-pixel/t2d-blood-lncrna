@@ -1,0 +1,51 @@
+{
+  "motifs_in_database": 769,
+  "shuffle_replicates": 50,
+  "min_attainable_empirical_p": 0.0196078431372549,
+  "primary_threshold": 0.85,
+  "primary_window": "-2000/+200",
+  "bh_family_size_per_set": 769,
+  "sets": {
+    "B1_stability_60": 60,
+    "B2_all_four_methods": 3,
+    "B2b_single_method": 45,
+    "B3_cohort_dependent": 28,
+    "B4_granule_9": 9,
+    "B4b_granule_minus_PCB": 7,
+    "C_lncRNA": 7
+  },
+  "sequences_available": {
+    "B1_stability_60": 60,
+    "B2_all_four_methods": 3,
+    "B2b_single_method": 45,
+    "B3_cohort_dependent": 28,
+    "B4_granule_9": 9,
+    "B4b_granule_minus_PCB": 7,
+    "C_lncRNA": 7
+  },
+  "real_promoter_background_n": 200,
+  "significant_shuffle": {
+    "B1_stability_60": 0,
+    "B2_all_four_methods": 0,
+    "B3_cohort_dependent": 0,
+    "B4_granule_9": 0,
+    "B4b_granule_minus_PCB": 0
+  },
+  "significant_poisson_binomial": {
+    "B1_stability_60": 44,
+    "B2_all_four_methods": 0,
+    "B3_cohort_dependent": 13,
+    "B4_granule_9": 0,
+    "B4b_granule_minus_PCB": 1
+  },
+  "empirical_p_floor": 0.0196078431372549,
+  "empirical_p_floor_note": "With R=50 the empirical p cannot fall below 1/51=0.0196, so with a 769-motif BH family no motif could reach BH<0.05 on that statistic alone. The Poisson-binomial column is the unfloored test.",
+  "significant_promoter_background": {
+    "B1_stability_60": 0,
+    "B2_all_four_methods": 0,
+    "B3_cohort_dependent": 0,
+    "B4_granule_9": 1,
+    "B4b_granule_minus_PCB": 1
+  },
+  "elapsed_seconds": 712.1
+}

@@ -1,0 +1,10 @@
+gene	region	tss	tss_source	sequence_length_bp	gc_fraction	n_motifs_in_database	n_motifs_above_threshold	pct_database_above_threshold	n_motifs_at_score_1.0	n_retained_by_original_rule	retained_selected_by_meme_file_order
+EPHA2	1:16155941-16158141:-1	16156141	ensembl_gene	2201	0.5266	769	78	10.1	9	10	False
+GABPB1-AS1	15:50352758-50354958:1	50354758	ensembl_gene	2201	0.4748	769	76	9.9	15	10	False
+LAS1L	X:65534618-65536818:-1	65534818	ensembl_gene	2201	0.4766	769	73	9.5	12	10	False
+LINC01160	1:111608523-111610723:-1	111608723	ensembl_gene	2201	0.4575	769	70	9.1	12	10	False
+LINC02044	3:113167619-113169819:-1	113167819	ensembl_gene	2201	0.4175	769	64	8.3	10	10	False
+SIGLEC17P	19:51165338-51167538:1	51167338	ensembl_gene	2201	0.4453	769	80	10.4	18	10	False
+TM9SF4	20:32107570-32109770:1	32109570	ensembl_gene	2201	0.4384	769	67	8.7	9	10	False
+TPCN1	12:113219050-113221250:1	113221050	ensembl_gene	2201	0.4834	769	74	9.6	12	10	False
+ZBED3	5:77087161-77089361:-1	77087361	ensembl_gene	2201	0.5189	769	58	7.5	8	10	False

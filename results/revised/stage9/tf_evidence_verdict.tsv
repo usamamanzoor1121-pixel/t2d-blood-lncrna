@@ -1,0 +1,5 @@
+tf	gtex_whole_blood_tpm	gtex_whole_blood_rank_of_54	expressed_in_whole_blood	blood_binding_evidence	target_regulation_evidence	t2d_link_evidence	whole_blood_T2D_specific_evidence	n_curated_records
+HIF1A	63.3152	19	yes	yes	none retrieved	yes	none retrieved	3
+NR1H4	0.0	54	no (effectively absent)	none retrieved	none retrieved	yes	none retrieved	2
+PPARA	0.710477	54	no (effectively absent)	yes	none retrieved	none retrieved	none retrieved	2
+VDR	7.33678	14	yes	yes	none retrieved	none retrieved	none retrieved	2
