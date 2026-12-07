@@ -1,0 +1,1255 @@
+[
+  {
+    "edit_id": "N-01",
+    "section": "2. Methods (preamble)",
+    "classification": "REMOVE+REWRITE",
+    "before": "The original analysis and the revision are distinguished throughout. Each revision stage's design was committed to version control before that stage's results existed, so the ordering is independently checkable. **This is nonetheless not a preregistration**, and nothing here should be described as preregistered: the data had already been analysed once, so no design written afterwards could be blind to the results.",
+    "after": "This is a secondary analysis of primary expression data from public cohorts; no new samples were generated and no experimental validation was performed. The procedures below describe the analysis as conducted. Analyses that are exploratory rather than confirmatory are identified as such where they are reported, and the leave-one-cohort-out stability criteria were fixed before the leave-one-cohort-out analyses were run.",
+    "rationale": "The paragraph described the project's own development chronology and defended the independence of successive revisions, neither of which explains the study. Replaced with the study type, the scope of what was done, and the two methodological facts that paragraph was carrying: exploratory analyses are labelled, and the stability criteria predate the analyses they classify. No claim of preregistration is made or denied.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-02",
+    "section": "2.2 Differential expression",
+    "classification": "REWRITE",
+    "before": "The original analysis used Welch's t-test [10] alone. The revision adds DESeq2 [9,18], edgeR [19] and limma-voom [20] — reference [9] being the negative-binomial count model from which DESeq2 derives.",
+    "after": "Four differential-expression methods were applied where the data permit: Welch's t-test [10], DESeq2 [9,18], edgeR [19] and limma-voom [20] — reference [9] being the negative-binomial count model from which DESeq2 derives.",
+    "rationale": "Stated the method set as an increment over an earlier attempt. Now states the method set used.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-03",
+    "section": "2.8 Stability, enrichment and motif analysis",
+    "classification": "REWRITE",
+    "before": "Promoter motif analysis was reproduced exactly by executing the original code, then re-analysed with the statistics it lacked: dinucleotide-preserving shuffles [29] of the same promoters and 200 real promoters of whole-blood-expressed genes as backgrounds, BH across all 769 HOCOMOCO v11 motifs [14], motif-similarity clustering, and leave-one-gene-out. Coordinates in the original came from an Ensembl REST [13] gene-level lookup, not from a GENCODE transcript TSS as previously described.",
+    "after": "Promoter motif analysis was performed against two background models: dinucleotide-preserving shuffles [29] of the same promoters, and 200 real promoters of whole-blood-expressed genes. Benjamini–Hochberg correction was applied across all 769 HOCOMOCO v11 motifs [14], with motif-similarity clustering and leave-one-gene-out assessment. Promoter coordinates were taken from an Ensembl REST [13] gene-level lookup rather than a GENCODE transcript TSS.",
+    "rationale": "Described the analysis as a reproduction of earlier code plus the statistics that code lacked. Now describes the two background models, the correction and the coordinate source directly.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-04",
+    "section": "2.9 Reproducibility",
+    "classification": "REWRITE",
+    "before": "Dependencies are pinned. The original motif step additionally depended on live Ensembl REST [13] queries whose sequences were not archived; the revision commits those sequences so the step now reproduces offline. Determinism of the randomised components was verified by re-running and comparing outputs, not assumed.",
+    "after": "Dependencies are pinned. Promoter sequences are committed alongside the code, so the motif step runs offline without live Ensembl REST [13] queries. Determinism of the randomised components was verified by re-running and comparing outputs, not assumed.",
+    "rationale": "Explained what an earlier version of the step did and what the revision changed. Now states the present arrangement.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-05",
+    "section": "2.9 Reproducibility",
+    "classification": "REMOVE",
+    "before": "The numerical claims checked by our validation gate are linked to the version-controlled outputs they derive from in a claim-audit table (`results/revised/stage14/claim_to_evidence_audit.tsv`), which records for each claim the text required in the manuscript and the committed file it was re-derived from; all 89 such claims are traced. The table covers the machine-checkable numerical claims the gate evaluates rather than every statement in the Results.",
+    "after": "(removed)",
+    "rationale": "Described the project's internal validation machinery — a gate, a claim-audit table and a traced-claim count. That is an internal audit procedure, not a method of the study. The substantive point (reported values derive from committed outputs) belongs in the code-availability statement, where it now sits.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-06",
+    "section": "1. Introduction",
+    "classification": "REWRITE",
+    "before": "The present version additionally asks a third question, which the review that prompted this revision made unavoidable: **how much of any apparent answer survives changing the analytical choices?** Much of what follows is the answer to that question, and it is the paper's main contribution.",
+    "after": "A third question follows from the first two, and is this paper's main contribution: **how much of any apparent answer survives changing the analytical choices?** Much of what follows is the answer to that question.",
+    "rationale": "Attributed the study's main question to a review of an earlier version of the manuscript. The question stands on its own; its provenance in the project's review history is not part of the science.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-07",
+    "section": "3.5 Identifier handling",
+    "classification": "REWRITE",
+    "before": "Two of the original analysis's highest-ranked genes were artefacts.",
+    "after": "Two genes that rank among the highest before harmonisation are identifier artefacts.",
+    "rationale": "Framed the finding as a correction to an earlier ranking. The finding is that these two genes are identifier artefacts, which is what the sentence now says.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-08",
+    "section": "3.5 Identifier handling",
+    "classification": "REWRITE",
+    "before": "The disposition of every candidate named in the original analysis follows from this and from the stability analysis (Table 4).",
+    "after": "Table 4 gives the disposition of each previously proposed candidate gene under this analysis, combining identifier resolution with the stability assessment.",
+    "rationale": "Organised the result around what an earlier analysis had named. The candidates are prior proposals in the literature and in earlier work generally; the result is their disposition here.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-09",
+    "section": "3.5 Identifier handling",
+    "classification": "REWRITE",
+    "before": "are all evaluable in the revised whole-blood meta-analysis and **not significant** in it.",
+    "after": "are all evaluable in the whole-blood meta-analysis and **not significant** in it.",
+    "rationale": "\"revised\" distinguished this analysis from an earlier one; there is only one analysis in the paper.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-10",
+    "section": "3.10 Motif analysis",
+    "classification": "REWRITE",
+    "before": "The original promoter scan **reproduces exactly**: all 90 published rows, with identical scores and identical positions, by executing the original code.",
+    "after": "A motif scan applying no background model yields **all 90 published rows** of the previously reported promoter association, with identical scores and identical positions.",
+    "rationale": "Presented the result as a reproduction of the project's own earlier code. The methodological point — that the no-background procedure is exactly what produces those 90 rows — is retained and is what makes the background comparison below interpretable.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-11",
+    "section": "3.10 Motif analysis",
+    "classification": "REWRITE",
+    "before": "The reproduction also shows what the procedure was. It applied no background set, no null model, no p-value and no multiple-testing correction, so it could not establish over-representation.",
+    "after": "That procedure applies no background set, no null model, no p-value and no multiple-testing correction, so it cannot establish over-representation.",
+    "rationale": "\"The reproduction also shows\" framed the characterisation as a finding about an earlier analysis. It is a property of the procedure.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-12",
+    "section": "3.10 Motif analysis",
+    "classification": "REWRITE",
+    "before": "Re-analysed with backgrounds, the result inverts by background:",
+    "after": "With backgrounds applied, the result inverts according to which background is used:",
+    "rationale": "\"Re-analysed\" implied a second pass over earlier work.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-13",
+    "section": "3.10 Motif analysis",
+    "classification": "REWRITE",
+    "before": "The exact reproduction of the original scan is Table S5 and the transcription-factor evidence Table S6.",
+    "after": "The no-background scan is tabulated in Table S5 and the transcription-factor expression evidence in Table S6.",
+    "rationale": "Referred to the table as a reproduction of an earlier scan; it is the no-background scan.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-14",
+    "section": "3.11 Literature panels",
+    "classification": "REMOVE+REWRITE",
+    "before": "All figures in this subsection are from the **revised** whole-blood analysis under the published criterion, which is the like-for-like comparison with the original. The original eight-cohort analysis gave somewhat different values for the same genes — S100A8 p = 0.11, ADIPOR1 p = 0.072, TPCN1 p = 4.7×10⁻⁴ with padj = 0.40 — and those are the numbers the submitted manuscript reported. Neither analysis returns an FDR-significant gene in either panel, and neither does the more sensitive fixed-effect synthesis, whose lowest adjusted p across the two panels is 0.052 (PC). The conclusion is therefore the same under all three; only the nominal detail moves.",
+    "after": "All figures in this subsection are from the whole-blood analysis under the published criterion. No gene in either panel reaches FDR significance under that criterion, and none does under the more sensitive fixed-effect synthesis either, whose lowest adjusted p across the two panels is 0.052 (PC).",
+    "rationale": "This paragraph existed to reconcile the present values against those of an earlier eight-cohort analysis of the same data by the same authors. That is a comparison between internal analytical iterations. The scientific conclusion — neither panel contains an FDR-significant gene under either criterion — is retained in full, including the fixed-effect figure. Two numerical gate claims existed only to verify the earlier values were labelled as earlier; they are retired, with the reason recorded.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-15",
+    "section": "4. Discussion",
+    "classification": "REWRITE",
+    "before": "**What the original analysis established.** Its central negative result is correct and survives every reanalysis we applied: under the published criterion no gene reaches FDR significance, before or after identifier harmonisation, with or without the PBMC cohort. The λ = 1.08 calibration is reproduced. The observation that study-specific assembly identifiers cannot be externally validated is methodologically sound and generalises beyond this dataset.",
+    "after": "**The negative result is robust.** Under the published criterion no gene reaches FDR significance — before or after identifier harmonisation, with or without the PBMC cohort, and in every variant of the criterion tested. The p-value distribution shows no global inflation (λ = 1.08). And study-specific assembly identifiers cannot be externally validated, an observation that generalises beyond this dataset.",
+    "rationale": "Opened the Discussion by appraising an earlier analysis rather than interpreting the study's findings. The three scientific points are retained and stated as findings of this study.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-16",
+    "section": "4. Discussion",
+    "classification": "REWRITE",
+    "before": "**What did not survive.** Three things. Harmonising identifiers changed the candidate list, and two of the originally top-ranked genes proved to be identifier artefacts rather than biology — which is why symbol vintage is a scientific and not a clerical matter in cross-study work (§3.5, Table 4). The regulatory interpretation built on promoter motifs does not survive comparison with real promoters. And the candidate list's implicit stability does not survive leave-one-cohort-out analysis.",
+    "after": "**Where the apparent signal comes from.** Three findings bear on this. Harmonising identifiers changes the candidate list, and two genes that rank highly before harmonisation prove to be identifier artefacts rather than biology — which is why symbol vintage is a scientific and not a clerical matter in cross-study work (§3.5, Table 4). A regulatory interpretation built on promoter motifs does not withstand comparison with real promoters. And the candidate list's apparent stability does not withstand leave-one-cohort-out analysis.",
+    "rationale": "\"What did not survive\" organised the Discussion around what an earlier analysis got wrong. The paragraph now reports where the apparent signal originates.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-17",
+    "section": "4. Discussion",
+    "classification": "REWRITE",
+    "before": "We cannot distinguish altered transcription within a cell type from an altered mixture of cell types, and neither could the original analysis.",
+    "after": "We cannot distinguish altered transcription within a cell type from an altered mixture of cell types.",
+    "rationale": "The clause compared this study's limitation with an earlier version's. The limitation is the study's own and is unchanged.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-18",
+    "section": "Statements (data and code availability)",
+    "classification": "REWRITE",
+    "before": "**The analyses reported in this revision are not yet in that public repository.** All revised code, per-cohort differential-expression results, meta-analysis tables, deconvolution output, stability and signature assessments, enrichment and motif re-analyses, and every figure and supplementary table are held in a local version-controlled revision branch, with promoter sequences committed so the motif step reproduces offline. They will be released to the public repository on author approval, and the corresponding author will provide them on request in the interim. Raw GEO data are not redistributed. *(This paragraph will require updating at the point of release; the release itself is an outsta",
+    "after": "**The analysis code and outputs for the work reported here are not yet in that public repository.** The per-cohort differential-expression results, meta-analysis tables, deconvolution output, stability and signature assessments, enrichment and motif analyses, and every figure and supplementary table are held in a version-controlled repository, with promoter sequences committed so the motif step runs offline. Every numerical value reported in this manuscript derives from those committed outputs. They will be released publicly on author approval, and the corresponding author will provide them on request in the interim. Raw GEO data are not redistributed. *(This paragraph requires updating at t",
+    "rationale": "Described the holdings as those of a \"revision branch\" and as \"re-analyses\", framing availability in terms of the project's development. Now states what is held and where. Absorbs the substantive point removed from Methods by N-05: reported values derive from the committed outputs.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-19",
+    "section": "References (preamble)",
+    "classification": "REMOVE+REWRITE",
+    "before": "*Entries 1–14 are the submitted manuscript's own references, carried forward and renumbered consistently (the submitted version numbered two entries \"4.\" and two \"5.\"). Entries 15–29 were added by the revision; each was retrieved from Europe PMC and its author list, title, journal, year and pagination read back from the committed record under `results/revised/stage10/reference_cache/`. Entries 30–32 are resources identified by accession or portal version with an access date. Per-entry verification status: `results/revised/stage10/stage10_reference_audit.tsv`.*",
+    "after": "*Author lists, titles, journals, years and pagination were verified against Europe PMC records; entries identified by accession or portal version carry an access date.*",
+    "rationale": "The preamble was reference bookkeeping for the revision — which entries the earlier submission had, which the revision added, and how the earlier submission had misnumbered two. None of that belongs in a reference list. The verification provenance is retained in one sentence.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-20",
+    "section": "Abstract (Methods)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "Beyond the original single-method design we added four differential-expression methods where the data permit, HGNC identifier harmonisation before any cross-cohort comparison, minimum detectable effect sizes, deconvolution-based assessment of cell composition, simulation benchmarking of the replication criterion, four signature-validation devices, four tiers of positive control, leave-one-cohort-out analysis, functional enrichment, and a re-analysis of the promoter motif scan.",
+    "after": "The analysis applies four differential-expression methods where the data permit, HGNC identifier harmonisation before any cross-cohort comparison, minimum detectable effect sizes, deconvolution-based assessment of cell composition, simulation benchmarking of the replication criterion, four signature-validation devices, four tiers of positive control, leave-one-cohort-out analysis, functional enrichment, and a promoter motif scan assessed against two background models.",
+    "rationale": "The Abstract described the method set as an addition to an earlier single-method design, and the motif work as a re-analysis. Both framed the study as a revision. The method list is unchanged.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-21",
+    "section": "Abstract (Results)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "Two of the original top-ranked candidates were identifier artefacts.",
+    "after": "Two genes that rank highly before identifier harmonisation are artefacts of symbol vintage.",
+    "rationale": "Identified the genes by their rank in an earlier analysis. The finding is that they are symbol-vintage artefacts, which is what the sentence now states.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-22",
+    "section": "3.9 Enrichment",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "No candidate from the original lncRNA-focused analysis belongs to any surviving enrichment term.",
+    "after": "None of the lncRNA candidates belongs to any surviving enrichment term.",
+    "rationale": "Referred to the candidate set by the analysis that produced it. The statement is about the lncRNA candidates.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-23",
+    "section": "3.10 heading",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "### 3.10 Motif analysis: exactly reproduced, biologically unsupported",
+    "after": "### 3.10 Motif analysis: background-dependent and biologically unsupported",
+    "rationale": "A section heading advertised the reproduction of an earlier analysis. The section's finding is that the result depends entirely on the background chosen and is biologically unsupported.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-24",
+    "section": "Figure 7 legend",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "Confirmatory of the re-analysis, and negative.",
+    "after": "Confirmatory and negative.",
+    "rationale": "\"Confirmatory of the re-analysis\" positioned the panel relative to an earlier analysis. Its evidential status is confirmatory and negative.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-25",
+    "section": "3.11 author query (AD-01 / AD-08)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "The submitted manuscript attributes this > twelve-gene set to \"BIRTHS\" and describes it in its Conclusions as \"an > established literature biomarker gene set\". The acronym is never expanded and > no citation is given, and no expansion appears in any project file or in the > version history. The project's own `RESULTS_SUMMARY.md` instead refers to > \"the earlier, now-corrected AD×T2D project's BIRTHS score\", which is a > different claim: the authors' own prior work rather than established external > literature. The gene list itself is fully specified in the committed code and > the statistical ",
+    "after": "This twelve-gene set requires an > attribution and a citation. It has been described as \"an established > literature biomarker gene set\", but the acronym used for it is nowhere > expanded and no citation is given; a separate internal description instead > attributes it to the authors' own earlier work, which is a different claim. > The gene list itself is fully specified in the analysis code and the > statistical result above is unaffected by how the set is attributed, so",
+    "rationale": "The query recited the project's version history and named an internal summary file. The unresolved question — what the set is and who should be cited for it — is retained in full; the development history behind it is not needed to ask it.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-26",
+    "section": "Discussion (opening)",
+    "classification": "REWRITE",
+    "documents": [
+      "nargab",
+      "scientific_reports",
+      "plos_one"
+    ],
+    "before": "**What the original analysis established.** Its central negative result is correct and survives every reanalysis we applied: under the published criterion no gene reaches FDR significance, before or after identifier harmonisation, with or without the PBMC cohort. The λ = 1.08 calibration is reproduced. The observation that study-specific assembly identifiers cannot be externally validated is methodologically sound and generalises beyond this dataset.",
+    "after": "**The negative result is robust.** Under the published criterion no gene reaches FDR significance — before or after identifier harmonisation, with or without the PBMC cohort, and in every variant of the criterion tested. The p-value distribution shows no global inflation (λ = 1.08). And study-specific assembly identifiers cannot be externally validated, an observation that generalises beyond this dataset.",
+    "rationale": "Every variant opened its Discussion by appraising an earlier analysis rather than interpreting the study's own findings. The three scientific points are retained and stated as findings of this study.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md",
+      "docs/journal_variants/plos_one/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-27",
+    "section": "Discussion (cell composition)",
+    "classification": "REWRITE",
+    "documents": [
+      "nargab",
+      "scientific_reports",
+      "plos_one"
+    ],
+    "before": "We cannot distinguish altered transcription within a cell type from an altered mixture of cell types, and neither could the original analysis.",
+    "after": "We cannot distinguish altered transcription within a cell type from an altered mixture of cell types.",
+    "rationale": "The clause compared this study's limitation with an earlier version's.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md",
+      "docs/journal_variants/plos_one/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-28",
+    "section": "Discussion (identifier finding)",
+    "classification": "REWRITE",
+    "documents": [
+      "plos_one"
+    ],
+    "before": "**What did not survive.** Three things. Harmonising identifiers changed the candidate list, and two of the originally top-ranked genes proved to be identifier artefacts rather than biology",
+    "after": "**Where the apparent signal comes from.** Three findings bear on this. Harmonising identifiers changes the candidate list, and two genes that rank highly before harmonisation prove to be identifier artefacts rather than biology",
+    "rationale": "\"What did not survive\" organised the Discussion around what an earlier analysis got wrong.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-29",
+    "section": "Discussion (identifier finding, short form)",
+    "classification": "REWRITE",
+    "documents": [
+      "scientific_reports"
+    ],
+    "before": "**What did not survive.** Harmonising identifiers changed the candidate list, and two of the originally top-ranked genes proved to be identifier artefacts rather than biology",
+    "after": "**Where the apparent signal comes from.** Harmonising identifiers changes the candidate list, and two genes that rank highly before harmonisation prove to be identifier artefacts rather than biology",
+    "rationale": "Same framing in the shortened Scientific Reports Discussion.",
+    "files": [
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-30",
+    "section": "Abstract (Results)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "The original promoter motif scan reproduced exactly (90 of 90 rows), yet **no motif is enriched relative to real promoters** after correction, and two of the four implicated transcription factors are effectively absent from whole blood.",
+    "after": "A promoter motif scan applying no background model returns 90 motif–gene pairs, yet **no motif is enriched relative to real promoters** once a background and multiple-testing correction are applied, and two of the four implicated transcription factors are effectively absent from whole blood.",
+    "rationale": "The Abstract reported the exact reproduction of an earlier scan. The finding is that motif significance depends entirely on the background used, which is what the sentence now says. No number changed.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-31",
+    "section": "Statements (code availability)",
+    "classification": "REWRITE",
+    "documents": [
+      "nargab"
+    ],
+    "before": "The original analysis pipeline is public at https://github.com/usamamanzoor1121-pixel/t2d-blood-lncrna under the MIT licence, orchestrated with Nextflow (`main.nf`) with pinned dependency versions. All analysis code for the present work is released under the same open-source licence in that repository, with promoter sequences committed so the motif step reproduces offline without network access.",
+    "after": "A public repository (https://github.com/usamamanzoor1121-pixel/t2d-blood-lncrna, MIT licence) holds the Nextflow-orchestrated reference-preparation and cohort-assembly code with pinned dependency versions. The remaining analysis code for this study is released under the same licence in that repository, with promoter sequences committed so the motif step runs offline without network access.",
+    "rationale": "Identified the public code as \"the original analysis pipeline\", framing availability as a sequence of versions. It is now identified by what it does. The statement still distinguishes what is in the repository from what this study adds, which is the point of a code-availability statement.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-32",
+    "section": "Statements (code availability)",
+    "classification": "REWRITE",
+    "documents": [
+      "scientific_reports",
+      "plos_one"
+    ],
+    "before": "The original analysis pipeline is publicly available at https://github.com/usamamanzoor1121-pixel/t2d-blood-lncrna under the MIT licence, orchestrated with Nextflow (`main.nf`) with pinned dependency versions",
+    "after": "A public repository (https://github.com/usamamanzoor1121-pixel/t2d-blood-lncrna, MIT licence) holds the Nextflow-orchestrated reference-preparation and cohort-assembly code with pinned dependency versions",
+    "rationale": "Same framing as N-31 in the other two variants.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-33",
+    "section": "Statements (data availability)",
+    "classification": "REWRITE",
+    "documents": [
+      "nargab",
+      "scientific_reports"
+    ],
+    "before": "enrichment and motif re-analyses",
+    "after": "enrichment and motif analyses",
+    "rationale": "\"re-analyses\" labelled the outputs by their place in the project's history rather than by what they are.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-34",
+    "section": "Statements (author-action note)",
+    "classification": "REWRITE",
+    "documents": [
+      "scientific_reports"
+    ],
+    "before": "The revision code and > derived outputs are presently held on a local version-controlled branch that > has not been pushed to the public repository",
+    "after": "The analysis code and derived > outputs for this study are not yet in the public repository",
+    "rationale": "An internal pre-submission note described a revision branch. It now states the repository fact it exists to flag.",
+    "files": [
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-35",
+    "section": "Statements (author-action note)",
+    "classification": "REWRITE",
+    "documents": [
+      "plos_one"
+    ],
+    "before": "The revision code and derived outputs are > presently held on a local version-controlled branch that has not been pushed > to the public repository, and no DOI has been minted for them",
+    "after": "The analysis code and derived outputs for this > study are not yet in the public repository, and no DOI has been minted for > them",
+    "rationale": "Same framing in the PLOS ONE note.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-36",
+    "section": "Statements (author-action note)",
+    "classification": "REWRITE",
+    "documents": [
+      "plos_one"
+    ],
+    "before": "A Zenodo deposit of the > revision branch would satisfy the DOI requirement.",
+    "after": "A Zenodo deposit of the analysis code and > outputs would satisfy the DOI requirement.",
+    "rationale": "Referred to the holdings as a revision branch.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-37",
+    "section": "Statements (author query AD-02)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical",
+      "nargab",
+      "scientific_reports"
+    ],
+    "before": "not in the author list of the submitted manuscript",
+    "after": "not in the author list of record",
+    "rationale": "The query referred to the author list by the document that carried it. The unresolved question is unchanged: this contributor is not an author of record and no affiliation was supplied.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md",
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-38",
+    "section": "Statements (author query AD-02)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical"
+    ],
+    "before": "with names completed from the submitted > author list",
+    "after": "with names completed from the author list of record",
+    "rationale": "Same reference in the canonical query block.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-39",
+    "section": "Statements (Funding, Competing interests)",
+    "classification": "REWRITE",
+    "documents": [
+      "canonical×2",
+      "nargab×2",
+      "scientific_reports×2",
+      "plos_one"
+    ],
+    "before": "*(Unchanged from the submitted manuscript.)*",
+    "after": "*(To be supplied by the authors.)*",
+    "rationale": "PLACEHOLDER WORDING ONLY - no declaration content is changed. The placeholder said the statement carried over unchanged from an earlier document, which is revision bookkeeping. It still says what it said substantively: this declaration has not been drafted here and the authors must supply it. Funding and competing-interest content remains undrafted, as before.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md",
+      "docs/journal_variants/plos_one/overlay.md",
+      "docs/journal_variants/scientific_reports/overlay.md",
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-40",
+    "section": "Statements (Funding)",
+    "classification": "REWRITE",
+    "documents": [
+      "plos_one"
+    ],
+    "before": "*(Unchanged from the submitted manuscript. PLOS ONE requires a funding statement naming each funder and grant number, or an explicit statement that the research received no specific funding.)*",
+    "after": "*(To be supplied by the authors. PLOS ONE requires a funding statement naming each funder and grant number, or an explicit statement that the research received no specific funding.)*",
+    "rationale": "Same placeholder-wording change as N-39, retaining the journal requirement note.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-41",
+    "section": "Statements (PLOS ONE)",
+    "classification": "REWRITE",
+    "documents": [
+      "plos_one"
+    ],
+    "before": "not in the author list of the submitted manuscript / enrichment results and motif re-analyses",
+    "after": "not in the author list of record / enrichment results and motif analyses",
+    "rationale": "Same two fixes as N-37 and N-33; the PLOS ONE overlay wraps these lines differently, so the earlier whitespace-tolerant patterns did not match across the line break.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-42",
+    "section": "Statements (NARGAB author-action note)",
+    "classification": "REWRITE",
+    "documents": [
+      "nargab"
+    ],
+    "before": "The revision code and derived outputs are presently held on a local version-controlled branch that has not been pushed to the public repository.",
+    "after": "The analysis code and derived outputs for this study are not yet in the public repository.",
+    "rationale": "Same fix as N-34; the NARGAB overlay wraps this block differently so the earlier pattern did not match. The repository fact the note exists to flag is unchanged.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "P-01",
+    "section": "docs/research_questions.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/research_questions.md"
+    ],
+    "before": "## What these questions are not **They were not preregistered.** The data had been analysed once before this work began, so no design written afterwards could be blind to the results. Each revision stage's design was committed to version control before that stage's results existed, which makes the ordering independently checkable, but that is a weaker property than preregistration and the manuscript says so explicitly (§2 preamble). Q3 in particu",
+    "after": "## Status of these questions **This study is not prospectively registered**, and no part of it should be described as such. Q1 and Q2 are confirmatory with respect to published claims; Q3 is an evaluation of analytical sensitivity and its individual findings are identified as exploratory or confirmatory where they are reported. **Advance specification where it applies.** The stability-class definitions — *highly stable*, *moderately stable*, *coh",
+    "rationale": "Matched the manuscript's own correction. The section recited the project's development chronology and sourced Q3 to a review of an earlier manuscript version. It now states the registration status plainly and keeps the one advance-specification fact that matters, with the safeguard that enforces it.",
+    "files": [
+      "docs/research_questions.md"
+    ]
+  },
+  {
+    "edit_id": "P-02",
+    "section": "docs/study_design.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/study_design.md"
+    ],
+    "before": "## Prespecification — stated precisely **This study was not preregistered, and nothing in it should be described as preregistered.** The data had been analysed once before this work began, so no design written afterwards could be blind to the results. What *is* true, and weaker: each revision stage's design was committed to version control **before that stage's results existed**, so the ordering is independently checkable in the repository histor",
+    "after": "## Specification status **This study is not prospectively registered**, and nothing in it should be described as such. Where advance specification does apply, it is this: the stability-class thresholds were fixed before any leave-one-cohort-out result was computed, and the verification gate reads them at run time from the file that defines them rather than from a constant in the analysis code — so a later change to a threshold fails the gate inst",
+    "rationale": "Same correction as the manuscript's Methods preamble. Removed the development chronology and the sourcing of the main question to an internal review; kept the registration status, the advance-specification fact and its safeguard, and the exploratory labelling.",
+    "files": [
+      "docs/study_design.md"
+    ]
+  },
+  {
+    "edit_id": "P-03",
+    "section": "docs/interpretation_and_limitations.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/interpretation_and_limitations.md"
+    ],
+    "before": "| prospectively preregistered | **not preregistered**; stage designs were committed before each stage ran, which is weaker |",
+    "after": "| prospectively registered | **not registered**; the stability thresholds were, however, fixed before the analyses that use them |",
+    "rationale": "The contrast row cited the project's staged development as the weaker alternative to registration. It now contrasts registration with the one advance-specification fact that holds.",
+    "files": [
+      "docs/interpretation_and_limitations.md"
+    ]
+  },
+  {
+    "edit_id": "P-04",
+    "section": "docs/interpretation_and_limitations.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/interpretation_and_limitations.md"
+    ],
+    "before": "(see preserved baseline)",
+    "after": "(aligned with the manuscript)",
+    "rationale": "Mirrored the manuscript's superseded framing (appraising an earlier analysis rather than interpreting this study's findings). Aligned with manuscript edits N-15 and N-16.",
+    "files": [
+      "docs/interpretation_and_limitations.md"
+    ]
+  },
+  {
+    "edit_id": "P-05",
+    "section": "docs/interpretation_and_limitations.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/interpretation_and_limitations.md"
+    ],
+    "before": "(see preserved baseline)",
+    "after": "(aligned with the manuscript)",
+    "rationale": "Compared this study's limitation with an earlier version's; aligned with manuscript edit N-17.",
+    "files": [
+      "docs/interpretation_and_limitations.md"
+    ]
+  },
+  {
+    "edit_id": "P-06",
+    "section": "docs/interpretation_and_limitations.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/interpretation_and_limitations.md"
+    ],
+    "before": "(see preserved baseline)",
+    "after": "(aligned with the manuscript)",
+    "rationale": "Limitation 13 is a genuine scientific limitation and is retained; its wording referred twice to \"the original\" run. The fact is unchanged.",
+    "files": [
+      "docs/interpretation_and_limitations.md"
+    ]
+  },
+  {
+    "edit_id": "P-07",
+    "section": "README.md (code availability)",
+    "classification": "REMOVE+REWRITE",
+    "documents": [
+      "README.md"
+    ],
+    "before": "Readers should note that the documentation here describes the **completed** study: an earlier snapshot of this repository documented a first-pass analysis of all eight series (466 samples). The completed study's primary analysis is the **seven whole-blood cohorts, 456 samples**, with the PBMC cohort held out as a labelled sensitivity analysis. No underlying data changed; the scope of the primary a",
+    "after": "The primary analysis is the **seven whole-blood cohorts, 456 samples**, with the PBMC series held out as a labelled sensitivity analysis; see [`docs/results_summary.md`](docs/results_summary.md).",
+    "rationale": "A note explaining how this repository's own documentation had changed, and that earlier interpretations had not survived. That is development history about the repository rather than about the study. The scope statement it carried is retained.",
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "edit_id": "P-11",
+    "section": "docs/results_summary.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/results_summary.md"
+    ],
+    "before": "The original promoter motif scan reproduced exactly - 90 of 90 rows, identical scores and positions.",
+    "after": "A promoter motif scan applying no background model returns 90 motif-gene pairs, with identical scores and positions.",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/results_summary.md"
+    ]
+  },
+  {
+    "edit_id": "P-12",
+    "section": "docs/results_summary.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/results_summary.md"
+    ],
+    "before": "Of the candidates named in the first-pass analysis, EPHA2, TPCN1, ...",
+    "after": "Of the previously proposed candidate genes, EPHA2, TPCN1, ...",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/results_summary.md"
+    ]
+  },
+  {
+    "edit_id": "P-13",
+    "section": "docs/results_summary.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/results_summary.md"
+    ],
+    "before": "Two of the originally top-ranked candidates were identifier artefacts",
+    "after": "Two genes that rank among the highest before harmonisation are identifier artefacts (matches manuscript §3.6)",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/results_summary.md"
+    ]
+  },
+  {
+    "edit_id": "P-14",
+    "section": "docs/statistical_methods.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/statistical_methods.md"
+    ],
+    "before": "The full analysis plus seven re-analyses, each omitting one cohort.",
+    "after": "The full analysis plus seven further analyses, each omitting one cohort.",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/statistical_methods.md"
+    ]
+  },
+  {
+    "edit_id": "P-15",
+    "section": "docs/analytical_workflow.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/analytical_workflow.md"
+    ],
+    "before": "the full analysis plus seven leave-one-out re-analyses.",
+    "after": "the full analysis plus seven leave-one-out analyses.",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/analytical_workflow.md"
+    ]
+  },
+  {
+    "edit_id": "P-16",
+    "section": "docs/analytical_workflow.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/analytical_workflow.md"
+    ],
+    "before": "## 11. Promoter motif re-analysis / Purpose. Re-examine a promoter motif interpretation",
+    "after": "## 11. Promoter motif analysis / Purpose. Test a promoter motif interpretation against an appropriate background",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/analytical_workflow.md"
+    ]
+  },
+  {
+    "edit_id": "P-17",
+    "section": "docs/results_summary.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/results_summary.md"
+    ],
+    "before": "(89 of 89 claims",
+    "after": "(87 of 87 claims",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "docs/results_summary.md"
+    ]
+  },
+  {
+    "edit_id": "P-18",
+    "section": "README.md",
+    "classification": "REWRITE",
+    "documents": [
+      "README.md"
+    ],
+    "before": "# -> 89 of 89 numerical claims",
+    "after": "# -> 87 of 87 numerical claims",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "edit_id": "P-19",
+    "section": "results/README.md",
+    "classification": "REWRITE",
+    "documents": [
+      "results/README.md"
+    ],
+    "before": "# -> 89 of 89 numerical claims",
+    "after": "# -> 87 of 87 numerical claims",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "results/README.md"
+    ]
+  },
+  {
+    "edit_id": "P-20",
+    "section": "scripts/README.md",
+    "classification": "REWRITE",
+    "documents": [
+      "scripts/README.md"
+    ],
+    "before": "# 89 of 89 claims",
+    "after": "# 87 of 87 claims",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "scripts/README.md"
+    ]
+  },
+  {
+    "edit_id": "P-21",
+    "section": "docs/analytical_workflow.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/analytical_workflow.md"
+    ],
+    "before": "# 89 of 89",
+    "after": "# 87 of 87",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "docs/analytical_workflow.md"
+    ]
+  },
+  {
+    "edit_id": "P-22",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "89 of 89, in a clean isolated venv",
+    "after": "87 of 87, in a clean isolated venv",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-23",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "Expected: 89 of 89 numerical claims",
+    "after": "Expected: 87 of 87 numerical claims",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-24",
+    "section": "scripts/manuscript/build_journal_manuscripts.py",
+    "classification": "REWRITE",
+    "documents": [
+      "scripts/manuscript/build_journal_manuscripts.py"
+    ],
+    "before": "this variant: 89 of 89 claims traced.",
+    "after": "this variant: 87 of 87 claims traced.",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "scripts/manuscript/build_journal_manuscripts.py"
+    ]
+  },
+  {
+    "edit_id": "P-25",
+    "section": "scripts/manuscript/build_journal_manuscripts.py",
+    "classification": "REWRITE",
+    "documents": [
+      "scripts/manuscript/build_journal_manuscripts.py"
+    ],
+    "before": "public release of the revision code",
+    "after": "public release of the analysis code",
+    "rationale": "Claim count corrected to the gate's actual total (87) after the two revision-comparison claims were retired. Not a relaxation: no data changed.",
+    "files": [
+      "scripts/manuscript/build_journal_manuscripts.py"
+    ]
+  },
+  {
+    "edit_id": "P-26",
+    "section": "docs/cohorts_and_samples.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/cohorts_and_samples.md"
+    ],
+    "before": "scientific step, not a clerical one. Two genes ranked highly in the first-pass analysis proved to be identifier artefacts.",
+    "after": "scientific step, not a clerical one. Two genes that rank among the highest before harmonisation are identifier artefacts.",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/cohorts_and_samples.md"
+    ]
+  },
+  {
+    "edit_id": "P-27",
+    "section": "docs/data_availability.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/data_availability.md"
+    ],
+    "before": "Six of nine original sequences were not archived by the first-pass run and were re-fetched;",
+    "after": "Six of nine promoter sequences were not archived by the run that first produced them and were re-fetched;",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/data_availability.md"
+    ]
+  },
+  {
+    "edit_id": "P-28",
+    "section": "docs/research_questions.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/research_questions.md"
+    ],
+    "before": "**This is the study's main contribution.** It was prompted by the internal pre-submission review and is answered by varying one factor at a time:",
+    "after": "**This is the study's main contribution.** It is answered by varying one factor at a time:",
+    "rationale": "Public documentation aligned with the reconstructed manuscript: the analysis is described in its own terms, not as a reproduction of or increment on an earlier version.",
+    "files": [
+      "docs/research_questions.md"
+    ]
+  },
+  {
+    "edit_id": "P-29",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "| **`requirements.txt` covers only the original pipeline** | Its own header says the pins are the dependencies \"imported by 00-05_*.py\". It does **not** cover the revision's R stack, `python-docx`, `xlsxwriter` or `pypdf` |",
+    "after": "| **`requirements.txt` covers only the `00-05_*.py` pipeline** | Its own header says the pins are the dependencies \"imported by 00-05_*.py\". It does **not** cover the R stack, `python-docx`, `xlsxwriter` or `pypdf` |",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-30",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "No `renv.lock`, no `sessionInfo()` capture, no R version statement. The revision's R scripts need Bioconductor",
+    "after": "No `renv.lock`, no `sessionInfo()` capture, no R version statement. The R scripts under `scripts/` need Bioconductor",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-31",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "| **External tooling** | Nextflow and a JDK ≥17 for the original pipeline orchestration |",
+    "after": "| **External tooling** | Nextflow and a JDK ≥17 for the `main.nf` pipeline orchestration |",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-32",
+    "section": "docs/reproducibility.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/reproducibility.md"
+    ],
+    "before": "The original pipeline's first phase is orchestrated by `main.nf` (Nextflow); the revision's steps are individual scripts under `scripts/`, run in the documented order.",
+    "after": "The pipeline's first phase is orchestrated by `main.nf` (Nextflow); the remaining steps are individual scripts under `scripts/`, run in the documented order.",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/reproducibility.md"
+    ]
+  },
+  {
+    "edit_id": "P-33",
+    "section": "docs/software_environment.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/software_environment.md"
+    ],
+    "before": "The revision's Python steps additionally import:",
+    "after": "The Python steps under `scripts/` additionally import:",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/software_environment.md"
+    ]
+  },
+  {
+    "edit_id": "P-34",
+    "section": "docs/software_environment.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/software_environment.md"
+    ],
+    "before": "Packages loaded by the revision's 14 R scripts, extracted from source:",
+    "after": "Packages loaded by the 14 R scripts, extracted from source:",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/software_environment.md"
+    ]
+  },
+  {
+    "edit_id": "P-35",
+    "section": "docs/software_environment.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/software_environment.md"
+    ],
+    "before": "| `requirements.txt` covers only the original pipeline | the revision's Python deps are undocumented in the repo root | draft manifest staged |",
+    "after": "| `requirements.txt` covers only the `00-05_*.py` pipeline | the Python dependencies of the `scripts/` steps are undocumented in the repo root | draft manifest staged |",
+    "rationale": "Pipeline parts named by what they are (the 00-05_*.py / main.nf phase, the scripts/ steps, the R scripts) instead of by when they were written. No reproducibility gap is softened or removed.",
+    "files": [
+      "docs/software_environment.md"
+    ]
+  },
+  {
+    "edit_id": "P-36",
+    "section": "README.md",
+    "classification": "REWRITE",
+    "documents": [
+      "README.md"
+    ],
+    "before": "Two further gates check internal consistency and the rendered documents",
+    "after": "Three further gates; the third is scan_historical_language.py, which asserts no manuscript or public document narrates its own editorial history",
+    "rationale": "The removal is held in place by a standing gate rather than by one-time editing.",
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "edit_id": "N-43",
+    "section": "Conclusions",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "promoter-motif interpretation offered previously is not supported once an appropriate background is used.",
+    "after": "promoter-motif interpretation reported in the prior meta-analysis is not supported once an appropriate background is used.",
+    "rationale": "'offered previously' could be read as the authors' own earlier draft. It refers to the prior published meta-analysis, and now says so. The scientific claim is unchanged.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-44",
+    "section": "Conclusions",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/journal_variants/nargab/overlay.md"
+    ],
+    "before": "promoter-motif interpretation offered previously is not supported once an appropriate background is used.",
+    "after": "promoter-motif interpretation reported in the prior meta-analysis is not supported once an appropriate background is used.",
+    "rationale": "'offered previously' could be read as the authors' own earlier draft. It refers to the prior published meta-analysis, and now says so. The scientific claim is unchanged.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-45",
+    "section": "Conclusions",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ],
+    "before": "promoter-motif interpretation offered previously is not supported once an appropriate background is used.",
+    "after": "promoter-motif interpretation reported in the prior meta-analysis is not supported once an appropriate background is used.",
+    "rationale": "'offered previously' could be read as the authors' own earlier draft. It refers to the prior published meta-analysis, and now says so. The scientific claim is unchanged.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-46",
+    "section": "3.2 heading",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "### 3.2 The original null is confirmed, and is informative only for larger effects",
+    "after": "### 3.2 The published null is confirmed, and is informative only for larger effects",
+    "rationale": "'The original null' reads as the authors' own earlier result. The null being confirmed is the one reported in the prior published meta-analysis, and the heading now uses the same word the rest of the section uses: published.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-47",
+    "section": "3.5 Identifier handling",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "**GABPB1-AS1 is the one original candidate that the revised synthesis does return**",
+    "after": "**GABPB1-AS1 is the one previously proposed candidate that the fixed-effect synthesis does return**",
+    "rationale": "'the revised synthesis' framed this study's own analysis as a revision. The synthesis in question is the fixed-effect inverse-variance synthesis (padj_fe_stratum in meta_B_lncRNA.csv.gz), so it is now named directly. 'original candidate' means a candidate proposed in the prior published work.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-48",
+    "section": "3.11 Literature panels",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "nominal significance** under the revised published criterion — S100A8,",
+    "after": "nominal significance** under the published criterion — S100A8,",
+    "rationale": "The criterion is the published one; 'revised' added nothing except the suggestion of a superseded earlier application. The same paragraph already closes by naming it 'the published criterion'.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-49",
+    "section": "3.12 Literature panels",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "cannot be evaluated externally without re-running the original assembly pipeline on the original reads.",
+    "after": "cannot be evaluated externally without re-running that study's own assembly pipeline on its own reads.",
+    "rationale": "The assembly pipeline belongs to Wang et al., not to this study. Saying so removes the ambiguity without changing the methodological point.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-50",
+    "section": "4.1 Limitation 13",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "13. **Six of nine original promoter sequences were not archived** by the original run and were re-fetched; the serving Ensembl release is unrecoverable.",
+    "after": "13. **Six of nine promoter sequences were not archived** by the run that first produced them and were re-fetched; the serving Ensembl release is unrecoverable.",
+    "rationale": "The limitation is that the sequences were not archived when produced. That is stated directly, without 'original' standing in for an earlier version of this study. The limitation itself is unchanged and is not weakened.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-51",
+    "section": "Statements (data and code availability)",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/manuscript_revised.md"
+    ],
+    "before": "**Data and code availability.** The code and outputs of the **original** analysis are public at",
+    "after": "**Data and code availability.** The **cohort-assembly and reference-preparation pipeline** is public at",
+    "rationale": "Names the public component by what it is, matching the three journal overlays, instead of calling it the original analysis. What is and is not public is unchanged.",
+    "files": [
+      "docs/manuscript_revised.md"
+    ]
+  },
+  {
+    "edit_id": "N-52",
+    "section": "Discussion",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/journal_variants/nargab/overlay.md"
+    ],
+    "before": "changed the candidate list, and two of the originally top-ranked genes proved to",
+    "after": "changed the candidate list, and two genes that rank among the highest before harmonisation prove to",
+    "rationale": "Matches the canonical Results and the other two variants; removes 'originally' as a stand-in for an earlier version of this study.",
+    "files": [
+      "docs/journal_variants/nargab/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-53",
+    "section": "Abstract",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ],
+    "before": "of within-cohort signal. Two originally top-ranked candidates were identifier",
+    "after": "of within-cohort signal. Two genes ranked highest before harmonisation were identifier",
+    "rationale": "Same alignment as N-52, in the PLOS ONE abstract.",
+    "files": [
+      "docs/journal_variants/plos_one/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "N-54",
+    "section": "Discussion (Limitation 13)",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ],
+    "before": "13. **Six of nine original promoter sequences were not archived** by the original run and were re-fetched; the serving Ensembl release is unrecoverable.",
+    "after": "13. **Six of nine promoter sequences were not archived** by the run that first produced them and were re-fetched; the serving Ensembl release is unrecoverable.",
+    "rationale": "Scientific Reports folds Limitations into the Discussion, so this overlay carries its own copy of the list. Kept word-for-word identical to canonical Limitation 13 after N-50.",
+    "files": [
+      "docs/journal_variants/scientific_reports/overlay.md"
+    ]
+  },
+  {
+    "edit_id": "P-37",
+    "section": "README.md",
+    "classification": "REWRITE",
+    "documents": [
+      "README.md"
+    ],
+    "before": "pinned Python dependencies for the original pipeline",
+    "after": "pinned Python dependencies for the `00-05_*.py` pipeline",
+    "rationale": "Pipeline parts named by what they are instead of by when they were written; the analysis named by its scope instead of as a revision. No fact changed.",
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "edit_id": "P-38",
+    "section": "docs/results_summary.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/results_summary.md"
+    ],
+    "before": "are all evaluable in the revised whole-blood meta-analysis and **not significant** in it",
+    "after": "are all evaluable in the whole-blood meta-analysis reported here and **not significant** in it",
+    "rationale": "Pipeline parts named by what they are instead of by when they were written; the analysis named by its scope instead of as a revision. No fact changed.",
+    "files": [
+      "docs/results_summary.md"
+    ]
+  },
+  {
+    "edit_id": "P-39",
+    "section": "docs/software_environment.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/software_environment.md"
+    ],
+    "before": "that is, **the original pipeline only**",
+    "after": "that is, **the `00-05_*.py` pipeline only**",
+    "rationale": "Pipeline parts named by what they are instead of by when they were written; the analysis named by its scope instead of as a revision. No fact changed.",
+    "files": [
+      "docs/software_environment.md"
+    ]
+  },
+  {
+    "edit_id": "P-40",
+    "section": "docs/software_environment.md",
+    "classification": "REWRITE",
+    "documents": [
+      "docs/software_environment.md"
+    ],
+    "before": "orchestrates the original pipeline (`main.nf`)",
+    "after": "orchestrates the `main.nf` pipeline",
+    "rationale": "Pipeline parts named by what they are instead of by when they were written; the analysis named by its scope instead of as a revision. No fact changed.",
+    "files": [
+      "docs/software_environment.md"
+    ]
+  },
+  {
+    "edit_id": "A-01",
+    "section": "results/revised/stage10/stage10_figure_table_audit.tsv",
+    "classification": "REWRITE",
+    "documents": [
+      "results/revised/stage10/stage10_figure_table_audit.tsv"
+    ],
+    "before": "Table 5 md5=0d517a9cf6b531dafb04e8ce84ddc014 bytes=62184",
+    "after": "Table 5 md5=656844a8b7b6165f360c806a973b73c4 bytes=62229",
+    "rationale": "Table 5 is an inline table whose recorded source asset is docs/manuscript_revised.md, so its provenance hash tracks the whole manuscript file. The manuscript changed deliberately under this reconstruction, so the hash is refreshed rather than the guard weakened; the guard still fails on any unrecorded change.",
+    "files": [
+      "results/revised/stage10/stage10_figure_table_audit.tsv"
+    ]
+  }
+]

@@ -1,0 +1,514 @@
+[
+  {
+    "target": "canonical",
+    "check_id": "G1-lambda",
+    "description": "lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u03bb = 1\\.08 calibration is reproduced",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G2-simulation-fdr",
+    "description": "the simulation does NOT establish nominal 5% FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "does \\*\\*not\\*\\* demonstrate control at a nominal 5% level",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G3-transfer-dependence",
+    "description": "the 624 transfer observations are dependent, not independent validation",
+    "status": "PASS",
+    "evidence_hedge_matched": "624",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G4-stability-not-replication",
+    "description": "moderate stability is NOT replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "Moderate stability is\\s+not replication",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G5-xcell",
+    "description": "xCell outputs are enrichment scores, not measured cell fractions",
+    "status": "PASS",
+    "evidence_hedge_matched": "enrichment scores, not absolute fractions",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G6-lncrna-testability",
+    "description": "lncRNA untestability is kept distinct from tested-but-not-significant",
+    "status": "PASS",
+    "evidence_hedge_matched": "closer to unanswered",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G7-granule",
+    "description": "the neutrophil-granule enrichment is hypothesis-generating, not independent replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "not independent replication",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G8-motif",
+    "description": "motif analysis establishes no transcription-factor or regulatory mechanism",
+    "status": "PASS",
+    "evidence_hedge_matched": "cannot support a regulatory claim",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "G9-txnip",
+    "description": "TXNIP remains a failed positive control",
+    "status": "PASS",
+    "evidence_hedge_matched": "One biological positive control failed\\*\\* \\(TXNIP",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-abstract::names the *highly stable* class",
+    "description": "abstract names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-abstract::names the *moderately stable* class",
+    "description": "abstract names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-abstract::states the highly-stable definition",
+    "description": "abstract states the highly-stable definition",
+    "status": "PASS",
+    "evidence_hedge_matched": "all seven leave-one-out analyses, with the effect within \u00b125%",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-abstract::states the moderately-stable count",
+    "description": "abstract states the moderately-stable count",
+    "status": "PASS",
+    "evidence_hedge_matched": "60 distinct protein-coding genes and one lncRNA \\(BAIAP2-DT\\)",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-abstract::states the moderately-stable threshold",
+    "description": "abstract states the moderately-stable threshold",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u22655 of 7",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-body::names the *highly stable* class",
+    "description": "body names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "canonical",
+    "check_id": "STAB-body::names the *moderately stable* class",
+    "description": "body names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G1-lambda",
+    "description": "lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u03bb = 1\\.08 calibration is reproduced",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G2-simulation-fdr",
+    "description": "the simulation does NOT establish nominal 5% FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "does \\*\\*not\\*\\* demonstrate control at a nominal 5% level",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G3-transfer-dependence",
+    "description": "the 624 transfer observations are dependent, not independent validation",
+    "status": "PASS",
+    "evidence_hedge_matched": "624",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G4-stability-not-replication",
+    "description": "moderate stability is NOT replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "is not independently replicated",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G5-xcell",
+    "description": "xCell outputs are enrichment scores, not measured cell fractions",
+    "status": "PASS",
+    "evidence_hedge_matched": "enrichment scores, not absolute fractions",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G6-lncrna-testability",
+    "description": "lncRNA untestability is kept distinct from tested-but-not-significant",
+    "status": "PASS",
+    "evidence_hedge_matched": "limited by testability",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G7-granule",
+    "description": "the neutrophil-granule enrichment is hypothesis-generating, not independent replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "not independent replication",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G8-motif",
+    "description": "motif analysis establishes no transcription-factor or regulatory mechanism",
+    "status": "PASS",
+    "evidence_hedge_matched": "cannot support a regulatory claim",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "G9-txnip",
+    "description": "TXNIP remains a failed positive control",
+    "status": "PASS",
+    "evidence_hedge_matched": "One biological positive control failed\\*\\* \\(TXNIP",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-abstract::names the *highly stable* class",
+    "description": "abstract names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-abstract::names the *moderately stable* class",
+    "description": "abstract names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-abstract::states the highly-stable definition",
+    "description": "abstract states the highly-stable definition",
+    "status": "PASS",
+    "evidence_hedge_matched": "all seven leave-one-out analyses, with the effect within \u00b125%",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-abstract::states the moderately-stable count",
+    "description": "abstract states the moderately-stable count",
+    "status": "PASS",
+    "evidence_hedge_matched": "60 distinct protein-coding genes and one lncRNA \\(BAIAP2-DT\\)",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-abstract::states the moderately-stable threshold",
+    "description": "abstract states the moderately-stable threshold",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u22655 of 7",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-body::names the *highly stable* class",
+    "description": "body names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "nargab",
+    "check_id": "STAB-body::names the *moderately stable* class",
+    "description": "body names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G1-lambda",
+    "description": "lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u03bb = 1\\.08 calibration is reproduced",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G2-simulation-fdr",
+    "description": "the simulation does NOT establish nominal 5% FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "does \\*\\*not\\*\\* demonstrate control at a nominal 5% level",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G3-transfer-dependence",
+    "description": "the 624 transfer observations are dependent, not independent validation",
+    "status": "PASS",
+    "evidence_hedge_matched": "624",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G4-stability-not-replication",
+    "description": "moderate stability is NOT replication",
+    "status": "FAIL",
+    "evidence_hedge_matched": null,
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G5-xcell",
+    "description": "xCell outputs are enrichment scores, not measured cell fractions",
+    "status": "PASS",
+    "evidence_hedge_matched": "enrichment scores, not absolute fractions",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G6-lncrna-testability",
+    "description": "lncRNA untestability is kept distinct from tested-but-not-significant",
+    "status": "PASS",
+    "evidence_hedge_matched": "limited by testability",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G7-granule",
+    "description": "the neutrophil-granule enrichment is hypothesis-generating, not independent replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "not independent replication",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G8-motif",
+    "description": "motif analysis establishes no transcription-factor or regulatory mechanism",
+    "status": "PASS",
+    "evidence_hedge_matched": "cannot support a regulatory claim",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "G9-txnip",
+    "description": "TXNIP remains a failed positive control",
+    "status": "PASS",
+    "evidence_hedge_matched": "One biological positive control failed\\*\\* \\(TXNIP",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-abstract::names the *highly stable* class",
+    "description": "abstract names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-abstract::names the *moderately stable* class",
+    "description": "abstract names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-abstract::states the highly-stable definition",
+    "description": "abstract states the highly-stable definition",
+    "status": "PASS",
+    "evidence_hedge_matched": "all seven leave-one-out analyses, with the effect within \u00b125%",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-abstract::states the moderately-stable count",
+    "description": "abstract states the moderately-stable count",
+    "status": "PASS",
+    "evidence_hedge_matched": "60 distinct protein-coding genes and one lncRNA \\(BAIAP2-DT\\)",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-abstract::states the moderately-stable threshold",
+    "description": "abstract states the moderately-stable threshold",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u22655 of 7",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-body::names the *highly stable* class",
+    "description": "body names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "scientific_reports",
+    "check_id": "STAB-body::names the *moderately stable* class",
+    "description": "body names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G1-lambda",
+    "description": "lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u03bb = 1\\.08 calibration is reproduced",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G2-simulation-fdr",
+    "description": "the simulation does NOT establish nominal 5% FDR control",
+    "status": "PASS",
+    "evidence_hedge_matched": "does \\*\\*not\\*\\* demonstrate control at a nominal 5% level",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G3-transfer-dependence",
+    "description": "the 624 transfer observations are dependent, not independent validation",
+    "status": "PASS",
+    "evidence_hedge_matched": "624",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G4-stability-not-replication",
+    "description": "moderate stability is NOT replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "is not independently replicated",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G5-xcell",
+    "description": "xCell outputs are enrichment scores, not measured cell fractions",
+    "status": "PASS",
+    "evidence_hedge_matched": "enrichment scores, not absolute fractions",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G6-lncrna-testability",
+    "description": "lncRNA untestability is kept distinct from tested-but-not-significant",
+    "status": "PASS",
+    "evidence_hedge_matched": "limited by testability",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G7-granule",
+    "description": "the neutrophil-granule enrichment is hypothesis-generating, not independent replication",
+    "status": "PASS",
+    "evidence_hedge_matched": "not independent replication",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G8-motif",
+    "description": "motif analysis establishes no transcription-factor or regulatory mechanism",
+    "status": "PASS",
+    "evidence_hedge_matched": "cannot support a regulatory claim",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "G9-txnip",
+    "description": "TXNIP remains a failed positive control",
+    "status": "PASS",
+    "evidence_hedge_matched": "One biological positive control failed\\*\\* \\(TXNIP",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-abstract::names the *highly stable* class",
+    "description": "abstract names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-abstract::names the *moderately stable* class",
+    "description": "abstract names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-abstract::states the highly-stable definition",
+    "description": "abstract states the highly-stable definition",
+    "status": "PASS",
+    "evidence_hedge_matched": "all seven leave-one-out analyses, with the effect within \u00b125%",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-abstract::states the moderately-stable count",
+    "description": "abstract states the moderately-stable count",
+    "status": "PASS",
+    "evidence_hedge_matched": "60 distinct protein-coding genes and one lncRNA \\(BAIAP2-DT\\)",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-abstract::states the moderately-stable threshold",
+    "description": "abstract states the moderately-stable threshold",
+    "status": "PASS",
+    "evidence_hedge_matched": "\u22655 of 7",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-body::names the *highly stable* class",
+    "description": "body names the *highly stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*highly stable\\*",
+    "forbidden_pattern_found": null
+  },
+  {
+    "target": "plos_one",
+    "check_id": "STAB-body::names the *moderately stable* class",
+    "description": "body names the *moderately stable* class",
+    "status": "PASS",
+    "evidence_hedge_matched": "\\*moderately stable\\*",
+    "forbidden_pattern_found": null
+  }
+]
