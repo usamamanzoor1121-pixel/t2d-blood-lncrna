@@ -1,0 +1,5 @@
+# The sha256 manifest must keep LF endings, or `sha256sum -c` on a POSIX
+# host appends a carriage return to every path and reports every file as
+# unreadable. core.autocrlf is true in this environment, so the exemption has
+# to be explicit.
+*.sha256 -text

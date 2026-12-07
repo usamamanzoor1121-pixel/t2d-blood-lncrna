@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+title: >-
+  Reproducibility of whole-blood transcriptomic signals in type 2 diabetes:
+  analysis code and outputs
+message: >-
+  If you use this code or these outputs, please cite the repository. The
+  manuscript reporting this analysis is not yet published and no preprint DOI has
+  been registered, so no article citation is given here.
+type: software
+abstract: >-
+  Analysis code, cohort metadata and committed analytical outputs for a reanalysis
+  of seven public whole-blood type 2 diabetes cohorts (456 samples; 239 cases, 217
+  controls), measuring how far reported transcriptomic conclusions depend on the
+  differential-expression method, the replication criterion, cohort inclusion,
+  gene-identifier handling and blood-cell composition, with particular attention to
+  the testability of long non-coding RNAs in the available public data.
+authors:
+  - given-names: Usama
+    family-names: Manzoor
+    affiliation: Jinnah Sindh Medical University
+  - given-names: Ayesha
+    family-names: Khalid
+    affiliation: Lahore College for Women University
+  - given-names: Yulia A.
+    family-names: Medvedeva
+    affiliation: Muhammad Bin Zaid University of Artificial Intelligence
+keywords:
+  - type 2 diabetes
+  - whole-blood transcriptome
+  - long non-coding RNA
+  - reproducibility
+  - cross-study meta-analysis
+  - replication criteria
+  - cell-composition confounding
+license: MIT
+repository-code: 'https://github.com/usamamanzoor1121-pixel/t2d-blood-lncrna'
+references:
+  - type: article
+    title: >-
+      Cross-Study Meta-Analysis of blood transcriptomes in type 2 diabetes
+    authors:
+      - family-names: Tkachenko
+        given-names: A. A.
+      - family-names: Tonyan
+        given-names: Z. N.
+      - family-names: Nasykhova
+        given-names: Y. A.
+    journal: International Journal of Molecular Sciences
+    year: 2025
+    volume: '26'
+    issue: '24'
+    start: '12046'
+    doi: 10.3390/ijms262412046
+# NOTES, deliberately recorded rather than resolved here:
+#
+# 1. No DOI, version or release date is given for this repository. None has been
+#    registered, and inventing one would be a false claim of archival deposit.
+#    If the code is archived (for example with Zenodo), add `doi:` and
+#    `date-released:` at that point.
+#
+# 2. The author list reproduces the manuscript's author list of record. One
+#    further contributor is credited in the manuscript's contributions statement
+#    but is not an author of record, and whether that person should be added as an
+#    author or acknowledged is an open author decision. This file must be updated
+#    once that is settled; it is not resolved by inference here.
+#
+# 3. `repository-code` points at the existing public repository. Note that at the
+#    time of writing that repository contains the first-pass pipeline; the
+#    analysis code for the completed study has not yet been released there. See
+#    docs/reproducibility.md.
