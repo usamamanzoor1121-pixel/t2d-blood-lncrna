@@ -1,0 +1,555 @@
+gene_set,database,background,term_id,term_name,n_input_genes,dominant_family,n_from_dominant_family,family_share,p_adj_without_family,single_family_driven
+S1,GO:BP,B1,GO:0071360,cellular response to exogenous dsRNA,3,,0,0.0,0.007111088800032693,False
+S1,GO:BP,B1,GO:0071359,cellular response to dsRNA,3,,0,0.0,0.007111088800032693,False
+S1,GO:BP,B1,GO:0043330,response to exogenous dsRNA,3,,0,0.0,0.00952678947422632,False
+S1,GO:BP,B1,GO:0043331,response to dsRNA,3,,0,0.0,0.010992907488897797,False
+S1,GO:BP,B2,GO:0071360,cellular response to exogenous dsRNA,3,,0,0.0,0.008561918690410257,False
+S1,GO:BP,B2,GO:0071359,cellular response to dsRNA,3,,0,0.0,0.008561918690410257,False
+S1,GO:BP,B2,GO:0043330,response to exogenous dsRNA,3,,0,0.0,0.01146245659454708,False
+S1,GO:BP,B2,GO:0043331,response to dsRNA,3,,0,0.0,0.013219531968665174,False
+S1,GO:BP,B3:welch_t,GO:0071360,cellular response to exogenous dsRNA,3,,0,0.0,0.007111088800032693,False
+S1,GO:BP,B3:welch_t,GO:0071359,cellular response to dsRNA,3,,0,0.0,0.007111088800032693,False
+S1,GO:BP,B3:welch_t,GO:0043330,response to exogenous dsRNA,3,,0,0.0,0.00952678947422632,False
+S1,GO:BP,B3:welch_t,GO:0043331,response to dsRNA,3,,0,0.0,0.010992907488897797,False
+S1,GO:BP,B4,GO:0071360,cellular response to exogenous dsRNA,3,,0,0.0,0.0024298147680779343,False
+S1,GO:BP,B4,GO:0071359,cellular response to dsRNA,3,,0,0.0,0.0024298147680779343,False
+S1,GO:BP,B4,GO:0043330,response to exogenous dsRNA,3,,0,0.0,0.0136398939087042,False
+S1,GO:BP,B4,GO:0043331,response to dsRNA,3,,0,0.0,0.014035531427345472,False
+S1,GO:BP,B4,GO:0001961,positive regulation of cytokine-mediated signaling pathway,3,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0060760,positive regulation of response to cytokine stimulus,3,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0060340,positive regulation of type I interferon-mediated signaling pathway,2,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0071637,regulation of monocyte chemotactic protein-1 production,2,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0001959,regulation of cytokine-mediated signaling pathway,4,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0032680,regulation of tumor necrosis factor production,4,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0060759,regulation of response to cytokine stimulus,4,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0140367,antibacterial innate immune response,2,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:1903579,negative regulation of ATP metabolic process,2,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:1903555,regulation of tumor necrosis factor superfamily cytokine production,4,,0,0.0,0.030931925603967163,False
+S1,GO:BP,B4,GO:0006783,heme biosynthetic process,2,,0,0.0,0.03117820294486681,False
+S1,GO:BP,B4,GO:0032642,regulation of chemokine production,3,,0,0.0,0.03117820294486681,False
+S1,GO:BP,B4,GO:0045980,negative regulation of nucleotide metabolic process,2,,0,0.0,0.03117820294486681,False
+S1,GO:BP,B4,GO:1900543,negative regulation of purine nucleotide metabolic process,2,,0,0.0,0.03117820294486681,False
+S1,GO:BP,B4,GO:0006779,porphyrin-containing compound biosynthetic process,2,,0,0.0,0.03291513238831957,False
+S1,GO:BP,B4,GO:0033014,tetrapyrrole biosynthetic process,2,,0,0.0,0.03291513238831957,False
+S1,GO:BP,B4,GO:0002230,positive regulation of defense response to virus by host,2,,0,0.0,0.04228214611727452,False
+S1,GO:BP,B4,GO:0030041,actin filament polymerization,2,,0,0.0,0.04228214611727452,False
+S1,GO:BP,B4,GO:0032543,mitochondrial translation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:BP,B4,GO:0010563,negative regulation of phosphorus metabolic process,2,,0,0.0,0.04228214611727452,False
+S1,GO:BP,B4,GO:0032760,positive regulation of tumor necrosis factor production,3,,0,0.0,0.04228214611727452,False
+S1,GO:BP,B4,GO:0046148,pigment biosynthetic process,2,,0,0.0,0.043037763992954635,False
+S1,GO:BP,B4,GO:1903557,positive regulation of tumor necrosis factor superfamily cytokine production,3,,0,0.0,0.04325334001456595,False
+S1,GO:BP,B4,GO:0006412,translation,5,Mitochondrial ribosomal proteins,3,0.6,0.3178678859267213,True
+S1,GO:BP,B4,GO:0160307,protein biosynthetic process,5,Mitochondrial ribosomal proteins,3,0.6,0.3178678859267213,True
+S1,GO:BP,B4,GO:0046006,regulation of activated T cell proliferation,2,,0,0.0,0.044026106804312896,False
+S1,GO:BP,B4,GO:0060338,regulation of type I interferon-mediated signaling pathway,2,,0,0.0,0.049612249782736935,False
+S1,GO:BP,B4,GO:0042168,heme metabolic process,2,,0,0.0,0.04974089521808939,False
+S1,GO:BP,B4,GO:0032728,positive regulation of interferon-beta production,2,,0,0.0,0.04974089521808939,False
+S1,GO:BP,B4,GO:0050691,regulation of defense response to virus by host,2,,0,0.0,0.04974089521808939,False
+S1,GO:CC,B1,GO:0035580,specific granule lumen,5,,0,0.0,0.00048533054728217543,False
+S1,GO:CC,B1,GO:0070820,tertiary granule,6,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B1,GO:0042581,specific granule,6,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B1,GO:1904724,tertiary granule lumen,4,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B1,GO:0034774,secretory granule lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B1,GO:0000315,organellar large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B1,GO:0005762,mitochondrial large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B1,GO:0031983,vesicle lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B1,GO:0000313,organellar ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B1,GO:0005761,mitochondrial ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B1,GO:0044391,ribosomal subunit,4,Mitochondrial ribosomal proteins,3,0.75,0.6484821138049324,True
+S1,GO:CC,B1,GO:0098798,mitochondrial protein-containing complex,4,Mitochondrial ribosomal proteins,3,0.75,0.6484821138049324,True
+S1,GO:CC,B2,GO:0035580,specific granule lumen,5,,0,0.0,0.000538620212027013,False
+S1,GO:CC,B2,GO:0070820,tertiary granule,6,,0,0.0,0.001550087386059418,False
+S1,GO:CC,B2,GO:0042581,specific granule,6,,0,0.0,0.001550087386059418,False
+S1,GO:CC,B2,GO:1904724,tertiary granule lumen,4,,0,0.0,0.001550087386059418,False
+S1,GO:CC,B2,GO:0034774,secretory granule lumen,6,,0,0.0,0.013707182950580547,False
+S1,GO:CC,B2,GO:0000315,organellar large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B2,GO:0005762,mitochondrial large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B2,GO:0031983,vesicle lumen,6,,0,0.0,0.013707182950580547,False
+S1,GO:CC,B2,GO:0060205,cytoplasmic vesicle lumen,6,,0,0.0,0.013707182950580547,False
+S1,GO:CC,B2,GO:0000313,organellar ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B2,GO:0005761,mitochondrial ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B3:welch_t,GO:0035580,specific granule lumen,5,,0,0.0,0.00048533054728217543,False
+S1,GO:CC,B3:welch_t,GO:0070820,tertiary granule,6,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B3:welch_t,GO:0042581,specific granule,6,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B3:welch_t,GO:1904724,tertiary granule lumen,4,,0,0.0,0.001245754320299059,False
+S1,GO:CC,B3:welch_t,GO:0034774,secretory granule lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B3:welch_t,GO:0000315,organellar large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B3:welch_t,GO:0005762,mitochondrial large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B3:welch_t,GO:0031983,vesicle lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B3:welch_t,GO:0060205,cytoplasmic vesicle lumen,6,,0,0.0,0.011958639332081517,False
+S1,GO:CC,B3:welch_t,GO:0000313,organellar ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B3:welch_t,GO:0005761,mitochondrial ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B3:welch_t,GO:0044391,ribosomal subunit,4,Mitochondrial ribosomal proteins,3,0.75,0.6484821138049324,True
+S1,GO:CC,B3:welch_t,GO:0098798,mitochondrial protein-containing complex,4,Mitochondrial ribosomal proteins,3,0.75,0.6484821138049324,True
+S1,GO:CC,B4,GO:0035580,specific granule lumen,5,,0,0.0,6.032483146028907e-05,False
+S1,GO:CC,B4,GO:0042581,specific granule,6,,0,0.0,0.00014968037154919282,False
+S1,GO:CC,B4,GO:0070820,tertiary granule,6,,0,0.0,0.00014968037154919282,False
+S1,GO:CC,B4,GO:1904724,tertiary granule lumen,4,,0,0.0,0.0002683098886675586,False
+S1,GO:CC,B4,GO:0034774,secretory granule lumen,6,,0,0.0,0.002946977971897631,False
+S1,GO:CC,B4,GO:0060205,cytoplasmic vesicle lumen,6,,0,0.0,0.002946977971897631,False
+S1,GO:CC,B4,GO:0031983,vesicle lumen,6,,0,0.0,0.002946977971897631,False
+S1,GO:CC,B4,GO:0000315,organellar large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B4,GO:0005762,mitochondrial large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B4,GO:0044391,ribosomal subunit,4,Mitochondrial ribosomal proteins,3,0.75,0.4593713711318343,True
+S1,GO:CC,B4,GO:0000313,organellar ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B4,GO:0005761,mitochondrial ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B4,GO:0098798,mitochondrial protein-containing complex,4,Mitochondrial ribosomal proteins,3,0.75,0.4593713711318343,True
+S1,GO:CC,B4,GO:0015934,large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,GO:CC,B4,GO:0005840,ribosome,4,Mitochondrial ribosomal proteins,3,0.75,0.5261397448124464,True
+S1,GO:CC,B4,GO:0001772,immunological synapse,2,,0,0.0,0.035888620094231063,False
+S1,GO:CC,B4,GO:0101003,ficolin-1-rich granule membrane,2,,0,0.0,0.04146146118959381,False
+S1,GO:MF,B4,GO:0003735,structural constituent of ribosome,4,Mitochondrial ribosomal proteins,3,0.75,0.37616215492985533,True
+S1,GO:MF,B4,GO:0120283,protein serine/threonine kinase binding,2,,0,0.0,0.03886033607559519,False
+S1,GO:MF,B4,GO:0030551,cyclic nucleotide binding,2,,0,0.0,0.03886033607559519,False
+S1,KEGG,B4,hsa03010,Ribosome,4,Mitochondrial ribosomal proteins,3,0.75,0.39602688099687894,True
+S1,Reactome,B1,R-HSA-6798695,Neutrophil degranulation,9,,0,0.0,0.008415517414166815,False
+S1,Reactome,B2,R-HSA-6798695,Neutrophil degranulation,9,,0,0.0,0.011059047467969835,False
+S1,Reactome,B3:welch_t,R-HSA-6798695,Neutrophil degranulation,9,,0,0.0,0.008415517414166815,False
+S1,Reactome,B4,R-HSA-6798695,Neutrophil degranulation,9,,0,0.0,0.000461101424986875,False
+S1,Reactome,B4,R-HSA-9678108,SARS-CoV-1 Infection,4,,0,0.0,0.02022286553288703,False
+S1,Reactome,B4,R-HSA-5368286,Mitochondrial translation initiation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,Reactome,B4,R-HSA-5389840,Mitochondrial translation elongation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,Reactome,B4,R-HSA-9937383,Mitochondrial ribosome-associated quality control,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,Reactome,B4,R-HSA-9837999,Mitochondrial protein degradation,3,,0,0.0,0.02022286553288703,False
+S1,Reactome,B4,R-HSA-9692914,SARS-CoV-1-host interactions,3,,0,0.0,0.02022286553288703,False
+S1,Reactome,B4,R-HSA-5419276,Mitochondrial translation termination,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,Reactome,B4,R-HSA-9920588,Dengue virus activates/modulates innate and adaptive immune responses,2,,0,0.0,0.02073027593390602,False
+S1,Reactome,B4,R-HSA-5368287,Mitochondrial translation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1,Reactome,B4,R-HSA-5689896,Ovarian tumor domain proteases,2,,0,0.0,0.025299736776422773,False
+S1,Reactome,B4,R-HSA-9692916,SARS-CoV-1 activates/modulates innate immune responses,2,,0,0.0,0.025632995721080753,False
+S1,Reactome,B4,R-HSA-5688426,Deubiquitination,4,,0,0.0,0.03612418926535137,False
+S1,Reactome,B4,R-HSA-9986646,Cotranslational targeting of proteins to the endoplasmic reticulum,3,,0,0.0,0.0383663146857934,False
+S1,Reactome,B4,R-HSA-447115,Interleukin-12 family signaling,2,,0,0.0,0.0383663146857934,False
+S1,Reactome,B4,R-HSA-9694516,SARS-CoV-2 Infection,4,,0,0.0,0.0383663146857934,False
+S1/noIEA,GO:CC,B1,GO:0035580,specific granule lumen,5,,0,0.0,0.00039781192400178316,False
+S1/noIEA,GO:CC,B1,GO:0070820,tertiary granule,6,,0,0.0,0.001021110098605786,False
+S1/noIEA,GO:CC,B1,GO:0042581,specific granule,6,,0,0.0,0.001021110098605786,False
+S1/noIEA,GO:CC,B1,GO:1904724,tertiary granule lumen,4,,0,0.0,0.001021110098605786,False
+S1/noIEA,GO:CC,B1,GO:0034774,secretory granule lumen,6,,0,0.0,0.009457477586341197,False
+S1/noIEA,GO:CC,B1,GO:0000315,organellar large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1/noIEA,GO:CC,B1,GO:0005762,mitochondrial large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1/noIEA,GO:CC,B1,GO:0031983,vesicle lumen,6,,0,0.0,0.009457477586341197,False
+S1/noIEA,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,6,,0,0.0,0.009457477586341197,False
+S1/noIEA,GO:CC,B1,GO:0005759,mitochondrial matrix,7,Mitochondrial ribosomal proteins,3,0.42857142857142855,0.33996124718307197,False
+S1/noIEA,GO:CC,B1,GO:0000313,organellar ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1/noIEA,GO:CC,B1,GO:0005761,mitochondrial ribosome,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1/noIEA,GO:CC,B1,GO:0044391,ribosomal subunit,4,Mitochondrial ribosomal proteins,3,0.75,0.6243818095154599,True
+S1/noIEA,GO:CC,B1,GO:0098798,mitochondrial protein-containing complex,4,Mitochondrial ribosomal proteins,3,0.75,0.6243818095154599,True
+S1/noIEA,GO:CC,B1,GO:0015934,large ribosomal subunit,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S1/noIEA,GO:CC,B1,GO:0005743,mitochondrial inner membrane,6,Mitochondrial ribosomal proteins,3,0.5,0.4573762102261813,True
+S1/noIEA,GO:CC,B1,GO:0005840,ribosome,4,Mitochondrial ribosomal proteins,3,0.75,0.6830752293234302,True
+S1/noIEA,GO:CC,B1,GO:0019866,organelle inner membrane,6,Mitochondrial ribosomal proteins,3,0.5,0.4756366876737158,True
+S2,GO:BP,B1,GO:0071360,cellular response to exogenous dsRNA,3,,0,0.0,0.04909691747950311,False
+S2,GO:BP,B1,GO:0071359,cellular response to dsRNA,3,,0,0.0,0.04909691747950311,False
+S2,GO:CC,B1,GO:0035580,specific granule lumen,7,,0,0.0,3.274134429831218e-05,False
+S2,GO:CC,B1,GO:0042581,specific granule,8,Complement system regulators and receptors,2,0.25,0.018358235487318183,False
+S2,GO:CC,B1,GO:1904724,tertiary granule lumen,5,,0,0.0,0.0012425666429745949,False
+S2,GO:CC,B1,GO:0070820,tertiary granule,7,,0,0.0,0.0033451752520097505,False
+S2,GO:CC,B1,GO:0000786,nucleosome,5,Proteins encoded by multiple genes,3,0.6,0.3071594225961409,True
+S2,GO:CC,B1,GO:0034774,secretory granule lumen,8,,0,0.0,0.015915594610196877,False
+S2,GO:CC,B1,GO:0031983,vesicle lumen,8,,0,0.0,0.015915594610196877,False
+S2,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,8,,0,0.0,0.015915594610196877,False
+S2,GO:CC,B1,GO:0044391,ribosomal subunit,6,Mitochondrial ribosomal proteins,3,0.5,0.4568394647269418,True
+S2,GO:MF,B1,GO:0030527,structural constituent of chromatin,5,Proteins encoded by multiple genes,3,0.6,0.2423977164611084,True
+S2,KEGG,B1,hsa05322,Systemic lupus erythematosus,8,Proteins encoded by multiple genes,5,0.625,0.28605974872507856,True
+S2,KEGG,B1,hsa04613,Neutrophil extracellular trap formation,9,Proteins encoded by multiple genes,5,0.5555555555555556,0.28605974872507856,True
+S2,KEGG,B1,hsa05034,Alcoholism,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.40398200349049884,True
+S2,KEGG,B1,hsa03082,ATP-dependent chromatin remodeling,5,H2A histones,2,0.4,0.2326467026314009,False
+S2,Reactome,B1,R-HSA-9940465,ChAHP complex assembly,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-5334118,DNA methylation,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-5625886,Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-73728,RNA Polymerase I Promoter Opening,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-5250924,B-WICH complex positively regulates rRNA expression,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-73772,RNA Polymerase I Promoter Escape,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-9970672,FXIIa activates plasma kallikrein-kinin system,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-427359,SIRT1 negatively regulates rRNA expression,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-1912408,Pre-NOTCH Transcription and Translation,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-68616,Assembly of the ORC complex at the origin of replication,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9821002,Chromatin modifications during the maternal to zygotic transition (MZT),7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9843970,Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-2299718,Condensation of Prophase Chromosomes,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9710421,Defective pyroptosis,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9816359,Maternal to zygotic transition (MZT),8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-212300,PRC2 methylates histones and DNA,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9943962,"CHD6, CHD7, CHD8, CHD9 subfamily",7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-9958957,NAD+ and Sirtuins regulate the circadian clock,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.21765937549288306,True
+S2,Reactome,B1,R-HSA-427413,NoRC negatively regulates rRNA expression,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-5250913,Positive epigenetic regulation of rRNA expression,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-427389,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2202748960340246,True
+S2,Reactome,B1,R-HSA-5578749,Transcriptional regulation by small RNAs,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.22286419910693778,True
+S2,Reactome,B1,R-HSA-5250941,Negative epigenetic regulation of rRNA expression,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-73864,RNA Polymerase I Transcription,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-1912422,Pre-NOTCH Expression and Processing,8,Proteins encoded by multiple genes,5,0.625,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-912446,Meiotic recombination,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2329625951056363,True
+S2,Reactome,B1,R-HSA-9859713,Regulation of the circadian clock,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2329625951056363,True
+S2,Reactome,B1,R-HSA-977225,Amyloid fiber formation,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-2559580,Oxidative Stress Induced Senescence,8,Proteins encoded by multiple genes,5,0.625,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-9940951,Interaction of NuRD complexes with transcription factors,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9764725,Negative Regulation of CDH1 Gene Transcription,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-201722,Formation of the beta-catenin:TCF transactivating complex,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-5625740,RHO GTPases activate PKNs,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9616222,Transcriptional regulation of granulopoiesis,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9937850,NuRD complex assembly,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9909649,Regulation of PD-L1(CD274) transcription,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-3214815,HDACs deacetylate histones,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-8936459,RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9764560,Regulation of CDH1 Gene Transcription,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9845323,Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs),7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9943965,"CHD3, CHD4, CHD5 subfamily",7,Proteins encoded by multiple genes,5,0.7142857142857143,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-9645723,Diseases of programmed cell death,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.24611228053476014,True
+S2,Reactome,B1,R-HSA-211000,Gene Silencing by RNA,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.25029171418624885,True
+S2,Reactome,B1,R-HSA-9943411,CHD1 and CHD2 subfamily,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.25041228934121673,True
+S2,Reactome,B1,R-HSA-1500620,Meiosis,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.25613347475300335,True
+S2,Reactome,B1,R-HSA-9843940,Regulation of endogenous retroelements by KRAB-ZFP proteins,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2581116434910294,True
+S2,Reactome,B1,R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),7,Proteins encoded by multiple genes,5,0.7142857142857143,0.2677017359517937,True
+S2,Reactome,B1,R-HSA-9610379,HCMV Late Events,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.26956045140980556,True
+S2,Reactome,B1,R-HSA-9006931,Signaling by Nuclear Receptors,10,Proteins encoded by multiple genes,5,0.5,0.20555917040264995,True
+S2,Reactome,B1,R-HSA-5617472,Activation of anterior HOX genes in hindbrain development during early embryogenesis,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.27680172052062507,True
+S2,Reactome,B1,R-HSA-5619507,Activation of HOX genes during differentiation,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.27680172052062507,True
+S2,Reactome,B1,R-HSA-3214858,RMTs methylate histone arginines,6,Proteins encoded by multiple genes,4,0.6666666666666666,0.22926107280739366,True
+S2,Reactome,B1,R-HSA-8939236,RUNX1 regulates transcription of genes involved in differentiation of HSCs,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.27680172052062507,True
+S2,Reactome,B1,R-HSA-1474165,Reproduction,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.29382529336501284,True
+S2,Reactome,B1,R-HSA-9818564,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.29868282769771276,True
+S2,Reactome,B1,R-HSA-9841922,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.29868282769771276,True
+S2,Reactome,B1,R-HSA-9851695,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.29868282769771276,True
+S2,Reactome,B1,R-HSA-9918481,Dengue Virus-Host Interactions,10,Proteins encoded by multiple genes,5,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-9609690,HCMV Early Events,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.3191327941392702,True
+S2,Reactome,B1,R-HSA-68867,Assembly of the pre-replicative complex,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.3191327941392702,True
+S2,Reactome,B1,R-HSA-9932444,ATP-dependent chromatin remodelers,8,Proteins encoded by multiple genes,5,0.625,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-2559583,Cellular Senescence,8,Proteins encoded by multiple genes,5,0.625,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-68875,Mitotic Prophase,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.32831571934106385,True
+S2,Reactome,B1,R-HSA-9842860,Regulation of endogenous retroelements,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.32831571934106385,True
+S2,Reactome,B1,R-HSA-3214847,HATs acetylate histones,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.3334894946921453,True
+S2,Reactome,B1,R-HSA-9018519,Estrogen-dependent gene expression,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.3334894946921453,True
+S2,Reactome,B1,R-HSA-9764265,Regulation of CDH1 Expression and Function,8,Proteins encoded by multiple genes,5,0.625,0.25041228934121673,True
+S2,Reactome,B1,R-HSA-9764274,Regulation of Expression and Function of Type I Classical Cadherins,8,Proteins encoded by multiple genes,5,0.625,0.25041228934121673,True
+S2,Reactome,B1,R-HSA-201681,TCF dependent signaling in response to WNT,8,Proteins encoded by multiple genes,5,0.625,0.251062693613778,True
+S2,Reactome,B1,R-HSA-9759476,Regulation of Homotypic Cell-Cell Adhesion,8,Proteins encoded by multiple genes,5,0.625,0.25869089886062724,True
+S2,Reactome,B1,R-HSA-9609646,HCMV Infection,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.34994598368016727,True
+S2,Reactome,B1,R-HSA-69002,DNA Replication Pre-Initiation,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.34994598368016727,True
+S2,Reactome,B1,R-HSA-9937848,CHD chromatin remodelers,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.3510021896212687,True
+S2,Reactome,B1,R-HSA-8939211,ESR-mediated signaling,8,Proteins encoded by multiple genes,5,0.625,0.2650023487165907,True
+S2,Reactome,B1,R-HSA-9839923,Dengue Virus Infection,11,Proteins encoded by multiple genes,5,0.45454545454545453,0.20893922831385503,False
+S2,Reactome,B1,R-HSA-9917777,Epigenetic regulation by WDR5-containing histone modifying complexes,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.354291056377021,True
+S2,Reactome,B1,R-HSA-3214841,PKMTs methylate histone lysines,5,Proteins encoded by multiple genes,4,0.8,0.43370219460372306,True
+S2,Reactome,B1,R-HSA-157118,Signaling by NOTCH,8,Proteins encoded by multiple genes,5,0.625,0.29382529336501284,True
+S2,Reactome,B1,R-HSA-9909396,Circadian clock,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.40656256414567593,True
+S2,Reactome,B1,R-HSA-418990,Adherens junctions interactions,8,Proteins encoded by multiple genes,5,0.625,0.3060163324365085,True
+S2,Reactome,B1,R-HSA-171306,Packaging Of Telomere Ends,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-69306,DNA Replication,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.42947631273255293,True
+S2,Reactome,B1,R-HSA-9909648,Regulation of PD-L1(CD274) expression,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.42947631273255293,True
+S2,Reactome,B1,R-HSA-3214842,HDMs demethylate histones,4,Proteins encoded by multiple genes,4,1.0,1.0,True
+S2,Reactome,B1,R-HSA-421270,Cell-cell junction organization,8,Proteins encoded by multiple genes,5,0.625,0.32831571934106385,True
+S2,Reactome,B1,R-HSA-6798695,Neutrophil degranulation,11,Complement system regulators and receptors,2,0.18181818181818182,0.00896791678202204,False
+S2,Reactome,B1,R-HSA-110330,Recognition and association of DNA glycosylase with site containing an affected purine,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-110331,Cleavage of the damaged purine,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-73927,Depurination,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-389948,Co-inhibition by PD-1,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.47529060718552485,True
+S2,Reactome,B1,R-HSA-446728,Cell junction organization,8,Proteins encoded by multiple genes,5,0.625,0.3510021896212687,True
+S2,Reactome,B1,R-HSA-3247509,Chromatin modifying enzymes,8,Proteins encoded by multiple genes,5,0.625,0.35118109852187906,True
+S2,Reactome,B1,R-HSA-110328,Recognition and association of DNA glycosylase with site containing an affected pyrimidine,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-110329,Cleavage of the damaged pyrimidine,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-73928,Depyrimidination,4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-73929,"Base-Excision Repair, AP Site Formation",4,Proteins encoded by multiple genes,2,0.5,0.20893922831385503,True
+S2,Reactome,B1,R-HSA-8878171,Transcriptional regulation by RUNX1,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.49545726829421666,True
+S2,Reactome,B1,R-HSA-195721,Signaling by WNT,8,Proteins encoded by multiple genes,5,0.625,0.3760744268627645,True
+S2,Reactome,B1,R-HSA-157579,Telomere Maintenance,5,Proteins encoded by multiple genes,2,0.4,0.20555917040264995,False
+S2,Reactome,B1,R-HSA-9670095,Inhibition of DNA recombination at telomere,4,Proteins encoded by multiple genes,2,0.5,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-4839726,Chromatin organization,9,Proteins encoded by multiple genes,5,0.5555555555555556,0.32831571934106385,True
+S2,Reactome,B1,R-HSA-1500931,Cell-Cell communication,8,Proteins encoded by multiple genes,5,0.625,0.40656256414567593,True
+S2,Reactome,B1,R-HSA-1221632,Meiotic synapsis,4,Proteins encoded by multiple genes,2,0.5,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-606279,Deposition of new CENPA-containing nucleosomes at the centromere,4,Proteins encoded by multiple genes,2,0.5,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-774815,Nucleosome assembly,4,Proteins encoded by multiple genes,2,0.5,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-2559586,DNA Damage/Telomere Stress Induced Senescence,4,Proteins encoded by multiple genes,2,0.5,0.2150174715993827,True
+S2,Reactome,B1,R-HSA-1266695,Interleukin-7 signaling,3,Proteins encoded by multiple genes,3,1.0,1.0,True
+S2,Reactome,B1,R-HSA-195258,RHO GTPase Effectors,8,Proteins encoded by multiple genes,5,0.625,0.415471263023137,True
+S2,Reactome,B1,R-HSA-212165,Epigenetic regulation of gene expression,8,Proteins encoded by multiple genes,5,0.625,0.4188292337851229,True
+S2,Reactome,B1,R-HSA-5688426,Deubiquitination,7,H2A histones,2,0.2857142857142857,0.05604929234460366,False
+S2,Reactome,B1,R-HSA-388841,Regulation of T cell activation by CD28 family,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.5930314204407118,True
+S2,Reactome,B1,R-HSA-73886,Chromosome Maintenance,5,Proteins encoded by multiple genes,2,0.4,0.20893922831385503,False
+S2,Reactome,B1,R-HSA-983231,Factors involved in megakaryocyte development and platelet production,5,Proteins encoded by multiple genes,3,0.6,0.3334894946921453,True
+S2,Reactome,B1,R-HSA-5689603,UCH proteinases,4,H2A histones,2,0.5,0.1598638362988704,True
+S2,Reactome,B1,R-HSA-73884,Base Excision Repair,4,Proteins encoded by multiple genes,2,0.5,0.23956651744223134,True
+S2,Reactome,B1,R-HSA-1592389,Activation of Matrix Metalloproteinases,2,,0,0.0,0.010512369989679563,False
+S2,Reactome,B1,R-HSA-9927418,Developmental Lineage of Mammary Gland Luminal Epithelial Cells,2,,0,0.0,0.011754856484579666,False
+S2,Reactome,B1,R-HSA-9958863,SLC-mediated transport of amino acids,2,,0,0.0,0.019321774728412844,False
+S2,Reactome,B1,R-HSA-9924644,Developmental Lineages of the Mammary Gland,2,,0,0.0,0.0208826116467741,False
+S2,Reactome,B1,R-HSA-9920588,Dengue virus activates/modulates innate and adaptive immune responses,2,,0,0.0,0.028179041302784816,False
+S2,Reactome,B1,R-HSA-9678108,SARS-CoV-1 Infection,4,,0,0.0,0.0308228782079785,False
+S2,Reactome,B1,R-HSA-112310,Neurotransmitter release cycle,2,,0,0.0,0.03385591016539158,False
+S2,Reactome,B1,R-HSA-6803157,Antimicrobial peptides,2,,0,0.0,0.03572374249349067,False
+S2,Reactome,B1,R-HSA-68886,M Phase,7,Proteins encoded by multiple genes,5,0.7142857142857143,0.8248942270641155,True
+S2,Reactome,B1,R-HSA-5368286,Mitochondrial translation initiation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S2,Reactome,B1,R-HSA-5389840,Mitochondrial translation elongation,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S2,Reactome,B1,R-HSA-1442490,Collagen degradation,2,,0,0.0,0.04114222690249004,False
+S2,Reactome,B1,R-HSA-5689901,Metalloprotease DUBs,2,H2A histones,2,1.0,1.0,True
+S2,Reactome,B1,R-HSA-9821993,Replacement of protamines by nucleosomes in the male pronucleus,2,Proteins encoded by multiple genes,2,1.0,1.0,True
+S2,Reactome,B1,R-HSA-9937383,Mitochondrial ribosome-associated quality control,3,Mitochondrial ribosomal proteins,3,1.0,1.0,True
+S2,Reactome,B1,R-HSA-9024446,NR1H2 and NR1H3-mediated signaling,2,,0,0.0,0.04402653473291121,False
+S2,Reactome,B1,R-HSA-9734779,Developmental Cell Lineages of the Integumentary System,2,,0,0.0,0.04402653473291121,False
+S2,Reactome,B1,R-HSA-5689896,Ovarian tumor domain proteases,2,,0,0.0,0.04597078865820192,False
+S2,Reactome,B1,R-HSA-9837999,Mitochondrial protein degradation,3,,0,0.0,0.046340624275128535,False
+S2,Reactome,B1,R-HSA-9692914,SARS-CoV-1-host interactions,3,,0,0.0,0.047226798793590964,False
+S2,Reactome,B1,R-HSA-5696394,DNA Damage Recognition in GG-NER,2,INO80 complex subunits,2,1.0,1.0,True
+S3,GO:BP,B1,GO:0072657,protein localization to membrane,2,,0,0.0,0.008198296255705523,False
+S3,GO:BP,B1,GO:0051668,localization within membrane,2,,0,0.0,0.01536659868500741,False
+S3,GO:CC,B1,GO:0005769,early endosome,2,,0,0.0,0.01087570357673872,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0019730,antimicrobial humoral response,8,Elastases,3,0.375,4.029227606535168e-08,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0019731,antibacterial humoral response,7,Receptor ligands,2,0.2857142857142857,4.0769161245384705e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009617,response to bacterium,11,Elastases,3,0.2727272727272727,2.61733908218358e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050829,defense response to Gram-negative bacterium,7,Receptor ligands,2,0.2857142857142857,5.95211947835075e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0042742,defense response to bacterium,9,Receptor ligands,2,0.2222222222222222,1.86013878949738e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0006959,humoral immune response,8,Elastases,3,0.375,3.122641920994394e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0031640,killing of cells of another organism,6,Elastases,2,0.3333333333333333,2.0419640776035274e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0141061,disruption of cell in another organism,6,Elastases,2,0.3333333333333333,2.0419640776035274e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0141060,disruption of anatomical structure in another organism,6,Elastases,2,0.3333333333333333,2.899136644479098e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0061844,antimicrobial humoral immune response mediated by antimicrobial peptide,6,"Defensins, alpha",2,0.3333333333333333,9.43864391074774e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050832,defense response to fungus,5,,0,0.0,1.6970004662987591e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001906,cell killing,6,Elastases,2,0.3333333333333333,3.7494565035186282e-06,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0140546,defense response to symbiont,9,Elastases,3,0.3333333333333333,4.415458418490385e-06,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0098542,defense response to other organism,9,Elastases,3,0.3333333333333333,4.598178901754902e-06,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009620,response to fungus,5,,0,0.0,2.8259864659741085e-09,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032496,response to lipopolysaccharide,7,Receptor ligands,2,0.2857142857142857,1.0178448408885177e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002237,response to molecule of bacterial origin,7,Receptor ligands,2,0.2857142857142857,1.1141844927768815e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071222,cellular response to lipopolysaccharide,6,Receptor ligands,2,0.3333333333333333,6.639383938279556e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071219,cellular response to molecule of bacterial origin,6,Receptor ligands,2,0.3333333333333333,7.46013822335767e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0022617,extracellular matrix disassembly,4,Elastases,3,0.75,0.04793046034511888,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071216,cellular response to biotic stimulus,6,Receptor ligands,2,0.3333333333333333,0.00010702785717325057,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0019732,antifungal humoral response,3,,0,0.0,1.597617916909197e-07,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0070942,neutrophil mediated cytotoxicity,3,Elastases,2,0.6666666666666666,0.016651623426295243,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0070943,neutrophil-mediated killing of symbiont cell,3,Elastases,2,0.6666666666666666,0.016651623426295243,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071396,cellular response to lipid,7,Receptor ligands,2,0.2857142857142857,9.348610500522175e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050830,defense response to Gram-positive bacterium,4,Receptor ligands,2,0.5,0.002770774653344415,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002227,innate immune response in mucosa,3,,0,0.0,7.3496132605097674e-06,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002446,neutrophil mediated immunity,3,Elastases,2,0.6666666666666666,0.04533235733489895,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0045087,innate immune response,6,"Defensins, alpha",2,0.3333333333333333,0.0009997164364163053,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002385,mucosal immune response,3,,0,0.0,1.8905086725161357e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002251,organ or tissue specific immune response,3,,0,0.0,2.264271449470391e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0022411,cellular component disassembly,5,Elastases,3,0.6,0.047379472601154375,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0030198,extracellular matrix organization,4,Elastases,3,0.75,0.1458211649887833,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0043062,extracellular structure organization,4,Elastases,3,0.75,0.1458211649887833,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0045229,external encapsulating structure organization,4,Elastases,3,0.75,0.1458211649887833,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0070944,neutrophil-mediated killing of bacterium,2,,0,0.0,4.9638480930786516e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032680,regulation of tumor necrosis factor production,4,,0,0.0,6.22163129863565e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0006508,proteolysis,5,Elastases,4,0.8,0.28609696458360745,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1903555,regulation of tumor necrosis factor superfamily cytokine production,4,,0,0.0,6.59162549894858e-05,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050900,leukocyte migration,4,Elastases,3,0.75,0.1708005399998386,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002444,myeloid leukocyte mediated immunity,3,Elastases,2,0.6666666666666666,0.07527048558050695,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001909,leukocyte mediated cytotoxicity,3,Elastases,2,0.6666666666666666,0.07527048558050695,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032677,regulation of interleukin-8 production,3,,0,0.0,0.00018781209328474647,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032717,negative regulation of interleukin-8 production,2,,0,0.0,0.00041423790027475755,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0140367,antibacterial innate immune response,2,,0,0.0,0.00041423790027475755,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0030574,collagen catabolic process,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0042119,neutrophil activation,2,Receptor ligands,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071354,cellular response to interleukin-6,2,,0,0.0,0.0011023153533460202,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0035987,endodermal cell differentiation,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0070741,response to interleukin-6,2,,0,0.0,0.0012364985116502974,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0150077,regulation of neuroinflammatory response,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0036230,granulocyte activation,2,Receptor ligands,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001706,endoderm formation,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002443,leukocyte mediated immunity,3,Elastases,2,0.6666666666666666,0.1708005399998386,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002526,acute inflammatory response,2,,0,0.0,0.0015549874257630607,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032963,collagen metabolic process,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0007492,endoderm development,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1904645,response to amyloid-beta,2,,0,0.0,0.0019019860111317037,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0006826,iron ion transport,2,,0,0.0,0.0019752968961461444,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0043030,regulation of macrophage activation,2,,0,0.0,0.0022703863372201443,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009416,response to light stimulus,3,Elastases,2,0.6666666666666666,0.2059860388630035,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1903556,negative regulation of tumor necrosis factor superfamily cytokine production,2,,0,0.0,0.0030310883282980085,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001704,formation of primary germ layer,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032757,positive regulation of interleukin-8 production,2,,0,0.0,0.0034542739604360804,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0048661,positive regulation of smooth muscle cell proliferation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001818,negative regulation of cytokine production,3,,0,0.0,0.004340022577466988,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0007369,gastrulation,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071347,cellular response to interleukin-1,2,,0,0.0,0.004340022577466988,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0097529,myeloid leukocyte migration,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032642,regulation of chemokine production,2,,0,0.0,0.005261254766483247,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071674,mononuclear cell migration,2,,0,0.0,0.00550157086076759,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0000041,transition metal ion transport,2,,0,0.0,0.0055474516079980375,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002252,immune effector process,3,Elastases,2,0.6666666666666666,0.25215083505364316,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009314,response to radiation,3,Elastases,2,0.6666666666666666,0.2635320343663495,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0070555,response to interleukin-1,2,,0,0.0,0.006650364815882835,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009746,response to hexose,2,,0,0.0,0.00673115923734248,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050727,regulation of inflammatory response,3,Elastases,2,0.6666666666666666,0.26756296221780784,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0030595,leukocyte chemotaxis,2,,0,0.0,0.007234113672038076,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0034284,response to monosaccharide,2,,0,0.0,0.007314113001834395,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0006954,inflammatory response,3,,0,0.0,0.007633074672098816,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0044093,positive regulation of molecular function,3,Elastases,3,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002573,myeloid leukocyte differentiation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0048660,regulation of smooth muscle cell proliferation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032760,positive regulation of tumor necrosis factor production,2,,0,0.0,0.008849505096119759,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0035821,modulation of process of another organism,2,,0,0.0,0.008849505096119759,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1903557,positive regulation of tumor necrosis factor superfamily cytokine production,2,,0,0.0,0.009292517678866795,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009743,response to carbohydrate,2,,0,0.0,0.009368971828151119,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002274,myeloid leukocyte activation,2,Receptor ligands,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0045785,positive regulation of cell adhesion,3,Elastases,2,0.6666666666666666,0.30300194401478003,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071356,cellular response to tumor necrosis factor,2,,0,0.0,0.010342223990727631,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009411,response to UV,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0031349,positive regulation of defense response,3,,0,0.0,0.012382685509336484,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0048646,anatomical structure formation involved in morphogenesis,3,M10 matrix metallopeptidases,2,0.6666666666666666,0.34947210121043276,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071478,cellular response to radiation,2,,0,0.0,0.012996746954696945,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0034612,response to tumor necrosis factor,2,,0,0.0,0.013269441876849261,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0060326,cell chemotaxis,2,,0,0.0,0.013542254521990737,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001819,positive regulation of cytokine production,3,,0,0.0,0.013964090434730847,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002683,negative regulation of immune system process,3,,0,0.0,0.014505677194669655,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002695,negative regulation of leukocyte activation,2,,0,0.0,0.015423520343564248,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002694,regulation of leukocyte activation,3,,0,0.0,0.017310038105031206,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050866,negative regulation of cell activation,2,,0,0.0,0.018441751045199288,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032103,positive regulation of response to external stimulus,3,,0,0.0,0.019001478070025325,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1904062,regulation of monoatomic cation transmembrane transport,2,,0,0.0,0.019001478070025325,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071345,cellular response to cytokine stimulus,3,Receptor ligands,2,0.6666666666666666,0.38190619000234133,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0009636,response to toxic substance,2,,0,0.0,0.019327794642992335,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001934,positive regulation of protein phosphorylation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0034765,regulation of monoatomic ion transmembrane transport,2,,0,0.0,0.02034978319573541,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0050865,regulation of cell activation,3,,0,0.0,0.020963026217563224,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0048598,embryonic morphogenesis,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0042327,positive regulation of phosphorylation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0045937,positive regulation of phosphate metabolic process,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0030099,myeloid cell differentiation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0006935,chemotaxis,2,,0,0.0,0.026437159162112943,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0042330,taxis,2,,0,0.0,0.026437159162112943,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0040011,locomotion,2,,0,0.0,0.027475190573632128,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0043269,regulation of monoatomic ion transport,2,,0,0.0,0.03471993121518562,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1903131,mononuclear cell differentiation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0022409,positive regulation of cell-cell adhesion,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0043085,positive regulation of catalytic activity,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0034762,regulation of transmembrane transport,2,,0,0.0,0.03547341963464367,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0071214,cellular response to abiotic stimulus,2,,0,0.0,0.03547341963464367,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0104004,cellular response to environmental stimulus,2,,0,0.0,0.03547341963464367,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0051051,negative regulation of transport,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002521,leukocyte differentiation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0010817,regulation of hormone levels,2,Receptor ligands,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0031401,positive regulation of protein modification process,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0032102,negative regulation of response to external stimulus,2,,0,0.0,0.04622109030818097,False
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:1903037,regulation of leukocyte cell-cell adhesion,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0001932,regulation of protein phosphorylation,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:BP,B1,GO:0002833,positive regulation of response to biotic stimulus,2,,0,0.0,0.048417749804851584,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0034774,secretory granule lumen,12,Elastases,3,0.25,1.912238503931385e-13,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0031983,vesicle lumen,12,Elastases,3,0.25,1.912238503931385e-13,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,12,Elastases,3,0.25,1.912238503931385e-13,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0035580,specific granule lumen,8,,0,0.0,4.202389642823635e-15,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0042581,specific granule,9,,0,0.0,6.182004403366196e-14,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0005766,primary lysosome,8,Elastases,3,0.375,1.6681384641726047e-07,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0042582,azurophil granule,8,Elastases,3,0.375,1.6681384641726047e-07,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0035578,azurophil granule lumen,6,Elastases,3,0.5,7.249317828652108e-05,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:1904724,tertiary granule lumen,5,M10 matrix metallopeptidases,2,0.4,2.6345457856588264e-05,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0005775,vacuolar lumen,6,Elastases,3,0.5,0.0003164372910999964,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0070820,tertiary granule,6,M10 matrix metallopeptidases,2,0.3333333333333333,2.0607630931187766e-05,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0031012,extracellular matrix,5,Elastases,4,0.8,0.20651596770266925,True
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0030312,external encapsulating structure,5,Elastases,4,0.8,0.20651596770266925,True
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0097013,phagocytic vesicle lumen,2,,0,0.0,1.79897850353186e-05,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0071682,endocytic vesicle lumen,2,,0,0.0,0.00020003744831827085,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0044194,cytolytic granule,2,,0,0.0,0.0002124004822096044,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0045335,phagocytic vesicle,3,,0,0.0,0.0005585984901587149,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0005796,Golgi lumen,2,"Defensins, alpha",2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0030139,endocytic vesicle,3,,0,0.0,0.00446458025284169,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0010494,cytoplasmic stress granule,2,,0,0.0,0.00446458025284169,False
+S4:PC-B_neutrophil_granule,GO:CC,B1,GO:0036464,cytoplasmic ribonucleoprotein granule,2,,0,0.0,0.02240600051918385,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0004252,serine-type endopeptidase activity,6,Elastases,4,0.6666666666666666,0.005843830732742268,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0008236,serine-type peptidase activity,6,Elastases,4,0.6666666666666666,0.005843830732742268,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0017171,serine hydrolase activity,6,Elastases,4,0.6666666666666666,0.005843830732742268,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0004175,endopeptidase activity,6,Elastases,4,0.6666666666666666,0.023250345762137744,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0008201,heparin binding,4,Elastases,2,0.5,0.005843830732742268,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0008233,peptidase activity,6,Elastases,4,0.6666666666666666,0.050148626969010054,True
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0001530,lipopolysaccharide binding,3,,0,0.0,6.11491345428868e-06,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0005539,glycosaminoglycan binding,4,Elastases,2,0.5,0.005843830732742268,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:1901681,sulfur compound binding,4,Elastases,2,0.5,0.011214051547726568,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0002020,protease binding,3,Elastases,2,0.6666666666666666,0.08937555015046487,True
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0004222,metalloendopeptidase activity,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0005506,iron ion binding,2,,0,0.0,0.005650489375013314,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0019955,cytokine binding,2,,0,0.0,0.006361808628698341,False
+S4:PC-B_neutrophil_granule,GO:MF,B1,GO:0008237,metallopeptidase activity,2,M10 matrix metallopeptidases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa04145,Phagocytosis,12,Elastases,4,0.3333333333333333,5.947409888263043e-12,False
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa05202,Transcriptional misregulation in cancer,6,"Defensins, alpha",3,0.5,0.0007089169512830351,False
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa05150,Staphylococcus aureus infection,4,"Defensins, alpha",3,0.75,0.054928227120456745,True
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa04621,NOD-like receptor signaling pathway,4,"Defensins, alpha",3,0.75,0.12882427034032232,True
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa04613,Neutrophil extracellular trap formation,4,Receptor ligands,2,0.5,0.013173876080561616,False
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa04657,IL-17 signaling pathway,2,,0,0.0,0.002970468613035408,False
+S4:PC-B_neutrophil_granule,KEGG,B1,hsa05322,Systemic lupus erythematosus,2,Elastases,2,1.0,1.0,True
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-6803157,Antimicrobial peptides,10,Elastases,3,0.3,7.401465953590822e-16,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-6798695,Neutrophil degranulation,14,Elastases,4,0.2857142857142857,1.059339802581476e-13,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-1592389,Activation of Matrix Metalloproteinases,4,Elastases,3,0.75,0.03177088121201382,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-1461973,Defensins,3,"Defensins, alpha",3,1.0,1.0,True
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-1474228,Degradation of the extracellular matrix,4,Elastases,3,0.75,0.08316109617353755,True
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-1474244,Extracellular matrix organization,5,Elastases,3,0.6,0.03177088121201382,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-1442490,Collagen degradation,3,Elastases,2,0.6666666666666666,0.047896969853108526,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-9635486,Infection with Mycobacterium tuberculosis,2,,0,0.0,0.0005766728569806526,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-449147,Signaling by Interleukins,4,Elastases,3,0.75,0.29063175430062455,True
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,2,,0,0.0,0.00401699888207688,False
+S4:PC-B_neutrophil_granule,Reactome,B1,R-HSA-9824439,Bacterial Infection Pathways,2,,0,0.0,0.004534858969599203,False
+S4:PC-T_sex_male_high,GO:BP,B1,GO:0007276,gamete generation,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:BP,B1,GO:0006412,translation,2,,0,0.0,0.016561471387918535,False
+S4:PC-T_sex_male_high,GO:BP,B1,GO:0160307,protein biosynthetic process,2,,0,0.0,0.016561471387918535,False
+S4:PC-T_sex_male_high,GO:BP,B1,GO:0048609,multicellular organismal reproductive process,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:BP,B1,GO:0019953,sexual reproduction,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0141052,histone H3 demethylase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0032452,histone demethylase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0140457,protein demethylase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0032451,demethylase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0016706,2-oxoglutarate-dependent dioxygenase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0051213,dioxygenase activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0016705,"oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen",2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,GO:MF,B1,GO:0140993,histone modifying activity,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,Reactome,B1,R-HSA-3214842,HDMs demethylate histones,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,Reactome,B1,R-HSA-3247509,Chromatin modifying enzymes,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-T_sex_male_high,Reactome,B1,R-HSA-4839726,Chromatin organization,2,Minor histocompatibility antigens,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0030218,erythrocyte differentiation,3,Hemoglobin subunits,2,0.6666666666666666,0.04285144509021135,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0034101,erythrocyte homeostasis,3,Hemoglobin subunits,2,0.6666666666666666,0.04285144509021135,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0002262,myeloid cell homeostasis,3,Hemoglobin subunits,2,0.6666666666666666,0.04397311586287616,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0015670,carbon dioxide transport,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0015671,oxygen transport,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0015669,gas transport,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0019755,one-carbon compound transport,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0042744,hydrogen peroxide catabolic process,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0048872,homeostasis of number of cells,3,Hemoglobin subunits,2,0.6666666666666666,0.07412225491684996,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0042743,hydrogen peroxide metabolic process,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0030099,myeloid cell differentiation,3,Hemoglobin subunits,2,0.6666666666666666,0.08128662988051993,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0048821,erythrocyte development,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0061515,myeloid cell development,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0072593,reactive oxygen species metabolic process,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0048871,multicellular organismal-level homeostasis,3,Hemoglobin subunits,2,0.6666666666666666,0.13344138544753484,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0098869,cellular oxidant detoxification,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0030097,hemopoiesis,3,Hemoglobin subunits,2,0.6666666666666666,0.1495986186988079,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0042542,response to hydrogen peroxide,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:1990748,cellular detoxification,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0097237,cellular response to toxic substance,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0098754,detoxification,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0000302,response to reactive oxygen species,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0009636,response to toxic substance,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0030003,intracellular monoatomic cation homeostasis,2,,0,0.0,0.005523475039175824,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0006873,intracellular monoatomic ion homeostasis,2,,0,0.0,0.005523475039175824,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0006954,inflammatory response,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0006979,response to oxidative stress,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0055080,monoatomic cation homeostasis,2,,0,0.0,0.005844468745104312,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0050801,monoatomic ion homeostasis,2,,0,0.0,0.005844468745104312,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0071705,nitrogen compound transport,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:BP,B1,GO:0055082,intracellular chemical homeostasis,2,,0,0.0,0.007705294994748868,False
+S4:PC-X_erythroid,GO:BP,B1,GO:0019725,cellular homeostasis,2,,0,0.0,0.010705271820102075,False
+S4:PC-X_erythroid,GO:CC,B1,GO:0072562,blood microparticle,3,Hemoglobin subunits,2,0.6666666666666666,0.04904890372920562,False
+S4:PC-X_erythroid,GO:CC,B1,GO:0031838,haptoglobin-hemoglobin complex,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:CC,B1,GO:0005833,hemoglobin complex,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:CC,B1,GO:0071682,endocytic vesicle lumen,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:CC,B1,GO:0030139,endocytic vesicle,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0030492,hemoglobin binding,2,,0,0.0,1.8520592546684434e-05,False
+S4:PC-X_erythroid,GO:MF,B1,GO:0005344,oxygen carrier activity,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0019825,oxygen binding,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0004601,peroxidase activity,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0016684,"oxidoreductase activity, acting on peroxide as acceptor",2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0016209,antioxidant activity,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0020037,heme binding,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0046906,tetrapyrrole binding,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,GO:MF,B1,GO:0140104,molecular carrier activity,2,Hemoglobin subunits,2,1.0,1.0,True
+S4:PC-X_erythroid,KEGG,B1,hsa05143,African trypanosomiasis,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,KEGG,B1,hsa05144,Malaria,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-1247673,Erythrocytes take up oxygen and release carbon dioxide,4,Hemoglobin subunits,3,0.75,0.006099557869090538,False
+S4:PC-X_erythroid,Reactome,B1,R-HSA-1237044,Erythrocytes take up carbon dioxide and release oxygen,4,Hemoglobin subunits,3,0.75,0.006099557869090538,False
+S4:PC-X_erythroid,Reactome,B1,R-HSA-1480926,O2/CO2 exchange in erythrocytes,4,Hemoglobin subunits,3,0.75,0.006099557869090538,False
+S4:PC-X_erythroid,Reactome,B1,R-HSA-2168880,Scavenging of heme from plasma,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-2173782,Binding and Uptake of Ligands by Scavenger Receptors,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-9640148,Infection with Enterobacteria,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-9707616,Heme signaling,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-9707564,Cytoprotection by HMOX1,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-9824439,Bacterial Infection Pathways,3,Hemoglobin subunits,3,1.0,1.0,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-382551,Transport of small molecules,4,Hemoglobin subunits,3,0.75,0.19808367053840692,True
+S4:PC-X_erythroid,Reactome,B1,R-HSA-9711123,Cellular response to chemical stress,3,Hemoglobin subunits,3,1.0,1.0,True

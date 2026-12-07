@@ -1,0 +1,211 @@
+area,check_id,target,check,status,evidence,consequence,corrective_action,responsible_party
+reproducibility/guards,G1-lambda,canonical,lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control,PASS,λ = 1\.08 calibration is reproduced,,,Claude (proposed) / authors
+reproducibility/guards,G2-simulation-fdr,canonical,the simulation does NOT establish nominal 5% FDR control,PASS,does \*\*not\*\* demonstrate control at a nominal 5% level,,,Claude (proposed) / authors
+reproducibility/guards,G3-transfer-dependence,canonical,"the 624 transfer observations are dependent, not independent validation",PASS,624,,,Claude (proposed) / authors
+reproducibility/guards,G4-stability-not-replication,canonical,moderate stability is NOT replication,PASS,Moderate stability is\s+not replication,,,Claude (proposed) / authors
+reproducibility/guards,G5-xcell,canonical,"xCell outputs are enrichment scores, not measured cell fractions",PASS,"enrichment scores, not absolute fractions",,,Claude (proposed) / authors
+reproducibility/guards,G6-lncrna-testability,canonical,lncRNA untestability is kept distinct from tested-but-not-significant,PASS,closer to unanswered,,,Claude (proposed) / authors
+reproducibility/guards,G7-granule,canonical,"the neutrophil-granule enrichment is hypothesis-generating, not independent replication",PASS,not independent replication,,,Claude (proposed) / authors
+reproducibility/guards,G8-motif,canonical,motif analysis establishes no transcription-factor or regulatory mechanism,PASS,cannot support a regulatory claim,,,Claude (proposed) / authors
+reproducibility/guards,G9-txnip,canonical,TXNIP remains a failed positive control,PASS,One biological positive control failed\*\* \(TXNIP,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *highly stable* class,canonical,abstract names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *moderately stable* class,canonical,abstract names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the highly-stable definition,canonical,abstract states the highly-stable definition,PASS,"all seven leave-one-out analyses, with the effect within ±25%",,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable count,canonical,abstract states the moderately-stable count,PASS,60 distinct protein-coding genes and one lncRNA \(BAIAP2-DT\),,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable threshold,canonical,abstract states the moderately-stable threshold,PASS,≥5 of 7,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *highly stable* class,canonical,body names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *moderately stable* class,canonical,body names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,G1-lambda,nargab,lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control,PASS,λ = 1\.08 calibration is reproduced,,,Claude (proposed) / authors
+reproducibility/guards,G2-simulation-fdr,nargab,the simulation does NOT establish nominal 5% FDR control,PASS,does \*\*not\*\* demonstrate control at a nominal 5% level,,,Claude (proposed) / authors
+reproducibility/guards,G3-transfer-dependence,nargab,"the 624 transfer observations are dependent, not independent validation",PASS,624,,,Claude (proposed) / authors
+reproducibility/guards,G4-stability-not-replication,nargab,moderate stability is NOT replication,PASS,is not independently replicated,,,Claude (proposed) / authors
+reproducibility/guards,G5-xcell,nargab,"xCell outputs are enrichment scores, not measured cell fractions",PASS,"enrichment scores, not absolute fractions",,,Claude (proposed) / authors
+reproducibility/guards,G6-lncrna-testability,nargab,lncRNA untestability is kept distinct from tested-but-not-significant,PASS,limited by testability,,,Claude (proposed) / authors
+reproducibility/guards,G7-granule,nargab,"the neutrophil-granule enrichment is hypothesis-generating, not independent replication",PASS,not independent replication,,,Claude (proposed) / authors
+reproducibility/guards,G8-motif,nargab,motif analysis establishes no transcription-factor or regulatory mechanism,PASS,cannot support a regulatory claim,,,Claude (proposed) / authors
+reproducibility/guards,G9-txnip,nargab,TXNIP remains a failed positive control,PASS,One biological positive control failed\*\* \(TXNIP,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *highly stable* class,nargab,abstract names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *moderately stable* class,nargab,abstract names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the highly-stable definition,nargab,abstract states the highly-stable definition,PASS,"all seven leave-one-out analyses, with the effect within ±25%",,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable count,nargab,abstract states the moderately-stable count,PASS,60 distinct protein-coding genes and one lncRNA \(BAIAP2-DT\),,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable threshold,nargab,abstract states the moderately-stable threshold,PASS,≥5 of 7,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *highly stable* class,nargab,body names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *moderately stable* class,nargab,body names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,G1-lambda,scientific_reports,lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control,PASS,λ = 1\.08 calibration is reproduced,,,Claude (proposed) / authors
+reproducibility/guards,G2-simulation-fdr,scientific_reports,the simulation does NOT establish nominal 5% FDR control,PASS,does \*\*not\*\* demonstrate control at a nominal 5% level,,,Claude (proposed) / authors
+reproducibility/guards,G3-transfer-dependence,scientific_reports,"the 624 transfer observations are dependent, not independent validation",PASS,624,,,Claude (proposed) / authors
+reproducibility/guards,G4-stability-not-replication,scientific_reports,moderate stability is NOT replication,FAIL,None,scientific overclaim risk,restore the hedge; see proposed_corrections.md,Claude (proposed) / authors
+reproducibility/guards,G5-xcell,scientific_reports,"xCell outputs are enrichment scores, not measured cell fractions",PASS,"enrichment scores, not absolute fractions",,,Claude (proposed) / authors
+reproducibility/guards,G6-lncrna-testability,scientific_reports,lncRNA untestability is kept distinct from tested-but-not-significant,PASS,limited by testability,,,Claude (proposed) / authors
+reproducibility/guards,G7-granule,scientific_reports,"the neutrophil-granule enrichment is hypothesis-generating, not independent replication",PASS,not independent replication,,,Claude (proposed) / authors
+reproducibility/guards,G8-motif,scientific_reports,motif analysis establishes no transcription-factor or regulatory mechanism,PASS,cannot support a regulatory claim,,,Claude (proposed) / authors
+reproducibility/guards,G9-txnip,scientific_reports,TXNIP remains a failed positive control,PASS,One biological positive control failed\*\* \(TXNIP,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *highly stable* class,scientific_reports,abstract names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *moderately stable* class,scientific_reports,abstract names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the highly-stable definition,scientific_reports,abstract states the highly-stable definition,PASS,"all seven leave-one-out analyses, with the effect within ±25%",,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable count,scientific_reports,abstract states the moderately-stable count,PASS,60 distinct protein-coding genes and one lncRNA \(BAIAP2-DT\),,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable threshold,scientific_reports,abstract states the moderately-stable threshold,PASS,≥5 of 7,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *highly stable* class,scientific_reports,body names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *moderately stable* class,scientific_reports,body names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,G1-lambda,plos_one,lambda = 1.08 describes the marginal p-value distribution and is NOT proof of FDR control,PASS,λ = 1\.08 calibration is reproduced,,,Claude (proposed) / authors
+reproducibility/guards,G2-simulation-fdr,plos_one,the simulation does NOT establish nominal 5% FDR control,PASS,does \*\*not\*\* demonstrate control at a nominal 5% level,,,Claude (proposed) / authors
+reproducibility/guards,G3-transfer-dependence,plos_one,"the 624 transfer observations are dependent, not independent validation",PASS,624,,,Claude (proposed) / authors
+reproducibility/guards,G4-stability-not-replication,plos_one,moderate stability is NOT replication,PASS,is not independently replicated,,,Claude (proposed) / authors
+reproducibility/guards,G5-xcell,plos_one,"xCell outputs are enrichment scores, not measured cell fractions",PASS,"enrichment scores, not absolute fractions",,,Claude (proposed) / authors
+reproducibility/guards,G6-lncrna-testability,plos_one,lncRNA untestability is kept distinct from tested-but-not-significant,PASS,limited by testability,,,Claude (proposed) / authors
+reproducibility/guards,G7-granule,plos_one,"the neutrophil-granule enrichment is hypothesis-generating, not independent replication",PASS,not independent replication,,,Claude (proposed) / authors
+reproducibility/guards,G8-motif,plos_one,motif analysis establishes no transcription-factor or regulatory mechanism,PASS,cannot support a regulatory claim,,,Claude (proposed) / authors
+reproducibility/guards,G9-txnip,plos_one,TXNIP remains a failed positive control,PASS,One biological positive control failed\*\* \(TXNIP,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *highly stable* class,plos_one,abstract names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::names the *moderately stable* class,plos_one,abstract names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the highly-stable definition,plos_one,abstract states the highly-stable definition,PASS,"all seven leave-one-out analyses, with the effect within ±25%",,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable count,plos_one,abstract states the moderately-stable count,PASS,60 distinct protein-coding genes and one lncRNA \(BAIAP2-DT\),,,Claude (proposed) / authors
+reproducibility/guards,STAB-abstract::states the moderately-stable threshold,plos_one,abstract states the moderately-stable threshold,PASS,≥5 of 7,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *highly stable* class,plos_one,body names the *highly stable* class,PASS,\*highly stable\*,,,Claude (proposed) / authors
+reproducibility/guards,STAB-body::names the *moderately stable* class,plos_one,body names the *moderately stable* class,PASS,\*moderately stable\*,,,Claude (proposed) / authors
+manuscript QA,QA-pdf,nargab,PDF parses and is not encrypted,PASS,"22 pages, 582,276 bytes",,,
+manuscript QA,QA-pdf,nargab,metadata title matches the manuscript title,PASS,"'Cohort, method and annotation sensitivity of cross-study tra'",,,
+manuscript QA,QA-pdf,nargab,no blank or near-empty pages,PASS,all 22 pages carry text,,,
+manuscript QA,QA-pdf,nargab,no heading left orphaned at a page foot,PASS,none detected in extracted text order,,,
+manuscript QA,QA-pdf,nargab,no replacement or undefined glyphs,PASS,none,,,
+manuscript QA,QA-pdf,nargab,affiliation superscript markers survive extraction,PASS,found ¹²³,,,
+manuscript QA,QA-pdf,nargab,internal block present by design: author-action block,PARTIAL,1 occurrence(s) ['AUTHOR ACTION REQUIRED'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,nargab,internal block present by design: author query block,PARTIAL,2 occurrence(s) ['AUTHOR QUERY'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,nargab,internal block present by design: decision id,PARTIAL,"4 occurrence(s) ['AD-01', 'AD-02', 'AD-07'] — deliberate submission guard; MUST be removed by a submission-clean build before upload",,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-pdf,nargab,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-pdf,nargab,every in-text citation resolves to a reference,PASS,"cited 1-32, 32 distinct",,,
+manuscript QA,QA-pdf,nargab,bibliography is complete and numbered 1..32,PASS,"32 entries, first [1, 2, 3], max 32",,,
+manuscript QA,QA-pdf,nargab,no reference is listed but never cited,PASS,all 32 cited,,,
+manuscript QA,QA-pdf,nargab,figures cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,nargab,main tables cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,nargab,all seven figure legends present,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,nargab,table notes section present,PASS,,,,
+manuscript QA,QA-pdf,nargab,each legend matches the figure source file it is mapped to,PASS,all 7 legend topics agree with the committed source stems,,,
+manuscript QA,QA-pdf,nargab,visual proofing: page breaks and pagination as rendered,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,nargab,visual proofing: figure and table placement on the page,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,nargab,visual proofing: paragraph spacing and line breaking,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,nargab,visual proofing: clipped or overflowing text,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,nargab,visual proofing: widows and orphans in the typographic sense,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-docx,nargab,document opens and has substantive content,PASS,"194 paragraphs, 1 table(s)",,,
+manuscript QA,QA-docx,nargab,every heading has a Word heading style,PASS,32 headings,,,
+manuscript QA,QA-docx,nargab,internal block present by design: author-action block,PARTIAL,1: ['AUTHOR ACTION REQUIRED'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,nargab,internal block present by design: author query block,PARTIAL,2: ['AUTHOR QUERY'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,nargab,internal block present by design: decision id,PARTIAL,"4: ['AD-01', 'AD-02', 'AD-07'] — must be removed by a submission-clean build",,,
+manuscript QA,QA-docx,nargab,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-docx,nargab,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-docx,nargab,no markdown syntax survived rendering,PASS,**=0 `=0,,,
+manuscript QA,QA-journal,nargab,FAIR/open-source statement does not imply unpublished code is already public,FAIL,states in the present tense that all analysis code 'is released' in the public repository,,,
+manuscript QA,QA-pdf,scientific_reports,PDF parses and is not encrypted,PASS,"19 pages, 566,313 bytes",,,
+manuscript QA,QA-pdf,scientific_reports,metadata title matches the manuscript title,PASS,'Apparent whole-blood transcriptomic signal in type 2 diabete',,,
+manuscript QA,QA-pdf,scientific_reports,no blank or near-empty pages,PASS,all 19 pages carry text,,,
+manuscript QA,QA-pdf,scientific_reports,no heading left orphaned at a page foot,PASS,none detected in extracted text order,,,
+manuscript QA,QA-pdf,scientific_reports,no replacement or undefined glyphs,PASS,none,,,
+manuscript QA,QA-pdf,scientific_reports,affiliation superscript markers survive extraction,PASS,found ¹²³,,,
+manuscript QA,QA-pdf,scientific_reports,internal block present by design: author-action block,PARTIAL,1 occurrence(s) ['AUTHOR ACTION REQUIRED'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,scientific_reports,internal block present by design: author query block,PARTIAL,2 occurrence(s) ['AUTHOR QUERY'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,scientific_reports,internal block present by design: decision id,PARTIAL,"3 occurrence(s) ['AD-01', 'AD-02', 'AD-08'] — deliberate submission guard; MUST be removed by a submission-clean build before upload",,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,every in-text citation resolves to a reference,PASS,"cited 1-32, 32 distinct",,,
+manuscript QA,QA-pdf,scientific_reports,bibliography is complete and numbered 1..32,PASS,"32 entries, first [1, 2, 3], max 32",,,
+manuscript QA,QA-pdf,scientific_reports,no reference is listed but never cited,PASS,all 32 cited,,,
+manuscript QA,QA-pdf,scientific_reports,figures cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,scientific_reports,main tables cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,scientific_reports,all seven figure legends present,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,scientific_reports,table notes section present,PASS,,,,
+manuscript QA,QA-pdf,scientific_reports,each legend matches the figure source file it is mapped to,PASS,all 7 legend topics agree with the committed source stems,,,
+manuscript QA,QA-pdf,scientific_reports,visual proofing: page breaks and pagination as rendered,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,scientific_reports,visual proofing: figure and table placement on the page,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,scientific_reports,visual proofing: paragraph spacing and line breaking,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,scientific_reports,visual proofing: clipped or overflowing text,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,scientific_reports,visual proofing: widows and orphans in the typographic sense,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-docx,scientific_reports,document opens and has substantive content,PASS,"156 paragraphs, 1 table(s)",,,
+manuscript QA,QA-docx,scientific_reports,every heading has a Word heading style,PASS,30 headings,,,
+manuscript QA,QA-docx,scientific_reports,internal block present by design: author-action block,PARTIAL,1: ['AUTHOR ACTION REQUIRED'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,scientific_reports,internal block present by design: author query block,PARTIAL,2: ['AUTHOR QUERY'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,scientific_reports,internal block present by design: decision id,PARTIAL,"3: ['AD-01', 'AD-02', 'AD-08'] — must be removed by a submission-clean build",,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-docx,scientific_reports,no markdown syntax survived rendering,PASS,**=0 `=0,,,
+manuscript QA,QA-journal,scientific_reports,Methods placed after Discussion,PASS,"['1. Introduction', '2. Results', '3. Discussion', '4. Methods']",,,
+manuscript QA,QA-journal,scientific_reports,Discussion carries no subheadings,PASS,none,,,
+manuscript QA,QA-journal,scientific_reports,all 15 limitations retained inside the Discussion,PASS,15/15 distinct lead-ins found,,,
+manuscript QA,QA-pdf,plos_one,PDF parses and is not encrypted,PASS,"22 pages, 580,502 bytes",,,
+manuscript QA,QA-pdf,plos_one,metadata title matches the manuscript title,PASS,'Reproducibility of whole-blood transcriptomic signals in typ',,,
+manuscript QA,QA-pdf,plos_one,no blank or near-empty pages,PASS,all 22 pages carry text,,,
+manuscript QA,QA-pdf,plos_one,no heading left orphaned at a page foot,PASS,none detected in extracted text order,,,
+manuscript QA,QA-pdf,plos_one,no replacement or undefined glyphs,PASS,none,,,
+manuscript QA,QA-pdf,plos_one,affiliation superscript markers survive extraction,PASS,found ¹²³,,,
+manuscript QA,QA-pdf,plos_one,internal block present by design: author-action block,PARTIAL,1 occurrence(s) ['AUTHOR ACTION REQUIRED'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,plos_one,internal block present by design: author query block,PARTIAL,2 occurrence(s) ['AUTHOR QUERY'] — deliberate submission guard; MUST be removed by a submission-clean build before upload,,,
+manuscript QA,QA-pdf,plos_one,internal block present by design: decision id,PARTIAL,"3 occurrence(s) ['AD-01', 'AD-02', 'AD-08'] — deliberate submission guard; MUST be removed by a submission-clean build before upload",,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-pdf,plos_one,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-pdf,plos_one,every in-text citation resolves to a reference,PASS,"cited 1-32, 32 distinct",,,
+manuscript QA,QA-pdf,plos_one,bibliography is complete and numbered 1..32,PASS,"32 entries, first [1, 2, 3], max 32",,,
+manuscript QA,QA-pdf,plos_one,no reference is listed but never cited,PASS,all 32 cited,,,
+manuscript QA,QA-pdf,plos_one,figures cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,plos_one,main tables cited in ascending order 1..7,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,plos_one,all seven figure legends present,PASS,"[1, 2, 3, 4, 5, 6, 7]",,,
+manuscript QA,QA-pdf,plos_one,table notes section present,PASS,,,,
+manuscript QA,QA-pdf,plos_one,each legend matches the figure source file it is mapped to,PASS,all 7 legend topics agree with the committed source stems,,,
+manuscript QA,QA-pdf,plos_one,visual proofing: page breaks and pagination as rendered,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,plos_one,visual proofing: figure and table placement on the page,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,plos_one,visual proofing: paragraph spacing and line breaking,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,plos_one,visual proofing: clipped or overflowing text,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-pdf,plos_one,visual proofing: widows and orphans in the typographic sense,NOT VERIFIED,no page-rasterisation tool available; not inspected as an image,,,
+manuscript QA,QA-docx,plos_one,document opens and has substantive content,PASS,"192 paragraphs, 1 table(s)",,,
+manuscript QA,QA-docx,plos_one,every heading has a Word heading style,PASS,32 headings,,,
+manuscript QA,QA-docx,plos_one,internal block present by design: author-action block,PARTIAL,1: ['AUTHOR ACTION REQUIRED'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,plos_one,internal block present by design: author query block,PARTIAL,2: ['AUTHOR QUERY'] — must be removed by a submission-clean build,,,
+manuscript QA,QA-docx,plos_one,internal block present by design: decision id,PARTIAL,"3: ['AD-01', 'AD-02', 'AD-08'] — must be removed by a submission-clean build",,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: stage reference,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: TO BE VERIFIED,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: TODO/FIXME,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: placeholder brackets,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: repo baseline filename,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: internal status note,PASS,,,,
+manuscript QA,QA-docx,plos_one,no internal text leaked: journal-neutral placeholder,PASS,,,,
+manuscript QA,QA-docx,plos_one,no markdown syntax survived rendering,PASS,**=0 `=0,,,
+manuscript QA,QA-journal,plos_one,rationale paragraph present,PASS,,,,
+manuscript QA,QA-journal,plos_one,rationale does NOT claim a replication design that was not conducted,PASS,no replication-design claim found,,,
+manuscript QA,QA-journal,plos_one,Materials and Methods precedes Results,PASS,,,,
+code release,CR-01,nargab (and all variants),all code needed to reproduce the reported analyses is public,FAIL,"113 code files are not in the public repository; the public repo holds 7 numbered scripts + main.nf/nextflow.config, i.e. the ORIGINAL pipeline only","NARGAB makes public release a condition of publication, so submission is blocked",publish the revision branch (or a curated export) to the existing MIT repository or a new Zenodo-archived repository,authors
+code release,CR-02,nargab (and all variants),the published repository accurately represents the final workflow,FAIL,"public main.nf orchestrates the original 5-process pipeline; the revision adds scripts/{meta_analysis,differential_expression,deconvolution,hobotnica,stage7,enrichment,motif,annotation,manuscript,lib,metadata,power_analysis} and tests/",a reader following the public repo cannot arrive at the manuscript's numbers,release the revision code and update the public README to describe the two-phase workflow,authors
+code release,CR-03,nargab (and all variants),"no credentials, tokens or private keys would be exposed",PASS,"six secret patterns scanned across all code, config, json, md and txt files outside venv/.git: zero hits",,,Claude (verified)
+code release,CR-04,nargab (and all variants),no machine-specific absolute paths would be exposed,PARTIAL,"/mnt/d/T2D_lncRNA_Standalone appears in README.md, install_nextflow.sh, run_nextflow.sh, setup_env.sh (already public); D:\T2D_lncRNA_Standalone hard-coded in scripts/manuscript/build_journal_suitability_matrix.py and two audit reports. No C:\Users\<name> path found anywhere","cosmetic portability defect; reveals a drive layout, not personal data",replace with repo-relative paths; the build_journal_suitability_matrix.py hard-code should use pathlib.Path(__file__).parents[2] as its siblings already do,Claude (minimal fix proposed)
+code release,CR-05,nargab (and all variants),no third-party personal data would be republished,PARTIAL,"11 distinct e-mail addresses in 10 tracked files, all inside europepmc_*.json reference caches; they are corresponding-author addresses already published in the cited papers and returned by the public Europe PMC API. The large caches (stage8 134 files, stage9 24 files) are gitignored and would NOT be released",low risk — already public — but the addresses serve no verification purpose,"strip e-mail fields from the cached JSON before release, or release only the derived reference_audit.tsv",authors
+code release,CR-06,nargab (and all variants),random seeds are documented for all result-affecting randomness,PASS,"12 of 14 files using randomness carry an explicit seed (MASTER_SEED default 20261111, CLI-overridable). simulate_criteria.py uses np.random.default_rng([MASTER_SEED, seed0, rep]); motif_core.py receives SHUFFLE_SEED and derives per-gene streams. The two files initially flagged were false positives of the scan's regex, confirmed by reading the source",,,Claude (verified)
+code release,CR-07,nargab (and all variants),software versions and dependencies are documented,PARTIAL,"requirements.txt pins 21 packages but states they are the dependencies 'imported by 00-05_*.py', i.e. the ORIGINAL pipeline. No manifest covers the revision's R dependencies (10 R scripts), the Hobotnica package (.hobotnica_src, gitignored), python-docx, xlsxwriter, pypdf, or the JDK/Nextflow requirement. No environment.yml, renv.lock or Dockerfile exists",an independent researcher cannot construct the revision environment from the repository,add a revision-specific requirements file and an renv.lock or documented R package versions; record the Hobotnica commit,authors
+code release,CR-08,nargab (and all variants),the pinned environment can be installed from clean,FAIL,pip install -r requirements.txt into a fresh venv on Python 3.14 fails: numpy==2.2.6 has no wheel and its source build errors (metadata-generation-failed). The pins are Python-3.10.12-specific and nothing enforces or warns about that,a reader on a current Python cannot reproduce the pinned environment,"state the required Python version as a hard prerequisite, or add a constraint/container; consider a python_requires or .python-version file",authors
+code release,CR-09,nargab (and all variants),inputs are public with recorded accessions,PASS,"all eight source series are GEO accessions tabulated in Table 1; data/raw is gitignored and not redistributed, which is correct. results/revised/stage10/table_01_cohorts.csv records the per-cohort accessions and is tracked",,,Claude (verified)
+code release,CR-10,nargab (and all variants),intermediate outputs needed for verification are preserved,PASS,"all 17 committed outputs the numerical gate re-derives from are present AND tracked in git (verified file-by-file). Several large intermediates are deliberately gitignored (de_long.csv.gz, gene_identity_map.csv.gz, leave_one_out_full.csv.gz, hobotnica checkpoints) but none of them is a gate input",,,Claude (verified)
+code release,CR-11,nargab (and all variants),the final manuscript numbers reproduce in a clean environment,PASS,a fresh venv with pandas 3.1.1 / numpy 2.5.5 / scipy 1.18.1 — all NEWER than the pins — re-derived 89 of 89 claims for the canonical manuscript and for all three variants,,,Claude (verified)
+code release,CR-12,nargab (and all variants),the full pipeline re-executes from raw data in a clean environment,NOT VERIFIED,"not attempted and not feasible here: requires R + the Hobotnica package + Nextflow + JDK>=17 + ~550 MB of GEO downloads. The documented reference environment (WSL Ubuntu) became unavailable mid-audit (Wsl/Service/CreateInstance/HCS_E_CONNECTION_TIMEOUT), so it could not be instantiated at all",the strongest reproducibility claim remains unproven,run the full pipeline on a clean machine once the environment manifest in CR-07 exists,authors
+code release,CR-13,nargab (and all variants),no restricted or licensed material would be redistributed,PASS,".hobotnica_src (third-party R source) is gitignored and not redistributed; data/raw and large reference files (GTF, HGNC, promoter FASTA, go-basic.obo) are gitignored. Only derived outputs are tracked",,,Claude (verified)

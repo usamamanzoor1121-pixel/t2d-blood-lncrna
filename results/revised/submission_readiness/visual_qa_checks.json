@@ -1,0 +1,933 @@
+[
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "PDF parses and is not encrypted",
+    "status": "PASS",
+    "detail": "22 pages, 582,276 bytes"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "metadata title matches the manuscript title",
+    "status": "PASS",
+    "detail": "'Cohort, method and annotation sensitivity of cross-study tra'"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no blank or near-empty pages",
+    "status": "PASS",
+    "detail": "all 22 pages carry text"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no heading left orphaned at a page foot",
+    "status": "PASS",
+    "detail": "none detected in extracted text order"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no replacement or undefined glyphs",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "affiliation superscript markers survive extraction",
+    "status": "PASS",
+    "detail": "found \u00b9\u00b2\u00b3"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1 occurrence(s) ['AUTHOR ACTION REQUIRED'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2 occurrence(s) ['AUTHOR QUERY'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "4 occurrence(s) ['AD-01', 'AD-02', 'AD-07'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "every in-text citation resolves to a reference",
+    "status": "PASS",
+    "detail": "cited 1-32, 32 distinct"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "bibliography is complete and numbered 1..32",
+    "status": "PASS",
+    "detail": "32 entries, first [1, 2, 3], max 32"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "no reference is listed but never cited",
+    "status": "PASS",
+    "detail": "all 32 cited"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "figures cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "main tables cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "all seven figure legends present",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "table notes section present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "each legend matches the figure source file it is mapped to",
+    "status": "PASS",
+    "detail": "all 7 legend topics agree with the committed source stems"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "visual proofing: page breaks and pagination as rendered",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "visual proofing: figure and table placement on the page",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "visual proofing: paragraph spacing and line breaking",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "visual proofing: clipped or overflowing text",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "nargab",
+    "group": "pdf",
+    "check": "visual proofing: widows and orphans in the typographic sense",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "document opens and has substantive content",
+    "status": "PASS",
+    "detail": "194 paragraphs, 1 table(s)"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "every heading has a Word heading style",
+    "status": "PASS",
+    "detail": "32 headings"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1: ['AUTHOR ACTION REQUIRED'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2: ['AUTHOR QUERY'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "4: ['AD-01', 'AD-02', 'AD-07'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "nargab",
+    "group": "docx",
+    "check": "no markdown syntax survived rendering",
+    "status": "PASS",
+    "detail": "**=0 `=0"
+  },
+  {
+    "target": "nargab",
+    "group": "journal",
+    "check": "FAIR/open-source statement does not imply unpublished code is already public",
+    "status": "FAIL",
+    "detail": "states in the present tense that all analysis code 'is released' in the public repository"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "PDF parses and is not encrypted",
+    "status": "PASS",
+    "detail": "19 pages, 566,313 bytes"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "metadata title matches the manuscript title",
+    "status": "PASS",
+    "detail": "'Apparent whole-blood transcriptomic signal in type 2 diabete'"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no blank or near-empty pages",
+    "status": "PASS",
+    "detail": "all 19 pages carry text"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no heading left orphaned at a page foot",
+    "status": "PASS",
+    "detail": "none detected in extracted text order"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no replacement or undefined glyphs",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "affiliation superscript markers survive extraction",
+    "status": "PASS",
+    "detail": "found \u00b9\u00b2\u00b3"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1 occurrence(s) ['AUTHOR ACTION REQUIRED'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2 occurrence(s) ['AUTHOR QUERY'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "3 occurrence(s) ['AD-01', 'AD-02', 'AD-08'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "every in-text citation resolves to a reference",
+    "status": "PASS",
+    "detail": "cited 1-32, 32 distinct"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "bibliography is complete and numbered 1..32",
+    "status": "PASS",
+    "detail": "32 entries, first [1, 2, 3], max 32"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "no reference is listed but never cited",
+    "status": "PASS",
+    "detail": "all 32 cited"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "figures cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "main tables cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "all seven figure legends present",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "table notes section present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "each legend matches the figure source file it is mapped to",
+    "status": "PASS",
+    "detail": "all 7 legend topics agree with the committed source stems"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "visual proofing: page breaks and pagination as rendered",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "visual proofing: figure and table placement on the page",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "visual proofing: paragraph spacing and line breaking",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "visual proofing: clipped or overflowing text",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "pdf",
+    "check": "visual proofing: widows and orphans in the typographic sense",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "document opens and has substantive content",
+    "status": "PASS",
+    "detail": "156 paragraphs, 1 table(s)"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "every heading has a Word heading style",
+    "status": "PASS",
+    "detail": "30 headings"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1: ['AUTHOR ACTION REQUIRED'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2: ['AUTHOR QUERY'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "3: ['AD-01', 'AD-02', 'AD-08'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "scientific_reports",
+    "group": "docx",
+    "check": "no markdown syntax survived rendering",
+    "status": "PASS",
+    "detail": "**=0 `=0"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "journal",
+    "check": "Methods placed after Discussion",
+    "status": "PASS",
+    "detail": "['1. Introduction', '2. Results', '3. Discussion', '4. Methods']"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "journal",
+    "check": "Discussion carries no subheadings",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "target": "scientific_reports",
+    "group": "journal",
+    "check": "all 15 limitations retained inside the Discussion",
+    "status": "PASS",
+    "detail": "15/15 distinct lead-ins found"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "PDF parses and is not encrypted",
+    "status": "PASS",
+    "detail": "22 pages, 580,502 bytes"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "metadata title matches the manuscript title",
+    "status": "PASS",
+    "detail": "'Reproducibility of whole-blood transcriptomic signals in typ'"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no blank or near-empty pages",
+    "status": "PASS",
+    "detail": "all 22 pages carry text"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no heading left orphaned at a page foot",
+    "status": "PASS",
+    "detail": "none detected in extracted text order"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no replacement or undefined glyphs",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "affiliation superscript markers survive extraction",
+    "status": "PASS",
+    "detail": "found \u00b9\u00b2\u00b3"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1 occurrence(s) ['AUTHOR ACTION REQUIRED'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2 occurrence(s) ['AUTHOR QUERY'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "3 occurrence(s) ['AD-01', 'AD-02', 'AD-08'] \u2014 deliberate submission guard; MUST be removed by a submission-clean build before upload"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "every in-text citation resolves to a reference",
+    "status": "PASS",
+    "detail": "cited 1-32, 32 distinct"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "bibliography is complete and numbered 1..32",
+    "status": "PASS",
+    "detail": "32 entries, first [1, 2, 3], max 32"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "no reference is listed but never cited",
+    "status": "PASS",
+    "detail": "all 32 cited"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "figures cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "main tables cited in ascending order 1..7",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "all seven figure legends present",
+    "status": "PASS",
+    "detail": "[1, 2, 3, 4, 5, 6, 7]"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "table notes section present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "each legend matches the figure source file it is mapped to",
+    "status": "PASS",
+    "detail": "all 7 legend topics agree with the committed source stems"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "visual proofing: page breaks and pagination as rendered",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "visual proofing: figure and table placement on the page",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "visual proofing: paragraph spacing and line breaking",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "visual proofing: clipped or overflowing text",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "plos_one",
+    "group": "pdf",
+    "check": "visual proofing: widows and orphans in the typographic sense",
+    "status": "NOT VERIFIED",
+    "detail": "no page-rasterisation tool available; not inspected as an image"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "document opens and has substantive content",
+    "status": "PASS",
+    "detail": "192 paragraphs, 1 table(s)"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "every heading has a Word heading style",
+    "status": "PASS",
+    "detail": "32 headings"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "internal block present by design: author-action block",
+    "status": "PARTIAL",
+    "detail": "1: ['AUTHOR ACTION REQUIRED'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "internal block present by design: author query block",
+    "status": "PARTIAL",
+    "detail": "2: ['AUTHOR QUERY'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "internal block present by design: decision id",
+    "status": "PARTIAL",
+    "detail": "3: ['AD-01', 'AD-02', 'AD-08'] \u2014 must be removed by a submission-clean build"
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: stage reference",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: TO BE VERIFIED",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: TODO/FIXME",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: placeholder brackets",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: repo baseline filename",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: internal status note",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no internal text leaked: journal-neutral placeholder",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "docx",
+    "check": "no markdown syntax survived rendering",
+    "status": "PASS",
+    "detail": "**=0 `=0"
+  },
+  {
+    "target": "plos_one",
+    "group": "journal",
+    "check": "rationale paragraph present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "target": "plos_one",
+    "group": "journal",
+    "check": "rationale does NOT claim a replication design that was not conducted",
+    "status": "PASS",
+    "detail": "no replication-design claim found"
+  },
+  {
+    "target": "plos_one",
+    "group": "journal",
+    "check": "Materials and Methods precedes Results",
+    "status": "PASS",
+    "detail": ""
+  }
+]

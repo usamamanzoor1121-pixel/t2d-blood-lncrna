@@ -1,0 +1,89 @@
+{
+  "go": {
+    "annotation_rows": 904644,
+    "mapped_via_uniprot": 19522,
+    "mapped_via_symbol": 126,
+    "unmapped_products": 19233,
+    "annotations_on_obsolete_or_unknown_term": 159,
+    "unknown_or_obsolete_terms": 20,
+    "unmapped_product_examples": "A0A087WW49|LOC102724971;A0A0A0MSY6|A0A0A0MSY6;A0A0B4J2D5|GATD3B;A0A0B4J2F2|SIK1B;A0A0G2JMH3|LOC107984156;A0A0G2JMM0|LOC128966728;A0A0G2JNH3|LOC124905359;A0A0G2JRQ6|A0A0G2JRQ6;A0A0J9YW62|A0A0J9YW62;A0A0J9YWU9|A0A0J9YWU9;A0A0J9YY99|A0A0J9YY99;A0A140TA62|LOC100653049;A0A140TA64|LOC100996750;A0A191URJ7|A0A191URJ7;A0A1B0GTQ1|A0A1B0GTQ1;A0A1B0GUV8|LOC102723971;A0A1B0GVY7|A0A1B0GVY7;A0A1B0GW55|LOC124905412;A0A1W2PQF6|A0A1W2PQF6;A0A1W2PQM1|A0A1W2PQM1"
+  },
+  "go_no_iea": {
+    "annotation_rows": 709717,
+    "mapped_via_uniprot": 19028,
+    "mapped_via_symbol": 111,
+    "unmapped_products": 2919,
+    "annotations_on_obsolete_or_unknown_term": 130,
+    "unknown_or_obsolete_terms": 19,
+    "unmapped_product_examples": "A0A087WW49|LOC102724971;A0A0B4J2D5|GATD3B;A0A0B4J2F2|SIK1B;A0A0G2JMH3|LOC107984156;A0A0G2JMM0|LOC128966728;A0A0G2JNH3|LOC124905359;A0A0G2JRQ6|A0A0G2JRQ6;A0A0J9YW62|A0A0J9YW62;A0A0J9YWU9|A0A0J9YWU9;A0A0J9YY99|A0A0J9YY99;A0A140TA62|LOC100653049;A0A140TA64|LOC100996750;A0A191URJ7|A0A191URJ7;A0A1B0GTQ1|A0A1B0GTQ1;A0A1B0GUV8|LOC102723971;A0A1B0GW55|LOC124905412;A0A1W2PQF6|A0A1W2PQF6;A0A1W2PQM1|A0A1W2PQM1;A0A1W2PRS3|A0A1W2PRS3;A0A2R8Y4M4|LOC122513141"
+  },
+  "kegg": {
+    "link_rows": 40028,
+    "unmapped_genes": 279,
+    "distinct_unmapped_genes": 177,
+    "unmapped_gene_examples": "hsa:100653049;hsa:101929601;hsa:101929627;hsa:102723407;hsa:102723475;hsa:102723532;hsa:102723573;hsa:102723996;hsa:102724159;hsa:102724197;hsa:102724334;hsa:102724428;hsa:102724560;hsa:102724594;hsa:102724652;hsa:102724737;hsa:102725035;hsa:107080638;hsa:107080644;hsa:107303344"
+  },
+  "reactome": {
+    "species_rows": 157638,
+    "unmapped_genes": 2429,
+    "distinct_unmapped_genes": 299,
+    "unmapped_gene_examples": "102724428;102724560;1238024;1238048;1253480;1254294;1254395;13229470;1486086;1489084;1489680;155871;155971;156110;24255210;300072994;3077416;3077417;3077420;3077422"
+  },
+  "go_version": "releases/2026-07-26",
+  "gaf_generated": "2026-05-21T08:10",
+  "kegg_release": "Last update 2026/11/09",
+  "reactome_version": "98",
+  "gene_sets": {
+    "S1": {
+      "n_genes": 60,
+      "n_source_rows": 82,
+      "note": "82 (gene x method) rows -> 60 distinct genes. Under the methods where each gene did not qualify, the same genes are classified: {'inconclusive': 150, 'cohort-dependent': 8}. Moderately stable under all four methods: 3; under exactly one: 45."
+    },
+    "S2": {
+      "n_genes": 99,
+      "n_source_rows": 148,
+      "note": "148 (gene x method) rows -> 99 distinct genes at padj_fe_stratum < 0.05, model=unadj. None of these is leave-one-cohort-out validated."
+    },
+    "S3": {
+      "n_genes": 6,
+      "n_source_rows": 10,
+      "note": "10 original candidates; 6 are protein-coding in GENCODE v44 and so testable against a protein-coding background. The remainder are reported in the lncRNA and candidate-disposition tables, never dropped."
+    },
+    "S4:PC-B_neutrophil_granule": {
+      "n_genes": 16,
+      "n_source_rows": 16,
+      "note": "16 genes, 16 protein-coding. Machinery check only; not evidence about T2D."
+    },
+    "S4:PC-G_TXNIP": {
+      "n_genes": 1,
+      "n_source_rows": 1,
+      "note": "1 genes, 1 protein-coding. Machinery check only; not evidence about T2D."
+    },
+    "S4:PC-T_sex_female_high": {
+      "n_genes": 1,
+      "n_source_rows": 1,
+      "note": "1 genes, 0 protein-coding. Machinery check only; not evidence about T2D."
+    },
+    "S4:PC-T_sex_male_high": {
+      "n_genes": 8,
+      "n_source_rows": 8,
+      "note": "8 genes, 7 protein-coding. Machinery check only; not evidence about T2D."
+    },
+    "S4:PC-X_erythroid": {
+      "n_genes": 5,
+      "n_source_rows": 5,
+      "note": "5 genes, 5 protein-coding. Machinery check only; not evidence about T2D."
+    }
+  },
+  "backgrounds": {
+    "B1": 13220,
+    "B2": 12541,
+    "B4": 20012,
+    "B3:DESeq2": 12541,
+    "B3:edgeR": 12541,
+    "B3:limma_voom": 12541,
+    "B3:welch_t": 13220
+  },
+  "n_combinations": 48,
+  "n_significant_rows": 554
+}

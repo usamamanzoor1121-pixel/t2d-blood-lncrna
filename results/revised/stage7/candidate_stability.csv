@@ -1,0 +1,102 @@
+canonical_id,track,method,model,k_full,fe_log2FC_full,padj_full,n_loo_analyses,n_loo_significant,any_sign_change,effect_within_tolerance,max_abs_rel_effect_change,most_influential_cohort,stability_class,classification_reason
+ADGRG1,protein_coding,DESeq2,unadj,4,-0.3161598327147529,0.03850596376154652,7,5,False,False,0.665017027991516,GSE221521,moderately stable,
+ADGRG1,protein_coding,edgeR,unadj,4,-0.3225071311176078,0.029541299760833365,7,5,False,False,0.6602087726803055,GSE221521,moderately stable,
+ADGRG1,protein_coding,limma_voom,unadj,4,-0.3969132343793755,0.007376296517422147,7,5,False,False,0.630915096045903,GSE221521,moderately stable,
+ADGRG1,protein_coding,welch_t,unadj,5,-0.26518684710023027,0.1422222195414325,7,1,False,False,0.46392078257413305,GSE184050,inconclusive,not significant in the full analysis
+ANKRD18A,protein_coding,DESeq2,unadj,3,0.7303764947469314,5.4503850783846697e-05,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+ANKRD18A,protein_coding,edgeR,unadj,3,0.7148915783618192,0.00042659160879701175,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+ANKRD18A,protein_coding,limma_voom,unadj,3,0.6788008773013129,0.00083226327081765,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+ANKRD18A,protein_coding,welch_t,unadj,4,0.3248612497693848,0.1725160280097244,7,1,False,False,0.8922930906715085,GSE181143,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,DESeq2,adj-PC1+PC2,4,-0.1340739868541097,0.22274867016872074,7,0,False,True,0.19508356565153637,GSE114192,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,DESeq2,unadj,6,-0.17367947315244156,0.6110312775979229,7,0,False,False,0.3394993383157832,GSE154881,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,edgeR,adj-PC1+PC2,4,-0.13847842829228418,0.2279072623128475,7,0,False,True,0.15908832161890865,GSE114192,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,edgeR,unadj,6,-0.18224123434792602,0.540461704196948,7,0,False,False,0.3303622839436423,GSE154881,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,limma_voom,adj-PC1+PC2,4,-0.12773783854878396,0.3321264322767666,7,0,False,False,0.4412613231234085,GSE114192,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,limma_voom,unadj,6,-0.17495416608109707,0.38723191481318964,7,0,False,False,0.4702612007300037,GSE154881,inconclusive,not significant in the full analysis
+BAIAP2-DT,lncRNA,welch_t,unadj,7,-0.25218038255064024,0.0013353466148156553,7,6,False,False,0.38275987626846963,GSE154881,moderately stable,
+CD248,protein_coding,DESeq2,adj-PC1+PC2,4,-0.3540161004448516,0.1925808162730211,7,0,False,False,0.30619960524086876,GSE221521,inconclusive,not significant in the full analysis
+CD248,protein_coding,DESeq2,unadj,5,-0.47768111394726814,0.03100749393798277,7,3,False,True,0.19979398909731438,GSE154881,cohort-dependent,significant in only 3 of 7 removals
+CD248,protein_coding,edgeR,adj-PC1+PC2,4,-0.36036433902195775,0.215380218730439,7,0,False,False,0.30996248461464143,GSE221521,inconclusive,not significant in the full analysis
+CD248,protein_coding,edgeR,unadj,5,-0.46075920985026986,0.05725688697079181,7,2,False,True,0.17756799304710022,GSE154881,inconclusive,not significant in the full analysis
+CD248,protein_coding,limma_voom,adj-PC1+PC2,4,-0.5532143721229462,0.05615063419794142,7,2,False,False,0.2897039263604876,GSE221521,inconclusive,not significant in the full analysis
+CD248,protein_coding,limma_voom,unadj,5,-0.6184512109448796,0.007139781919189663,7,5,False,True,0.22421959086242893,GSE221521,moderately stable,
+CD248,protein_coding,welch_t,unadj,6,-0.5191097168991429,0.006437186712259338,7,5,False,False,0.26311892640052104,GSE184050,moderately stable,
+CRISP3,protein_coding,DESeq2,adj-PC1+PC2,4,0.4735856480234058,0.15047247352219184,7,0,False,False,0.3940452956117569,GSE114192,inconclusive,not significant in the full analysis
+CRISP3,protein_coding,DESeq2,unadj,5,0.7007659979029156,0.003652049455938207,7,6,False,True,0.10539726651981139,GSE114192,moderately stable,
+CRISP3,protein_coding,edgeR,adj-PC1+PC2,4,0.49471238089595987,0.15885800700352007,7,0,False,False,0.41120131559623824,GSE114192,inconclusive,not significant in the full analysis
+CRISP3,protein_coding,edgeR,unadj,5,0.6990587693535467,0.006212439221716356,7,6,False,True,0.1210167962621391,GSE114192,moderately stable,
+CRISP3,protein_coding,limma_voom,adj-PC1+PC2,4,0.5283595666390853,0.09433870838464747,7,1,False,False,0.44277648338370157,GSE114192,inconclusive,not significant in the full analysis
+CRISP3,protein_coding,limma_voom,unadj,5,0.6985253812089491,0.011970253111426384,7,4,False,True,0.21873015719034608,GSE114192,cohort-dependent,significant in only 4 of 7 removals
+CRISP3,protein_coding,welch_t,unadj,6,0.45732663474523405,0.10275330944739157,7,1,False,False,0.29251659858433,GSE184050,inconclusive,not significant in the full analysis
+DIAPH1,protein_coding,DESeq2,adj-PC1+PC2,3,-0.21628657057181352,0.0025099512181498153,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+DIAPH1,protein_coding,DESeq2,unadj,5,-0.20658708398259787,0.003652049455938207,7,6,False,True,0.24238844088778447,GSE114192,moderately stable,
+DIAPH1,protein_coding,edgeR,adj-PC1+PC2,3,-0.21837120792291256,0.0023387778002905367,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+DIAPH1,protein_coding,edgeR,unadj,5,-0.2107521618493338,0.005399169305494347,7,6,False,True,0.2189250323354115,GSE221521,moderately stable,
+DIAPH1,protein_coding,limma_voom,adj-PC1+PC2,3,-0.22249557207126677,0.0030922331824665317,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+DIAPH1,protein_coding,limma_voom,unadj,5,-0.20448912307872397,0.008422216114291513,7,6,False,False,0.29759791391869217,GSE114192,moderately stable,
+DIAPH1,protein_coding,welch_t,unadj,6,-0.17574064392600974,0.021522689467356977,7,6,False,False,0.3315005036520048,GSE114192,moderately stable,
+GABPB1-AS1,lncRNA,DESeq2,adj-PC1+PC2,3,0.3203940950763022,0.16054757467367076,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+GABPB1-AS1,lncRNA,DESeq2,unadj,5,0.3153360819634575,0.04028656008711456,7,2,False,True,0.11860595012290621,GSE114192,cohort-dependent,significant in only 2 of 7 removals
+GABPB1-AS1,lncRNA,edgeR,adj-PC1+PC2,3,0.309181081865642,0.21187912956258517,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+GABPB1-AS1,lncRNA,edgeR,unadj,5,0.30443885686132155,0.05184537448579312,7,1,False,True,0.10237994065037352,GSE114192,inconclusive,not significant in the full analysis
+GABPB1-AS1,lncRNA,limma_voom,adj-PC1+PC2,3,0.32064751712761963,0.1452318672881658,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+GABPB1-AS1,lncRNA,limma_voom,unadj,5,0.3163592109437557,0.03390150677048261,7,2,False,True,0.08176291417668181,GSE114192,cohort-dependent,significant in only 2 of 7 removals
+GABPB1-AS1,lncRNA,welch_t,unadj,6,0.2572881888817147,0.029703447517727924,7,2,False,True,0.14061824799699907,GSE184050,cohort-dependent,significant in only 2 of 7 removals
+GIMAP7,protein_coding,DESeq2,adj-PC1+PC2,4,0.1810170718826468,0.11142303775561448,7,1,False,False,0.4882668170784473,GSE181143,inconclusive,not significant in the full analysis
+GIMAP7,protein_coding,DESeq2,unadj,6,0.3201090111936501,0.01903341707058518,7,6,False,True,0.16442400197455243,GSE114192,moderately stable,
+GIMAP7,protein_coding,edgeR,adj-PC1+PC2,4,0.18078418040533278,0.13637347966359684,7,1,False,False,0.5206699841808995,GSE181143,inconclusive,not significant in the full analysis
+GIMAP7,protein_coding,edgeR,unadj,6,0.31834130027469865,0.027601608641510164,7,5,False,True,0.19774245655445397,GSE114192,moderately stable,
+GIMAP7,protein_coding,limma_voom,adj-PC1+PC2,4,0.15228016620829507,0.15768757099934047,7,1,False,False,0.6951349818477448,GSE114192,inconclusive,not significant in the full analysis
+GIMAP7,protein_coding,limma_voom,unadj,6,0.3318061863268896,0.013519245779321992,7,6,False,True,0.07302294688575058,GSE114192,moderately stable,
+GIMAP7,protein_coding,welch_t,unadj,7,0.27804272046155787,0.014271271186442985,7,6,False,False,0.2952405768653749,GSE114192,moderately stable,
+H1-5,protein_coding,DESeq2,unadj,3,-0.503474314771221,0.004773890477570646,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+H1-5,protein_coding,edgeR,unadj,3,-0.5239908757156764,0.0046309487199078505,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+H1-5,protein_coding,limma_voom,unadj,3,-0.49464904124886994,0.0046264427198523346,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+H1-5,protein_coding,welch_t,unadj,4,-0.17537624085442635,0.6990339855232154,7,1,False,False,1.6381083694412202,GSE184050,inconclusive,not significant in the full analysis
+HBD,protein_coding,DESeq2,adj-PC1+PC2,3,1.190830863435404,0.00022298691134349247,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+HBD,protein_coding,DESeq2,unadj,4,0.9807005626120501,0.0008016944136829383,7,6,False,False,0.36464485029226584,GSE114192,moderately stable,
+HBD,protein_coding,edgeR,adj-PC1+PC2,3,1.187594573059393,0.001457468370981509,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+HBD,protein_coding,edgeR,unadj,4,0.996252515327032,0.0048980829497364846,7,6,False,False,0.3347195209572791,GSE114192,moderately stable,
+HBD,protein_coding,limma_voom,adj-PC1+PC2,3,0.6241328762101754,0.22275511947698456,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+HBD,protein_coding,limma_voom,unadj,4,0.5106617898340181,0.3964244236712267,7,0,False,False,0.7588139299728807,GSE114192,inconclusive,not significant in the full analysis
+HBD,protein_coding,welch_t,unadj,5,0.6953839980290619,0.0388060170442796,7,3,False,False,0.2812234512736916,GSE221521,cohort-dependent,significant in only 3 of 7 removals
+LGALS9C,protein_coding,DESeq2,unadj,3,-1.0358893675421292,0.0009214111381973578,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+LGALS9C,protein_coding,edgeR,unadj,3,-1.0016846199185738,0.0046309487199078505,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+LGALS9C,protein_coding,limma_voom,unadj,3,-1.5545906666396516,3.13661429752572e-07,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+LGALS9C,protein_coding,welch_t,unadj,4,-0.7615942606157855,0.008714501667728273,7,4,False,False,0.7487399027585078,GSE184050,cohort-dependent,significant in only 4 of 7 removals
+MCTS1,protein_coding,DESeq2,adj-PC1+PC2,3,0.3084125187988433,0.0003569644766435169,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+MCTS1,protein_coding,DESeq2,unadj,5,0.3076064339361608,0.0006822550641042131,7,6,False,False,0.753008109596419,GSE114192,moderately stable,
+MCTS1,protein_coding,edgeR,adj-PC1+PC2,3,0.3137936433366404,0.0004265912846893002,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+MCTS1,protein_coding,edgeR,unadj,5,0.2994378120240835,0.0017126903596729707,7,6,False,False,0.8224398655349496,GSE114192,moderately stable,
+MCTS1,protein_coding,limma_voom,adj-PC1+PC2,3,0.281370339008063,0.0021302501783699497,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+MCTS1,protein_coding,limma_voom,unadj,5,0.2602103627337832,0.007139781919189663,7,6,False,False,0.9451948857777143,GSE114192,moderately stable,
+MCTS1,protein_coding,welch_t,unadj,6,0.1903140936056546,0.004714168815215745,7,6,False,False,0.8255249587500333,GSE114192,moderately stable,
+RTL10,protein_coding,DESeq2,adj-PC1+PC2,3,-0.16217812906243662,0.045545245926481244,4,3,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+RTL10,protein_coding,DESeq2,unadj,5,-0.16350954989550529,0.042212066945594616,7,4,False,False,0.5604542900518694,GSE114192,cohort-dependent,significant in only 4 of 7 removals
+RTL10,protein_coding,edgeR,adj-PC1+PC2,3,-0.15956748194087855,0.09185248276934269,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+RTL10,protein_coding,edgeR,unadj,5,-0.16637086310986623,0.056144057736454145,7,2,False,False,0.5334068143851923,GSE114192,inconclusive,not significant in the full analysis
+RTL10,protein_coding,limma_voom,adj-PC1+PC2,3,-0.1786449936162543,0.017783790512869286,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+RTL10,protein_coding,limma_voom,unadj,5,-0.17857113016523787,0.03478397101381116,7,6,False,False,0.46162781218377036,GSE114192,moderately stable,
+RTL10,protein_coding,welch_t,unadj,6,-0.14853358083991178,0.023087889976451104,7,6,False,False,0.6067555865739795,GSE114192,moderately stable,
+SMDT1,protein_coding,DESeq2,unadj,3,0.42832916852786795,0.021236480360291396,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+SMDT1,protein_coding,edgeR,unadj,3,0.41883638788733374,0.022169116803487182,4,4,False,True,0.0,GSE221521,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+SMDT1,protein_coding,limma_voom,unadj,3,0.3163461415782916,0.11935679403639114,4,0,False,True,0.0,GSE221521,inconclusive,not significant in the full analysis
+SMDT1,protein_coding,welch_t,unadj,4,0.3491955005042282,0.006214131197474442,7,6,False,False,0.4263217502334965,GSE114192,moderately stable,
+SNHG19,lncRNA,DESeq2,unadj,3,-0.37738001140631344,0.04170603456974441,4,4,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+SNHG19,lncRNA,edgeR,unadj,3,-0.37976647094988,0.026594711942859093,4,3,False,True,0.0,GSE280402,inconclusive,"evaluable in only 4 of 7 leave-one-out analyses: removing a contributing cohort drops it below the 3-cohort minimum, so cohort-dependence cannot be assessed"
+SNHG19,lncRNA,limma_voom,unadj,3,-0.21123507998646399,0.4813488781695393,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+SNHG19,lncRNA,welch_t,unadj,4,-0.2629071987096919,0.16376463500522515,7,0,False,False,0.38044065650440334,GSE181143,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,DESeq2,adj-PC1+PC2,3,0.09381002084907275,0.49914376048246745,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,DESeq2,unadj,5,0.01691712555899775,0.9598931988273282,7,0,True,False,8.838592050774638,GSE221521,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,edgeR,adj-PC1+PC2,3,0.08674760508628516,0.58766246018807,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,edgeR,unadj,5,0.030298509020030354,0.9282438367843852,7,0,True,False,4.748145573081033,GSE221521,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,limma_voom,adj-PC1+PC2,3,0.06382621364422232,0.7035871419585255,4,0,False,True,0.0,GSE280402,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,limma_voom,unadj,5,-0.004894994489826131,0.9927497444641311,7,0,True,False,24.551219274332844,GSE221521,inconclusive,not significant in the full analysis
+TXNIP,protein_coding,welch_t,unadj,6,-0.087990113394363,0.40806454855896773,7,1,False,False,0.9267587506946666,GSE221521,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,DESeq2,adj-PC1+PC2,4,-0.13582465298298665,0.3453055460991207,7,0,False,False,0.3710298303467344,GSE114192,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,DESeq2,unadj,6,-0.2244243372946782,0.1340844014815319,7,1,False,False,0.2708139815643407,GSE221521,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,edgeR,adj-PC1+PC2,4,-0.13844295576846918,0.37873853069869956,7,0,False,False,0.3446666762941539,GSE114192,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,edgeR,unadj,6,-0.22504189268198954,0.14644307697777176,7,1,False,False,0.29814452100630245,GSE221521,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,limma_voom,adj-PC1+PC2,4,-0.16011811628657796,0.24493950715304372,7,0,False,False,0.35828840803968925,GSE114192,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,limma_voom,unadj,6,-0.20933470907450696,0.1601316614944025,7,1,False,False,0.47823673135670625,GSE221521,inconclusive,not significant in the full analysis
+ZBED3,protein_coding,welch_t,unadj,7,-0.2448537599646077,0.05011153516872011,7,3,False,False,0.3758799732999733,GSE221521,inconclusive,not significant in the full analysis

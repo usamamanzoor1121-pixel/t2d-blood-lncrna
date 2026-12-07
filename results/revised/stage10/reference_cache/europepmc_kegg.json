@@ -1,0 +1,243 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "TITLE:\"KEGG for taxonomy-based analysis of pathways and genomes\"",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "36300620",
+    "source": "MED",
+    "pmid": "36300620",
+    "pmcid": "PMC9825424",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC9825424"
+     ]
+    },
+    "doi": "10.1093/nar/gkac963",
+    "title": "KEGG for taxonomy-based analysis of pathways and genomes.",
+    "authorString": "Kanehisa M, Furumichi M, Sato Y, Kawashima M, Ishiguro-Watanabe M.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Kanehisa M",
+       "lastName": "Kanehisa",
+       "firstName": "Minoru",
+       "initials": "M",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-6123-540X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Chemical Research, Kyoto University, Uji, Kyoto 611-0011, Japan."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Furumichi M",
+       "lastName": "Furumichi",
+       "firstName": "Miho",
+       "initials": "M",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Chemical Research, Kyoto University, Uji, Kyoto 611-0011, Japan."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Sato Y",
+       "lastName": "Sato",
+       "firstName": "Yoko",
+       "initials": "Y",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Digital Lab Division, Fujitsu Limited, Saiwai-ku, Kawasaki, Kanagawa 212-0014, Japan."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Kawashima M",
+       "lastName": "Kawashima",
+       "firstName": "Masayuki",
+       "initials": "M",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Network Support Co. Ltd., Hakata-ku, Fukuoka 812-0011, Japan."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Ishiguro-Watanabe M",
+       "lastName": "Ishiguro-Watanabe",
+       "firstName": "Mari",
+       "initials": "M",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Human Genome Center, Institute of Medical Science, University of Tokyo, Minato-ku, Tokyo 108-8639, Japan."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-6123-540X"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "51",
+     "journalIssueId": 3486993,
+     "dateOfPublication": "2023 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2023,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2023-01-01"
+    },
+    "pubYear": "2023",
+    "pageInfo": "D587-D592",
+    "abstractText": "KEGG (https://www.kegg.jp) is a manually curated database resource integrating various biological objects categorized into systems, genomic, chemical and health information. Each object (database entry) is identified by the KEGG identifier (kid), which generally takes the form of a prefix followed by a five-digit number, and can be retrieved by appending /entry/kid in the URL. The KEGG pathway map viewer, the Brite hierarchy viewer and the newly released KEGG genome browser can be launched by appending /pathway/kid, /brite/kid and /genome/kid, respectively, in the URL. Together with an improved annotation procedure for KO (KEGG Orthology) assignment, an increasing number of eukaryotic genomes have been included in KEGG for better representation of organisms in the taxonomic tree. Multiple taxonomy files are generated for classification of KEGG organisms and viruses, and the Brite hierarchy viewer is used for taxonomy mapping, a variant of Brite mapping in the new KEGG Mapper suite. The taxonomy mapping enables analysis of, for example, how functional links of genes in the pathway and physical links of genes on the chromosome are conserved among organism groups.",
+    "affiliation": "Institute for Chemical Research, Kyoto University, Uji, Kyoto 611-0011, Japan.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Japan Science and Technology Agency",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genomics",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "MT",
+          "qualifierName": "methods"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genome"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Databases, Factual"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Databases, Genetic"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkac963"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9825424"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9825424?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 4135,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "license": "cc by-nc",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2023-01-11",
+    "dateOfCreation": "2022-10-27",
+    "dateOfRevision": "2023-01-28",
+    "firstPublicationDate": "2023-01-01",
+    "firstIndexDate": "2022-10-28",
+    "fullTextReceivedDate": "2023-01-12",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:33.482522+00:00",
+ "_query": "TITLE:\"KEGG for taxonomy-based analysis of pathways and genomes\""
+}

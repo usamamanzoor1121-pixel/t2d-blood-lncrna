@@ -1,0 +1,6 @@
+method,n_selected_genes,observed_n_sig_stouffer,random_mean_n_sig,random_p95_n_sig,random_max_n_sig,n_random_draws,note
+DESeq2,325,38,1.505,4.0,8,200,selected genes are the top-ranked genes OF THESE SAME COHORTS; this comparison is not independent evidence
+edgeR,325,24,0.91,3.0,7,200,selected genes are the top-ranked genes OF THESE SAME COHORTS; this comparison is not independent evidence
+limma_trend,325,0,0.0,0.0,0,200,selected genes are the top-ranked genes OF THESE SAME COHORTS; this comparison is not independent evidence
+limma_voom,325,37,0.455,3.0,6,200,selected genes are the top-ranked genes OF THESE SAME COHORTS; this comparison is not independent evidence
+welch_t,325,29,0.31,2.0,3,200,selected genes are the top-ranked genes OF THESE SAME COHORTS; this comparison is not independent evidence

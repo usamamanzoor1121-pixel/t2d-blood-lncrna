@@ -1,0 +1,48 @@
+============================================================================================
+GENCODE v44 ANNOTATION SUMMARY
+============================================================================================
+gene records                 : 62,700
+unique gene symbols          : 61,228
+symbols with >1 record       : 343
+symbols w/ conflicting biotype: 249
+
+records by coarse class:
+  protein_coding    20,046
+  lncRNA            18,866
+  pseudogene        15,233
+  other              8,555
+
+lncRNA sub-biotype distribution (DERIVED from genomic context):
+  intergenic            10,239  ( 54.3%)
+  antisense              6,590  ( 34.9%)
+  sense_intronic         1,169  (  6.2%)
+  sense_overlapping        868  (  4.6%)
+  [of which flagged divergent_promoter: 3,001 (15.9%)]
+
+pseudogene sub-biotypes (GENCODE's own, kept verbatim):
+  processed_pseudogene                      10,146
+  unprocessed_pseudogene                     2,609
+  transcribed_unprocessed_pseudogene           961
+  transcribed_processed_pseudogene             512
+  rRNA_pseudogene                              497
+  IG_V_pseudogene                              187
+  transcribed_unitary_pseudogene               155
+  unitary_pseudogene                            99
+  TR_V_pseudogene                               33
+  pseudogene                                    15
+  IG_C_pseudogene                                9
+  TR_J_pseudogene                                4
+
+============================================================================================
+THE ORIGINAL MANUSCRIPT'S CANDIDATES, RE-ANNOTATED
+============================================================================================
+    gene_symbol      coarse_class                              gene_biotype                                   sub_biotype  n_gencode_records  biotype_ambiguous  divergent_promoter chrom strand  max_length_bp
+ENSG00000261799            lncRNA                                    lncRNA                                    intergenic                  1              False               False chr12      -           3169
+          EPHA2    protein_coding                            protein_coding                                protein_coding                  1              False               False  chr1      -          31732
+     GABPB1-AS1            lncRNA                                    lncRNA                                     antisense                  1              False                True chr15      +          17258
+          LAS1L    protein_coding                            protein_coding                                protein_coding                  1              False               False  chrX      -          96261
+      LINC02044            lncRNA                                    lncRNA                                    intergenic                  1              False               False  chr3      -          25469
+      SIGLEC17P lncRNA|pseudogene lncRNA|transcribed_unprocessed_pseudogene intergenic|transcribed_unprocessed_pseudogene                  2               True               False chr19      +           6196
+         TM9SF4    protein_coding                            protein_coding                                protein_coding                  1              False               False chr20      +          57544
+          TPCN1    protein_coding                            protein_coding                                protein_coding                  1              False               False chr12      +          77535
+          ZBED3    protein_coding                            protein_coding                                protein_coding                  1              False               False  chr5      -          15213

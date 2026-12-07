@@ -1,0 +1,5 @@
+variant,n_genes,n_padj_lt_0.05,n_raw_p_lt_0.001,n_raw_p_lt_0.001_and_conc_ge_0.75,n_3cohort_genes,n_perfect_concordance,median_abs_effect_score
+V1_published_raw_ids_8cohorts,16666,0,68,55,2379,880,0.021114304547305302
+V2_harmonised_ids_8cohorts,16241,0,61,50,1803,710,0.019894389652785182
+V3_harmonised_wholeblood_7cohorts,15096,0,47,35,1509,583,0.01960390233104209
+V4_binomial_weight_wholeblood,15096,0,47,35,1509,583,0.0

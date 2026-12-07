@@ -1,0 +1,23 @@
+{
+  "cohort": "GSE221521",
+  "data_type": "raw_counts",
+  "n_case": 74,
+  "n_ctrl": 50,
+  "n_genes_input": 59471,
+  "n_genes_tested": 17095,
+  "gene_filter": "edgeR::filterByExpr(design = ~condition), default parameters (unadjusted design used even in adjusted runs, so the gene universe is identical across models)",
+  "model_tag": "unadj",
+  "adjusted": false,
+  "covariates": [],
+  "r_version": "4.1.2",
+  "run_timestamp_utc": "2026-11-11T16:44:50Z",
+  "methods_run": {
+    "DESeq2": {"seconds": 26.27, "normalization": "DESeq2 median-of-ratios size factors (internal)", "model_formula": "~condition (Control reference); Wald test, independent filtering on, Cook's outlier handling on", "software_version": "1.34.0"},
+    "edgeR": {"seconds": 8.24, "normalization": "TMM (edgeR::calcNormFactors)", "model_formula": "~condition (Control reference); glmQLFit + glmQLFTest (quasi-likelihood F-test)", "software_version": "3.36.0"},
+    "limma_voom": {"seconds": 2.85, "normalization": "TMM + voom precision weights", "model_formula": "~condition (Control reference); lmFit + eBayes on voom-transformed counts", "software_version": "3.50.3"},
+    "welch_t": {"seconds": 0.69, "normalization": "median-of-ratios size factors, then log2(x+1)", "model_formula": "two-sample Welch (unequal-variance) t-test on log2 values; BH-FDR", "software_version": "R 4.1.2 (stats::pt)"}
+  },
+  "methods_skipped": {
+    "limma_trend": "not applicable: this cohort has counts, so limma-voom was used instead"
+  }
+}

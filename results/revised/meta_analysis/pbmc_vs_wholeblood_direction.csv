@@ -1,0 +1,9 @@
+pbmc_method,pbmc_model,whole_blood_method,n_shared_genes,pct_same_direction,n_wb_significant,pct_same_direction_among_wb_significant,evidence_class
+limma_trend,unadj,DESeq2,12935,50.95,40,55.0,cross-tissue exploratory evidence; NOT whole-blood replication
+limma_trend,unadj,edgeR,12935,50.64,35,62.86,cross-tissue exploratory evidence; NOT whole-blood replication
+limma_trend,unadj,limma_voom,12935,51.75,19,52.63,cross-tissue exploratory evidence; NOT whole-blood replication
+limma_trend,unadj,welch_t,13665,50.46,64,54.69,cross-tissue exploratory evidence; NOT whole-blood replication
+welch_t,unadj,DESeq2,12935,50.95,40,55.0,cross-tissue exploratory evidence; NOT whole-blood replication
+welch_t,unadj,edgeR,12935,50.64,35,62.86,cross-tissue exploratory evidence; NOT whole-blood replication
+welch_t,unadj,limma_voom,12935,51.75,19,52.63,cross-tissue exploratory evidence; NOT whole-blood replication
+welch_t,unadj,welch_t,13665,50.46,64,54.69,cross-tissue exploratory evidence; NOT whole-blood replication

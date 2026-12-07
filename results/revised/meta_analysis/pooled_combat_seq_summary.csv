@@ -1,0 +1,4 @@
+"analysis","n_genes","n_padj_lt_0.05","n_padj_lt_0.01","median_abs_log2FC","pooled_cohorts","excluded_cohorts","note"
+"pooled_cohort_covariate",7942,0,0,0.0581699985815241,"GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192","GSE184050;GSE185011","sensitivity analysis; the per-cohort meta-analysis remains primary"
+"pooled_combat_seq",7942,59,25,0.0629801868361992,"GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192","GSE184050;GSE185011","sensitivity analysis; the per-cohort meta-analysis remains primary"
+"pooled_no_correction",7942,723,187,0.151099699631153,"GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192","GSE184050;GSE185011","sensitivity analysis; the per-cohort meta-analysis remains primary"

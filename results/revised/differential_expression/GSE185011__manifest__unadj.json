@@ -1,0 +1,23 @@
+{
+  "cohort": "GSE185011",
+  "data_type": "normalised",
+  "n_case": 5,
+  "n_ctrl": 5,
+  "n_genes_input": 39896,
+  "n_genes_tested": 28095,
+  "gene_filter": "non-zero in >= min(n_case, n_ctrl) = 5 samples",
+  "model_tag": "unadj",
+  "adjusted": false,
+  "covariates": [],
+  "r_version": "4.1.2",
+  "run_timestamp_utc": "2026-11-11T16:45:55Z",
+  "methods_run": {
+    "limma_trend": {"seconds": 0.09, "normalization": "none applied here (input already FPKM/normalised); log2(x+1)", "model_formula": "~condition (Control reference); lmFit + eBayes(trend=TRUE) on log2 values", "software_version": "3.50.3"},
+    "welch_t": {"seconds": 0.02, "normalization": "none applied here (input already normalised); log2(x+1)", "model_formula": "two-sample Welch (unequal-variance) t-test on log2 values; BH-FDR", "software_version": "R 4.1.2 (stats::pt)"}
+  },
+  "methods_skipped": {
+    "DESeq2": "not valid for data_type='normalised': DESeq2's negative-binomial model requires raw integer counts, which were never deposited/retained for this cohort",
+    "edgeR": "not valid for data_type='normalised': edgeR's negative-binomial model requires raw integer counts",
+    "limma_voom": "not valid for data_type='normalised': voom's mean-variance model requires counts; limma-trend on log2 values used instead"
+  }
+}

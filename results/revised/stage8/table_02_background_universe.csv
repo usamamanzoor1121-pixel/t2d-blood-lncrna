@@ -1,0 +1,8 @@
+background_id,label,n_genes,rationale,GO:BP_genes_with_annotation,GO:BP_genes_without_annotation,GO:MF_genes_with_annotation,GO:MF_genes_without_annotation,GO:CC_genes_with_annotation,GO:CC_genes_without_annotation,KEGG_genes_with_annotation,KEGG_genes_without_annotation,Reactome_genes_with_annotation,Reactome_genes_without_annotation
+B1,"Stage 6 Track A eligible (unadj, k>=3), any method",13220,The genes that could actually have been selected by the analysis that produced S1 and S2. Primary background.,11836,1384,12396,824,12550,670,6033,7187,8158,5062
+B2,four-method intersection,12541,Genes with a result under all four DE methods. Sensitivity: removes the welch_t-only margin of B1.,11277,1264,11803,738,11947,594,5753,6788,7808,4733
+B4,all GENCODE v44 protein-coding symbols,20012,"Deliberately the wrong background, run to quantify the distortion a whole-genome universe introduces. Never primary.",16685,3327,17565,2447,18002,2010,8547,11465,11123,8889
+B3:DESeq2,method-matched universe (DESeq2),12541,"The DESeq2 universe alone, for method-matched sensitivity.",11277,1264,11803,738,11947,594,5753,6788,7808,4733
+B3:edgeR,method-matched universe (edgeR),12541,"The edgeR universe alone, for method-matched sensitivity.",11277,1264,11803,738,11947,594,5753,6788,7808,4733
+B3:limma_voom,method-matched universe (limma_voom),12541,"The limma_voom universe alone, for method-matched sensitivity.",11277,1264,11803,738,11947,594,5753,6788,7808,4733
+B3:welch_t,method-matched universe (welch_t),13220,"The welch_t universe alone, for method-matched sensitivity.",11836,1384,12396,824,12550,670,6033,7187,8158,5062

@@ -1,0 +1,8 @@
+"cohort","covariate","reason"
+"GSE221521","sex","unusable: 0 samples with sex, none"
+"GSE221521","age_category","only 0 samples with age"
+"GSE280402",NA,"no rows in per_sample_covariates.csv"
+"GSE154881","sex","unusable: 0 samples with sex, none"
+"GSE181143","age_category","only 0 samples with age"
+"GSE114192","sex","unusable: 0 samples with sex, none"
+"GSE114192","age_category","only 0 samples with age"

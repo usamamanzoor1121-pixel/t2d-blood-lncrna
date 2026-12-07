@@ -1,0 +1,2 @@
+method,n_whole_blood_cohorts,reason
+limma_trend,1,only 1 whole-blood cohort(s) ran this method; a cross-cohort meta-analysis needs at least 3

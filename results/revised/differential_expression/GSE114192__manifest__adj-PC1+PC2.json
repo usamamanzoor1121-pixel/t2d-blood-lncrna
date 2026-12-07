@@ -1,0 +1,23 @@
+{
+  "cohort": "GSE114192",
+  "data_type": "raw_counts",
+  "n_case": 52,
+  "n_ctrl": 36,
+  "n_genes_input": 62786,
+  "n_genes_tested": 14377,
+  "gene_filter": "edgeR::filterByExpr(design = ~condition), default parameters (unadjusted design used even in adjusted runs, so the gene universe is identical across models)",
+  "model_tag": "adj-PC1+PC2",
+  "adjusted": true,
+  "covariates": ["PC1", "PC2"],
+  "r_version": "4.1.2",
+  "run_timestamp_utc": "2026-11-11T16:47:49Z",
+  "methods_run": {
+    "DESeq2": {"seconds": 18.26, "normalization": "DESeq2 median-of-ratios size factors (internal)", "model_formula": "~condition + PC1 + PC2 (Control reference); Wald test, independent filtering on, Cook's outlier handling on", "software_version": "1.34.0"},
+    "edgeR": {"seconds": 9.55, "normalization": "TMM (edgeR::calcNormFactors)", "model_formula": "~condition + PC1 + PC2 (Control reference); glmQLFit + glmQLFTest (quasi-likelihood F-test)", "software_version": "3.36.0"},
+    "limma_voom": {"seconds": 1.83, "normalization": "TMM + voom precision weights", "model_formula": "~condition + PC1 + PC2 (Control reference); lmFit + eBayes on voom-transformed counts", "software_version": "3.50.3"}
+  },
+  "methods_skipped": {
+    "limma_trend": "not applicable: this cohort has counts, so limma-voom was used instead",
+    "welch_t": "not run in an adjusted model: Welch's two-sample t-test has no covariate-adjusted form; limma provides the adjusted linear-model equivalent"
+  }
+}

@@ -1,0 +1,491 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "TITLE:\"Gene ontology: tool for the unification of biology\"",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "10802651",
+    "source": "MED",
+    "pmid": "10802651",
+    "pmcid": "PMC3037419",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC3037419"
+     ]
+    },
+    "doi": "10.1038/75556",
+    "title": "Gene ontology: tool for the unification of biology. The Gene Ontology Consortium.",
+    "authorString": "Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA, Hill DP, Issel-Tarver L, Kasarskis A, Lewis S, Matese JC, Richardson JE, Ringwald M, Rubin GM, Sherlock G.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Ashburner M",
+       "lastName": "Ashburner",
+       "firstName": "M",
+       "initials": "M",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Genetics, Stanford University School of Medicine, California, USA. cherry@stanford.edu"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Ball CA",
+       "lastName": "Ball",
+       "firstName": "C A",
+       "initials": "CA"
+      },
+      {
+       "fullName": "Blake JA",
+       "lastName": "Blake",
+       "firstName": "J A",
+       "initials": "JA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8522-334X"
+       }
+      },
+      {
+       "fullName": "Botstein D",
+       "lastName": "Botstein",
+       "firstName": "D",
+       "initials": "D"
+      },
+      {
+       "fullName": "Butler H",
+       "lastName": "Butler",
+       "firstName": "H",
+       "initials": "H"
+      },
+      {
+       "fullName": "Cherry JM",
+       "lastName": "Cherry",
+       "firstName": "J M",
+       "initials": "JM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-9163-5180"
+       }
+      },
+      {
+       "fullName": "Davis AP",
+       "lastName": "Davis",
+       "firstName": "A P",
+       "initials": "AP"
+      },
+      {
+       "fullName": "Dolinski K",
+       "lastName": "Dolinski",
+       "firstName": "K",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7010-0264"
+       }
+      },
+      {
+       "fullName": "Dwight SS",
+       "lastName": "Dwight",
+       "firstName": "S S",
+       "initials": "SS"
+      },
+      {
+       "fullName": "Eppig JT",
+       "lastName": "Eppig",
+       "firstName": "J T",
+       "initials": "JT"
+      },
+      {
+       "fullName": "Harris MA",
+       "lastName": "Harris",
+       "firstName": "M A",
+       "initials": "MA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-4148-4606"
+       }
+      },
+      {
+       "fullName": "Hill DP",
+       "lastName": "Hill",
+       "firstName": "D P",
+       "initials": "DP"
+      },
+      {
+       "fullName": "Issel-Tarver L",
+       "lastName": "Issel-Tarver",
+       "firstName": "L",
+       "initials": "L",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-2930-1918"
+       }
+      },
+      {
+       "fullName": "Kasarskis A",
+       "lastName": "Kasarskis",
+       "firstName": "A",
+       "initials": "A"
+      },
+      {
+       "fullName": "Lewis S",
+       "lastName": "Lewis",
+       "firstName": "S",
+       "initials": "S"
+      },
+      {
+       "fullName": "Matese JC",
+       "lastName": "Matese",
+       "firstName": "J C",
+       "initials": "JC",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-9432-8909"
+       }
+      },
+      {
+       "fullName": "Richardson JE",
+       "lastName": "Richardson",
+       "firstName": "J E",
+       "initials": "JE"
+      },
+      {
+       "fullName": "Ringwald M",
+       "lastName": "Ringwald",
+       "firstName": "M",
+       "initials": "M"
+      },
+      {
+       "fullName": "Rubin GM",
+       "lastName": "Rubin",
+       "firstName": "G M",
+       "initials": "GM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8762-8703"
+       }
+      },
+      {
+       "fullName": "Sherlock G",
+       "lastName": "Sherlock",
+       "firstName": "G",
+       "initials": "G",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-1692-4983"
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8522-334X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8762-8703"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-9163-5180"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-1692-4983"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7010-0264"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-9432-8909"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-2930-1918"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-4148-4606"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "ebi_train_online",
+      "related_data",
+      "wikipedia"
+     ]
+    },
+    "journalInfo": {
+     "issue": "1",
+     "volume": "25",
+     "journalIssueId": 1027300,
+     "dateOfPublication": "2000 May",
+     "monthOfPublication": 5,
+     "yearOfPublication": 2000,
+     "journal": {
+      "medlineAbbreviation": "Nat Genet",
+      "title": "Nature genetics",
+      "essn": "1546-1718",
+      "issn": "1061-4036",
+      "isoabbreviation": "Nat Genet",
+      "nlmid": "9216904"
+     },
+     "printPublicationDate": "2000-05-01"
+    },
+    "pubYear": "2000",
+    "pageInfo": "25-29",
+    "affiliation": "Department of Genetics, Stanford University School of Medicine, California, USA. cherry@stanford.edu",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, U.S. Gov't, P.H.S.",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "P41 HG000330",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "P41 HG001315",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "P41 HG00330",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "P41 HG01315",
+       "orderIn": 0
+      },
+      {
+       "agency": "NICHD NIH HHS",
+       "acronym": "HD",
+       "grantId": "R01 HD033745",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U24 HG001315",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U41 HG000739",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U41 HG001315",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "P41 HG000739",
+       "orderIn": 0
+      },
+      {
+       "agency": "NICHD NIH HHS",
+       "acronym": "HD",
+       "grantId": "HD33745",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Eukaryotic Cells",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "PH",
+          "qualifierName": "physiology"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Animals"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Mice"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Molecular Biology",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "TD",
+          "qualifierName": "trends"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genes"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Metaphysics"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Computer Communication Networks"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Databases, Factual"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Terminology as Topic"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://europepmc.org/articles/pmc3037419?pdf=render"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://europepmc.org/articles/pmc3037419?pdf=render"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://europepmc.org/articles/pmc3037419?pdf=render"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/75556"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC3037419"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC3037419?pdf=render"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/75556"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 33167,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "authMan": "Y",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "Y",
+    "manuscriptId": "NIHMS269796",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "go"
+     ]
+    },
+    "dateOfCompletion": "2000-06-12",
+    "dateOfCreation": "2000-05-10",
+    "dateOfRevision": "2025-10-21",
+    "firstPublicationDate": "2000-05-01",
+    "firstIndexDate": "2008-07-10",
+    "fullTextReceivedDate": "2025-02-05",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:32.746174+00:00",
+ "_query": "TITLE:\"Gene ontology: tool for the unification of biology\""
+}

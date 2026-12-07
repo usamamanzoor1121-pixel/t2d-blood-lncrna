@@ -1,0 +1,1825 @@
+{
+ "version": "6.9",
+ "hitCount": 8,
+ "nextCursorMark": "AoJwwOzUq9kCKDM1OTI2Mjgx",
+ "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Genenames.org%22+AND+SRC%3AMED&cursorMark=AoJwwOzUq9kCKDM1OTI2Mjgx&resultType=core&pageSize=5&sort=P_PDATE_D+desc&format=json",
+ "request": {
+  "queryString": "TITLE:\"Genenames.org\" AND SRC:MED",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 5,
+  "sort": "P_PDATE_D desc",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "41287213",
+    "source": "MED",
+    "pmid": "41287213",
+    "pmcid": "PMC12807706",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC12807706"
+     ]
+    },
+    "doi": "10.1093/nar/gkaf1229",
+    "title": "Genenames.org: the HGNC and PGNC resources in 2026.",
+    "authorString": "Seal RL, Braschi B, Gray K, McClay J, Tweedie S, Bruford EA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Seal RL",
+       "lastName": "Seal",
+       "firstName": "Ruth L",
+       "initials": "RL",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7545-6817"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Braschi B",
+       "lastName": "Braschi",
+       "firstName": "Bryony",
+       "initials": "B",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gray K",
+       "lastName": "Gray",
+       "firstName": "Kristian",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7035-7107"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "McClay J",
+       "lastName": "McClay",
+       "firstName": "James",
+       "initials": "J",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Tweedie S",
+       "lastName": "Tweedie",
+       "firstName": "Susan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1818-8243"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bruford EA",
+       "lastName": "Bruford",
+       "firstName": "Elspeth A",
+       "initials": "EA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7035-7107"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7545-6817"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1818-8243"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "54",
+     "journalIssueId": 4092225,
+     "dateOfPublication": "2026 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2026,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2026-01-01"
+    },
+    "pubYear": "2026",
+    "pageInfo": "D1098-D1107",
+    "abstractText": "The HUGO Gene Nomenclature Committee (HGNC), based at the University of Cambridge, approves unique symbols and descriptive names for human genes. The HGNC database currently contains over 44 400 approved gene symbols, over 19 250 of which represent protein-coding genes, \u223c14 500 represent pseudogenes, and over 9500 represent non-coding RNA genes. The public website, www.genenames.org, displays all approved nomenclature within manually curated Symbol Reports and also displays related groups of genes in Gene Group Reports. In 2024, we formed the Plant Gene Nomenclature Committee (PGNC), which has been approving gene symbols and names for the tree species Populus trichocarpa. All approved plant gene nomenclature is displayed on the new website plant.genenames.org. Here, we review updates to the HGNC project and introduce the PGNC project.",
+    "affiliation": "HUGO Gene Nomenclature Committee, Department of Haematology, University of Cambridge, School of Clinical Medicine, Cambridge CB2 0PT, UK.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "National Institutes of Healt",
+       "grantId": "U24HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Oxford University Press",
+       "orderIn": 0
+      },
+      {
+       "agency": "U.S. Department of Energy",
+       "grantId": "DE-AC05-00OR22725",
+       "orderIn": 0
+      },
+      {
+       "agency": "Cambridge University",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U24 HG003345",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Populus",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genes, Plant"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Pseudogenes",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Internet"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Databases, Genetic"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Terminology as Topic"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkaf1229"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12807706"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12807706?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 28,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "hgnc",
+      "pfam",
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2026-01-17",
+    "dateOfCreation": "2025-11-25",
+    "dateOfRevision": "2026-01-19",
+    "firstPublicationDate": "2026-01-01",
+    "firstIndexDate": "2025-11-25",
+    "fullTextReceivedDate": "2026-01-18",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "36243972",
+    "source": "MED",
+    "pmid": "36243972",
+    "pmcid": "PMC9825485",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC9825485"
+     ]
+    },
+    "doi": "10.1093/nar/gkac888",
+    "title": "Genenames.org: the HGNC resources in 2023.",
+    "authorString": "Seal RL, Braschi B, Gray K, Jones TEM, Tweedie S, Haim-Vilmovsky L, Bruford EA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Seal RL",
+       "lastName": "Seal",
+       "firstName": "Ruth L",
+       "initials": "RL",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7545-6817"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         },
+         {
+          "affiliation": "Department of Haematology, University of Cambridge School of Clinical Medicine, Cambridge\u00a0CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Braschi B",
+       "lastName": "Braschi",
+       "firstName": "Bryony",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-5269-0985"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gray K",
+       "lastName": "Gray",
+       "firstName": "Kristian",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7035-7107"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         },
+         {
+          "affiliation": "Department of Haematology, University of Cambridge School of Clinical Medicine, Cambridge\u00a0CB2 0PT, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Jones TEM",
+       "lastName": "Jones",
+       "firstName": "Tamsin E M",
+       "initials": "TEM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-0027-0858"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Tweedie S",
+       "lastName": "Tweedie",
+       "firstName": "Susan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1818-8243"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Haim-Vilmovsky L",
+       "lastName": "Haim-Vilmovsky",
+       "firstName": "Liora",
+       "initials": "L",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bruford EA",
+       "lastName": "Bruford",
+       "firstName": "Elspeth A",
+       "initials": "EA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8380-5247"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK."
+         },
+         {
+          "affiliation": "Department of Haematology, University of Cambridge School of Clinical Medicine, Cambridge\u00a0CB2 0PT, UK."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-0027-0858"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-5269-0985"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7035-7107"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7545-6817"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8380-5247"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1818-8243"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "recommended_reviews"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "51",
+     "journalIssueId": 3486993,
+     "dateOfPublication": "2023 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2023,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2023-01-01"
+    },
+    "pubYear": "2023",
+    "pageInfo": "D1003-D1009",
+    "abstractText": "The HUGO Gene Nomenclature Committee (HGNC) assigns unique symbols and names to human genes. The HGNC database (www.genenames.org) currently contains over 43 000 approved gene symbols, over 19 200 of which are assigned to protein-coding genes, 14 000 to pseudogenes and nearly 9000 to non-coding RNA genes. The public website, www.genenames.org, displays all approved nomenclature within Symbol Reports that contain data curated by HGNC nomenclature advisors and links to related genomic, clinical, and proteomic information. Here, we describe updates to our resource, including improvements to our search facility and new download features.",
+    "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton\u00a0CB10 1SD, UK.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U24 HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Wellcome Trust",
+       "acronym": "WT",
+       "grantId": "208349/Z/17/Z",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "U24HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Wellcome Trust",
+       "acronym": "WT_",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Proteomics"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genomics"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Pseudogenes"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genome"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Databases, Genetic"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Terminology as Topic"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkac888"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9825485"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC9825485?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 456,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "ensembl",
+      "hgnc",
+      "refseq",
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2023-01-13",
+    "dateOfCreation": "2022-10-16",
+    "dateOfRevision": "2023-01-28",
+    "firstPublicationDate": "2023-01-01",
+    "firstIndexDate": "2022-10-17",
+    "fullTextReceivedDate": "2025-02-04",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "33152070",
+    "source": "MED",
+    "pmid": "33152070",
+    "pmcid": "PMC7779007",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC7779007"
+     ]
+    },
+    "doi": "10.1093/nar/gkaa980",
+    "title": "Genenames.org: the HGNC and VGNC resources in 2021.",
+    "authorString": "Tweedie S, Braschi B, Gray K, Jones TEM, Seal RL, Yates B, Bruford EA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Tweedie S",
+       "lastName": "Tweedie",
+       "firstName": "Susan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1818-8243"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Braschi B",
+       "lastName": "Braschi",
+       "firstName": "Bryony",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-5269-0985"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gray K",
+       "lastName": "Gray",
+       "firstName": "Kristian",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7035-7107"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Jones TEM",
+       "lastName": "Jones",
+       "firstName": "Tamsin E M",
+       "initials": "TEM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-0027-0858"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Seal RL",
+       "lastName": "Seal",
+       "firstName": "Ruth L",
+       "initials": "RL",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7545-6817"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         },
+         {
+          "affiliation": "Department of Haematology, University of Cambridge School of Clinical Medicine, Cambridge, Cambridgeshire CB2 0AW, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Yates B",
+       "lastName": "Yates",
+       "firstName": "Bethan",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1658-1762"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bruford EA",
+       "lastName": "Bruford",
+       "firstName": "Elspeth A",
+       "initials": "EA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8380-5247"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         },
+         {
+          "affiliation": "Department of Haematology, University of Cambridge School of Clinical Medicine, Cambridge, Cambridgeshire CB2 0AW, UK."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-0027-0858"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-5269-0985"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7035-7107"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7545-6817"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8380-5247"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1658-1762"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1818-8243"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "49",
+     "journalIssueId": 3083618,
+     "dateOfPublication": "2021 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2021,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2021-01-01"
+    },
+    "pubYear": "2021",
+    "pageInfo": "D939-D946",
+    "abstractText": "The HUGO Gene Nomenclature Committee (HGNC) based at EMBL's European Bioinformatics Institute (EMBL-EBI) assigns unique symbols and names to human genes. There are over 42,000 approved gene symbols in our current database of which over 19 000 are for protein-coding genes. While we still update placeholder and problematic symbols, we are working towards stabilizing symbols where possible; over 2000 symbols for disease associated genes are now marked as stable in our symbol reports. All of our data is available at the HGNC website https://www.genenames.org. The Vertebrate Gene Nomenclature Committee (VGNC) was established to assign standardized nomenclature in line with human for vertebrate species lacking their own nomenclature committee. In addition to the previous VGNC core species of chimpanzee, cow, horse and dog, we now name genes in cat, macaque and pig. Gene groups have been added to VGNC and currently include two complex families: olfactory receptors (ORs) and cytochrome P450s (CYPs). In collaboration with specialists we have also named CYPs in species beyond our core set. All VGNC data is available at https://vertebrate.genenames.org/. This article provides an overview of our online data and resources, focusing on updates over the last two years.",
+    "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Hinxton, Cambridgeshire CB10 1SD, UK.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Biotechnology and Biological Sciences Research Council",
+       "acronym": "BB_",
+       "grantId": "BB/L005042/1",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Institutes of Health",
+       "grantId": "U24HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Biotechnology and Biological Sciences Research Council",
+       "acronym": "BB_",
+       "grantId": "BB/P026001/1",
+       "orderIn": 0
+      },
+      {
+       "agency": "Wellcome Trust",
+       "acronym": "WT_",
+       "grantId": "208349/Z/17/Z",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U24 HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Biotechnology and Biological Sciences Research Council",
+       "acronym": "BB_",
+       "grantId": "BB/P017193/1",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Animals"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Vertebrates",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "CL",
+          "qualifierName": "classification"
+         },
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Proteins",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Computational Biology",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "MT",
+          "qualifierName": "methods"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genomics",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "MT",
+          "qualifierName": "methods"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Species Specificity"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genes",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Internet"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "User-Computer Interface"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Databases, Genetic"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Terminology as Topic"
+      }
+     ]
+    },
+    "chemicalList": {
+     "chemical": [
+      {
+       "name": "Proteins",
+       "registryNumber": "0"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://academic.oup.com/nar/article-pdf/49/D1/D939/35364275/gkaa980.pdf"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkaa980"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC7779007"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC7779007?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 293,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2021-02-01",
+    "dateOfCreation": "2020-11-05",
+    "dateOfRevision": "2021-02-06",
+    "firstPublicationDate": "2021-01-01",
+    "firstIndexDate": "2020-11-07",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "30304474",
+    "source": "MED",
+    "pmid": "30304474",
+    "pmcid": "PMC6324057",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC6324057"
+     ]
+    },
+    "doi": "10.1093/nar/gky930",
+    "title": "Genenames.org: the HGNC and VGNC resources in 2019.",
+    "authorString": "Braschi B, Denny P, Gray K, Jones T, Seal R, Tweedie S, Yates B, Bruford E.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Braschi B",
+       "lastName": "Braschi",
+       "firstName": "Bryony",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-5269-0985"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Denny P",
+       "lastName": "Denny",
+       "firstName": "Paul",
+       "initials": "P",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-4659-6893"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gray K",
+       "lastName": "Gray",
+       "firstName": "Kristian",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7035-7107"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Jones T",
+       "lastName": "Jones",
+       "firstName": "Tamsin",
+       "initials": "T",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-0027-0858"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Seal R",
+       "lastName": "Seal",
+       "firstName": "Ruth",
+       "initials": "R",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7545-6817"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Tweedie S",
+       "lastName": "Tweedie",
+       "firstName": "Susan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1818-8243"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Yates B",
+       "lastName": "Yates",
+       "firstName": "Bethan",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1658-1762"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bruford E",
+       "lastName": "Bruford",
+       "firstName": "Elspeth",
+       "initials": "E",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8380-5247"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-0027-0858"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-5269-0985"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7035-7107"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7545-6817"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8380-5247"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1658-1762"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1818-8243"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-4659-6893"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "wikipedia",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "47",
+     "journalIssueId": 2769746,
+     "dateOfPublication": "2019 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2019,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2019-01-01"
+    },
+    "pubYear": "2019",
+    "pageInfo": "D786-D792",
+    "abstractText": "The HUGO Gene Nomenclature Committee (HGNC) based at EMBL's European Bioinformatics Institute (EMBL-EBI) assigns unique symbols and names to human genes. There are over 40 000 approved gene symbols in our current database of which over 19 000 are for protein-coding genes. The Vertebrate Gene Nomenclature Committee (VGNC) was established in 2016 to assign standardized nomenclature in line with human for vertebrate species that lack their own nomenclature committees. The VGNC initially assigned nomenclature for over 15000 protein-coding genes in chimpanzee. We have extended this process to other vertebrate species, naming over 14000 protein-coding genes in cow and dog and over 13 000 in horse to date. Our HGNC website https://www.genenames.org has undergone a major design update, simplifying the homepage to provide easy access to our search tools and making the site more mobile friendly. Our gene families pages are now known as 'gene groups' and have increased in number to over 1200, with nearly half of all named genes currently assigned to at least one gene group. This article provides an overview of our online data and resources, focusing on our work over the last two years.",
+    "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire CB10 1SD, UK.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "National Human Genome Research Institute",
+       "grantId": "U24HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U41 HG003345",
+       "orderIn": 0
+      },
+      {
+       "agency": "Wellcome Trust",
+       "acronym": "WT_",
+       "grantId": "208349/Z/17/Z",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Animals"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Cattle"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Dogs"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Horses",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Pan troglodytes",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Computational Biology",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "ST",
+          "qualifierName": "standards"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genomics",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "ST",
+          "qualifierName": "standards"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Databases, Genetic",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "ST",
+          "qualifierName": "standards"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Terminology as Topic"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Search Engine"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gky930"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC6324057"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC6324057?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 269,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2020-05-07",
+    "dateOfCreation": "2018-10-11",
+    "dateOfRevision": "2021-02-24",
+    "firstPublicationDate": "2019-01-01",
+    "firstIndexDate": "2018-10-11",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "27799471",
+    "source": "MED",
+    "pmid": "27799471",
+    "pmcid": "PMC5210531",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC5210531"
+     ]
+    },
+    "doi": "10.1093/nar/gkw1033",
+    "title": "Genenames.org: the HGNC and VGNC resources in 2017.",
+    "authorString": "Yates B, Braschi B, Gray KA, Seal RL, Tweedie S, Bruford EA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Yates B",
+       "lastName": "Yates",
+       "firstName": "Bethan",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1658-1762"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK byates@ebi.ac.uk.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Braschi B",
+       "lastName": "Braschi",
+       "firstName": "Bryony",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-5269-0985"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gray KA",
+       "lastName": "Gray",
+       "firstName": "Kristian A",
+       "initials": "KA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7035-7107"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Seal RL",
+       "lastName": "Seal",
+       "firstName": "Ruth L",
+       "initials": "RL",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7545-6817"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Tweedie S",
+       "lastName": "Tweedie",
+       "firstName": "Susan",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1818-8243"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bruford EA",
+       "lastName": "Bruford",
+       "firstName": "Elspeth A",
+       "initials": "EA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8380-5247"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK.",
+          "affiliationOrgId": "ror.org/02catss52"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-5269-0985"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7035-7107"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7545-6817"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8380-5247"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1658-1762"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1818-8243"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics"
+     ]
+    },
+    "journalInfo": {
+     "issue": "D1",
+     "volume": "45",
+     "journalIssueId": 2511327,
+     "dateOfPublication": "2017 Jan",
+     "monthOfPublication": 1,
+     "yearOfPublication": 2017,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "isoabbreviation": "Nucleic Acids Res",
+      "nlmid": "0411011"
+     },
+     "printPublicationDate": "2017-01-01"
+    },
+    "pubYear": "2017",
+    "pageInfo": "D619-D625",
+    "abstractText": "The HUGO Gene Nomenclature Committee (HGNC) based at the European Bioinformatics Institute (EMBL-EBI) assigns unique symbols and names to human genes. Currently the HGNC database contains almost 40 000 approved gene symbols, over 19 000 of which represent protein-coding genes. In addition to naming genomic loci we manually curate genes into family sets based on shared characteristics such as homology, function or phenotype. We have recently updated our gene family resources and introduced new improved visualizations which can be seen alongside our gene symbol reports on our primary website http://www.genenames.org In 2016 we expanded our remit and formed the Vertebrate Gene Nomenclature Committee (VGNC) which is responsible for assigning names to vertebrate species lacking a dedicated nomenclature group. Using the chimpanzee genome as a pilot project we have approved symbols and names for over 14 500 protein-coding genes in chimpanzee, and have developed a new website http://vertebrate.genenames.org to distribute these data. Here, we review our online data and resources, focusing particularly on the improvements and new developments made during the last two years.",
+    "affiliation": "HUGO Gene Nomenclature Committee, European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, UK byates@ebi.ac.uk.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print-Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Wellcome Trust",
+       "grantId": "099129/Z/12/Z",
+       "orderIn": 0
+      },
+      {
+       "agency": "NHGRI NIH HHS",
+       "acronym": "HG",
+       "grantId": "U41 HG003345",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Animals"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Vertebrates"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Genomics",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "MT",
+          "qualifierName": "methods"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genes"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Multigene Family"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Genome"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Databases, Genetic"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Terminology as Topic"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Search Engine"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Web Browser"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkw1033"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC5210531"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC5210531?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 260,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2017-06-15",
+    "dateOfCreation": "2016-11-02",
+    "dateOfRevision": "2022-03-16",
+    "electronicPublicationDate": "2016-10-30",
+    "firstPublicationDate": "2016-10-30",
+    "firstIndexDate": "2016-11-03",
+    "fullTextReceivedDate": "2020-07-10",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:51.242963+00:00",
+ "_query": "TITLE:\"Genenames.org\" AND SRC:MED"
+}

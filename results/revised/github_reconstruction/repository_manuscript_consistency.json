@@ -1,0 +1,138 @@
+[
+  {
+    "claim": "7 whole-blood cohorts",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "456 samples",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "239 T2D, 217 control",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "13,220 protein-coding",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "984 lncRNA",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "94 in all seven",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "75.7%",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "lambda 1.08",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "0.216 complete-null FWER",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "0.011-0.579 CI",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "60 distinct protein-coding",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "BAIAP2-DT",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "75-98% attenuation",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "18.1-fold granule",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "90 reproduced motif rows",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "TXNIP",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  },
+  {
+    "claim": "624 transfer rows",
+    "public_docs": true,
+    "canonical manuscript": true,
+    "NARGAB": true,
+    "Scientific Reports": true,
+    "PLOS ONE": true
+  }
+]

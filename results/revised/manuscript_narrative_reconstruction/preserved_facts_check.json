@@ -1,0 +1,580 @@
+[
+  {
+    "fact": 1,
+    "statement": "lambda = 1.08 describes the marginal p-value distribution and is not evidence of false-discovery control",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "marginal distribution of p-?values"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "marginal distribution of p-?values"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "marginal distribution of p-?values"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "marginal distribution of p-?values"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 2,
+    "statement": "no criterion tested demonstrates control at a nominal 5% level",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)does\\s+\\**not\\**\\s+demonstrate control at a nominal"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)does\\s+\\**not\\**\\s+demonstrate control at a nominal"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)does\\s+\\**not\\**\\s+demonstrate control at a nominal"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)does\\s+\\**not\\**\\s+demonstrate control at a nominal"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 3,
+    "statement": "the three false-discovery-rate estimates are reported accurately",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "0\\.58 \\(95% CI 0\\.16"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "0\\.58 \\(95% CI 0\\.16"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "0\\.58 \\(95% CI 0\\.16"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "0\\.58 \\(95% CI 0\\.16"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 4,
+    "statement": "the 624 cross-cohort transfer rows are dependent and are not independent validations",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)624[^.]{0,120}(?:dependent|not[^.]{0,30}independent)"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)624[^.]{0,120}(?:dependent|not[^.]{0,30}independent)"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)624[^.]{0,120}(?:dependent|not[^.]{0,30}independent)"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)624[^.]{0,120}(?:dependent|not[^.]{0,30}independent)"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 5,
+    "statement": "no gene met the highly stable criterion",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)no gene[^.]{0,120}highly stable"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)no gene[^.]{0,120}highly stable"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)no gene[^.]{0,120}highly stable"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)no gene[^.]{0,120}highly stable"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 6,
+    "statement": "60 protein-coding genes and one lncRNA (BAIAP2-DT) met the moderately stable criterion",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "BAIAP2-DT"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "BAIAP2-DT"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "BAIAP2-DT"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "BAIAP2-DT"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 7,
+    "statement": "moderate stability is not described as replication",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)moderate stability is not replication"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)is not independently replicated"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)do(?:es)? not establish a robust, independently replicated"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)is not independently replicated"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 8,
+    "statement": "xCell returns enrichment scores, not measured cell fractions",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)enrichment scores, not[^.]{0,50}fractions"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)enrichment scores, not[^.]{0,50}fractions"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)enrichment scores, not[^.]{0,50}fractions"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)enrichment scores, not[^.]{0,50}fractions"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 9,
+    "statement": "cell-composition adjustment removes 75-98% of within-cohort signal, reported with its methodological limits",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "75[-–]98%"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "75[-–]98%"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "75[-–]98%"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "75[-–]98%"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 10,
+    "statement": "984 lncRNAs measurable in at least three cohorts; 94 in all seven",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "\\b984\\b"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "\\b984\\b"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "\\b984\\b"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "\\b984\\b"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 11,
+    "statement": "75.7% of evaluable lncRNAs fall below the six-cohort requirement",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "75\\.7%"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "75\\.7%"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "75\\.7%"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "75\\.7%"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 12,
+    "statement": "lncRNAs that could not be tested remain distinct from lncRNAs tested and found non-significant",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)could not be (?:evaluated|tested)"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)could not be (?:evaluated|tested)"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)could not be (?:evaluated|tested)"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)could not be (?:evaluated|tested)"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 13,
+    "statement": "no lncRNA positive control and no demonstrated lncRNA sensitivity floor is claimed",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)no \\**lncRNA positive control"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)no \\**lncRNA positive control"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)no \\**lncRNA positive control"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)no \\**lncRNA positive control"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 14,
+    "statement": "the neutrophil-granule enrichment is hypothesis-generating, not independent replication",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)not independent replication"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)not independent replication"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)not independent replication"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)not independent replication"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 15,
+    "statement": "the motif analysis establishes no transcription-factor or regulatory mechanism",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "(?i)establishes no[^.]{0,40}(?:regulatory )?mechanism"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "(?i)establishes no[^.]{0,40}(?:regulatory )?mechanism"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "(?i)shows no enrichment against real promoters"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "(?i)establishes no[^.]{0,40}(?:regulatory )?mechanism"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 16,
+    "statement": "TXNIP remains a failed positive control",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "TXNIP"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "TXNIP"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "TXNIP"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "TXNIP"
+        ],
+        "forbidden": []
+      }
+    }
+  },
+  {
+    "fact": 17,
+    "statement": "the NR1H4 motif result is not presented as biologically supported",
+    "documents": {
+      "canonical": {
+        "ok": true,
+        "matched": [
+          "NR1H4"
+        ],
+        "forbidden": []
+      },
+      "nargab": {
+        "ok": true,
+        "matched": [
+          "NR1H4"
+        ],
+        "forbidden": []
+      },
+      "scientific_reports": {
+        "ok": true,
+        "matched": [
+          "NR1H4"
+        ],
+        "forbidden": []
+      },
+      "plos_one": {
+        "ok": true,
+        "matched": [
+          "NR1H4"
+        ],
+        "forbidden": []
+      }
+    }
+  }
+]

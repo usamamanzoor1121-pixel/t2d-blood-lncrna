@@ -1,0 +1,49 @@
+gene_set,database,background,evidence_filter,background_genes_total,input_genes_in_background,input_genes_with_annotation,terms_tested,n_significant
+S1,GO:BP,B1,all evidence codes,13220,60,56,298,4
+S1,GO:BP,B2,all evidence codes,12541,60,56,307,4
+S1,GO:BP,B3:welch_t,all evidence codes,13220,60,56,298,4
+S1,GO:BP,B4,all evidence codes,20012,60,56,240,34
+S1,GO:CC,B1,all evidence codes,13220,60,57,61,13
+S1,GO:CC,B2,all evidence codes,12541,60,57,62,11
+S1,GO:CC,B3:welch_t,all evidence codes,13220,60,57,61,13
+S1,GO:CC,B4,all evidence codes,20012,60,57,52,17
+S1,GO:MF,B1,all evidence codes,13220,60,58,41,0
+S1,GO:MF,B2,all evidence codes,12541,60,58,44,0
+S1,GO:MF,B3:welch_t,all evidence codes,13220,60,58,41,0
+S1,GO:MF,B4,all evidence codes,20012,60,58,32,3
+S1,KEGG,B1,all evidence codes,13220,60,33,22,0
+S1,KEGG,B2,all evidence codes,12541,60,33,22,0
+S1,KEGG,B3:welch_t,all evidence codes,13220,60,33,22,0
+S1,KEGG,B4,all evidence codes,20012,60,33,21,1
+S1,Reactome,B1,all evidence codes,13220,60,39,52,1
+S1,Reactome,B2,all evidence codes,12541,60,39,52,1
+S1,Reactome,B3:welch_t,all evidence codes,13220,60,39,52,1
+S1,Reactome,B4,all evidence codes,20012,60,39,48,16
+S1/noIEA,GO:BP,B1,IEA excluded,13220,60,52,243,0
+S1/noIEA,GO:CC,B1,IEA excluded,13220,60,57,50,18
+S1/noIEA,GO:MF,B1,IEA excluded,13220,60,57,47,0
+S2,GO:BP,B1,all evidence codes,13220,99,92,462,2
+S2,GO:CC,B1,all evidence codes,13220,99,93,98,9
+S2,GO:MF,B1,all evidence codes,13220,99,92,99,1
+S2,KEGG,B1,all evidence codes,13220,99,55,47,4
+S2,Reactome,B1,all evidence codes,13220,99,66,196,136
+S3,GO:BP,B1,all evidence codes,13220,6,6,2,2
+S3,GO:CC,B1,all evidence codes,13220,6,6,1,1
+S3,GO:MF,B1,all evidence codes,13220,6,6,0,0
+S3,KEGG,B1,all evidence codes,13220,6,3,0,0
+S3,Reactome,B1,all evidence codes,13220,6,3,0,0
+S4:PC-B_neutrophil_granule,GO:BP,B1,all evidence codes,13220,15,14,149,130
+S4:PC-B_neutrophil_granule,GO:CC,B1,all evidence codes,13220,15,14,21,21
+S4:PC-B_neutrophil_granule,GO:MF,B1,all evidence codes,13220,15,14,14,14
+S4:PC-B_neutrophil_granule,KEGG,B1,all evidence codes,13220,15,13,7,7
+S4:PC-B_neutrophil_granule,Reactome,B1,all evidence codes,13220,15,15,12,11
+S4:PC-T_sex_male_high,GO:BP,B1,all evidence codes,13220,6,6,5,5
+S4:PC-T_sex_male_high,GO:CC,B1,all evidence codes,13220,6,6,0,0
+S4:PC-T_sex_male_high,GO:MF,B1,all evidence codes,13220,6,6,8,8
+S4:PC-T_sex_male_high,KEGG,B1,all evidence codes,13220,6,1,0,0
+S4:PC-T_sex_male_high,Reactome,B1,all evidence codes,13220,6,3,3,3
+S4:PC-X_erythroid,GO:BP,B1,all evidence codes,13220,5,4,32,32
+S4:PC-X_erythroid,GO:CC,B1,all evidence codes,13220,5,4,5,5
+S4:PC-X_erythroid,GO:MF,B1,all evidence codes,13220,5,4,9,9
+S4:PC-X_erythroid,KEGG,B1,all evidence codes,13220,5,5,2,2
+S4:PC-X_erythroid,Reactome,B1,all evidence codes,13220,5,5,11,11

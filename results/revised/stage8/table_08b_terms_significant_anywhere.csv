@@ -1,0 +1,438 @@
+database,term_id,term_name,n_combinations,gene_sets,backgrounds,best_p_adj,max_enrichment_ratio,ever_single_gene_driven
+Reactome,R-HSA-6803157,Antimicrobial peptides,2,S2;S4:PC-B_neutrophil_granule,B1,3.5435432320825404e-23,284.3010752688172,True
+Reactome,R-HSA-6798695,Neutrophil degranulation,6,S1;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,1.6596797632604359e-19,27.78978978978979,False
+KEGG,hsa04145,Phagocytosis,1,S4:PC-B_neutrophil_granule,B1,1.0765362858613364e-18,47.8552036199095,False
+GO:CC,GO:0031983,vesicle lumen,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,2.3067386016766667e-17,37.23943661971831,True
+GO:CC,GO:0034774,secretory granule lumen,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,2.3067386016766667e-17,37.90681003584229,True
+GO:CC,GO:0060205,cytoplasmic vesicle lumen,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,2.3067386016766667e-17,37.23943661971831,True
+GO:CC,GO:0035580,specific granule lumen,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,4.202389642823635e-15,115.5846994535519,False
+GO:CC,GO:0042581,specific granule,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,6.182004403366196e-14,51.506493506493506,False
+GO:BP,GO:0019731,antibacterial humoral response,1,S4:PC-B_neutrophil_granule,B1,2.4413088136607993e-13,166.73873873873873,False
+GO:BP,GO:0009617,response to bacterium,1,S4:PC-B_neutrophil_granule,B1,2.4413088136607993e-13,27.620132953466285,False
+GO:BP,GO:0019730,antimicrobial humoral response,1,S4:PC-B_neutrophil_granule,B1,2.4413088136607993e-13,100.72380952380952,False
+GO:BP,GO:0050829,defense response to Gram-negative bacterium,1,S4:PC-B_neutrophil_granule,B1,3.8902101280027703e-13,146.88888888888889,False
+GO:BP,GO:0042742,defense response to bacterium,1,S4:PC-B_neutrophil_granule,B1,3.8902101280027703e-13,52.18421052631579,False
+GO:CC,GO:0042582,azurophil granule,1,S4:PC-B_neutrophil_granule,B1,2.9494855897567778e-12,48.96296296296296,False
+GO:CC,GO:0005766,primary lysosome,1,S4:PC-B_neutrophil_granule,B1,2.9494855897567778e-12,48.96296296296296,False
+Reactome,R-HSA-1247673,Erythrocytes take up oxygen and release carbon dioxide,1,S4:PC-X_erythroid,B1,3.0257852897685225e-12,1322.0000000000002,False
+Reactome,R-HSA-1480926,O2/CO2 exchange in erythrocytes,1,S4:PC-X_erythroid,B1,4.75394178276843e-12,961.4545454545455,False
+Reactome,R-HSA-1237044,Erythrocytes take up carbon dioxide and release oxygen,1,S4:PC-X_erythroid,B1,4.75394178276843e-12,961.4545454545455,False
+GO:BP,GO:0006959,humoral immune response,1,S4:PC-B_neutrophil_granule,B1,6.314581186338065e-12,57.79234972677595,False
+GO:BP,GO:0031640,killing of cells of another organism,1,S4:PC-B_neutrophil_granule,B1,2.4091573671618624e-11,146.88888888888889,False
+GO:BP,GO:0141061,disruption of cell in another organism,1,S4:PC-B_neutrophil_granule,B1,2.4091573671618624e-11,146.88888888888889,False
+GO:BP,GO:0141060,disruption of anatomical structure in another organism,1,S4:PC-B_neutrophil_granule,B1,4.210191529674196e-11,132.20000000000002,False
+GO:BP,GO:0061844,antimicrobial humoral immune response mediated by antimicrobial peptide,1,S4:PC-B_neutrophil_granule,B1,3.1753443642665106e-10,94.42857142857144,False
+GO:CC,GO:0035578,azurophil granule lumen,1,S4:PC-B_neutrophil_granule,B1,6.401145743619061e-10,63.71084337349398,False
+GO:BP,GO:0050832,defense response to fungus,1,S4:PC-B_neutrophil_granule,B1,1.6970004662987591e-09,146.88888888888889,False
+GO:BP,GO:0001906,cell killing,1,S4:PC-B_neutrophil_granule,B1,2.2350247122467463e-09,66.9367088607595,False
+GO:BP,GO:0140546,defense response to symbiont,1,S4:PC-B_neutrophil_granule,B1,2.4553020059141915e-09,17.824719101123595,False
+GO:BP,GO:0098542,defense response to other organism,1,S4:PC-B_neutrophil_granule,B1,2.6193769787109076e-09,17.548672566371682,False
+GO:BP,GO:0009620,response to fungus,1,S4:PC-B_neutrophil_granule,B1,2.8259864659741085e-09,125.90476190476191,False
+GO:MF,GO:0004252,serine-type endopeptidase activity,1,S4:PC-B_neutrophil_granule,B1,3.1690109090435428e-09,64.48780487804879,False
+GO:MF,GO:0017171,serine hydrolase activity,1,S4:PC-B_neutrophil_granule,B1,3.3467697797432608e-09,53.41414141414141,False
+GO:MF,GO:0008236,serine-type peptidase activity,1,S4:PC-B_neutrophil_granule,B1,3.3467697797432608e-09,56.255319148936174,False
+Reactome,R-HSA-2168880,Scavenging of heme from plasma,1,S4:PC-X_erythroid,B1,3.997879362789045e-09,991.5,False
+GO:CC,GO:1904724,tertiary granule lumen,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,4.755144510691423e-09,86.40522875816993,False
+Reactome,R-HSA-1592389,Activation of Matrix Metalloproteinases,2,S2;S4:PC-B_neutrophil_granule,B1,7.749516335607953e-09,220.33333333333334,True
+GO:BP,GO:0032496,response to lipopolysaccharide,1,S4:PC-B_neutrophil_granule,B1,1.2018394585264552e-08,29.518341307814996,False
+GO:CC,GO:0005775,vacuolar lumen,1,S4:PC-B_neutrophil_granule,B1,1.4586384752292544e-08,36.72222222222222,False
+GO:BP,GO:0002237,response to molecule of bacterial origin,1,S4:PC-B_neutrophil_granule,B1,1.5185577363620774e-08,28.299694189602445,False
+GO:CC,GO:0070820,tertiary granule,7,S1;S1/noIEA;S2;S4:PC-B_neutrophil_granule,B1;B2;B3:welch_t;B4,1.7644268293846074e-08,35.019867549668874,False
+KEGG,hsa05202,Transcriptional misregulation in cancer,1,S4:PC-B_neutrophil_granule,B1,3.365737251928857e-08,34.78947368421053,False
+GO:BP,GO:0071222,cellular response to lipopolysaccharide,1,S4:PC-B_neutrophil_granule,B1,5.5133330422377076e-08,36.97902097902098,False
+GO:BP,GO:0071219,cellular response to molecule of bacterial origin,1,S4:PC-B_neutrophil_granule,B1,6.96396151222955e-08,35.25333333333334,False
+GO:BP,GO:0022617,extracellular matrix disassembly,1,S4:PC-B_neutrophil_granule,B1,6.989756679176731e-08,153.27536231884056,False
+KEGG,hsa05143,African trypanosomiasis,1,S4:PC-X_erythroid,B1,9.179471680155838e-08,344.86956521739125,False
+GO:BP,GO:0071216,cellular response to biotic stimulus,1,S4:PC-B_neutrophil_granule,B1,1.3355251953711795e-07,31.105882352941176,False
+GO:BP,GO:0019732,antifungal humoral response,1,S4:PC-B_neutrophil_granule,B1,1.597617916909197e-07,440.6666666666667,False
+Reactome,R-HSA-2173782,Binding and Uptake of Ligands by Scavenger Receptors,1,S4:PC-X_erythroid,B1,1.8667620400211186e-07,283.2857142857143,False
+Reactome,R-HSA-9640148,Infection with Enterobacteria,1,S4:PC-X_erythroid,B1,1.9274855915502624e-07,264.4,False
+Reactome,R-HSA-1461973,Defensins,1,S4:PC-B_neutrophil_granule,B1,1.9787773480460423e-07,330.50000000000006,False
+KEGG,hsa05144,Malaria,1,S4:PC-X_erythroid,B1,2.3641661839842954e-07,203.38461538461536,False
+GO:BP,GO:0070943,neutrophil-mediated killing of symbiont cell,1,S4:PC-B_neutrophil_granule,B1,2.5611001823716207e-07,377.7142857142858,False
+GO:BP,GO:0070942,neutrophil mediated cytotoxicity,1,S4:PC-B_neutrophil_granule,B1,2.5611001823716207e-07,377.7142857142858,False
+GO:BP,GO:0071396,cellular response to lipid,1,S4:PC-B_neutrophil_granule,B1,2.966769891590335e-07,17.427495291902073,False
+GO:MF,GO:0004175,endopeptidase activity,1,S4:PC-B_neutrophil_granule,B1,3.9924344740976884e-07,22.991304347826087,False
+Reactome,R-HSA-9707616,Heme signaling,1,S4:PC-X_erythroid,B1,5.764478375911996e-07,176.26666666666668,False
+Reactome,R-HSA-9707564,Cytoprotection by HMOX1,1,S4:PC-X_erythroid,B1,6.962973028107427e-07,158.64,False
+KEGG,hsa05150,Staphylococcus aureus infection,1,S4:PC-B_neutrophil_granule,B1,7.096000796855724e-07,66.51572327044025,False
+GO:BP,GO:0050830,defense response to Gram-positive bacterium,1,S4:PC-B_neutrophil_granule,B1,1.2643939211161494e-06,71.94557823129252,False
+GO:MF,GO:0008201,heparin binding,1,S4:PC-B_neutrophil_granule,B1,3.1231284407814663e-06,48.29223744292237,False
+Reactome,R-HSA-9824439,Bacterial Infection Pathways,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,3.2184811913507384e-06,92.23255813953487,True
+Reactome,R-HSA-1474228,Degradation of the extracellular matrix,1,S4:PC-B_neutrophil_granule,B1,3.6236816316065384e-06,44.62447257383966,False
+Reactome,R-HSA-1474244,Extracellular matrix organization,1,S4:PC-B_neutrophil_granule,B1,3.6236816316065384e-06,22.482993197278912,False
+GO:MF,GO:0008233,peptidase activity,1,S4:PC-B_neutrophil_granule,B1,4.1513538580571195e-06,14.408719346049047,False
+GO:CC,GO:0072562,blood microparticle,1,S4:PC-X_erythroid,B1,5.633095222862864e-06,122.03076923076922,False
+GO:MF,GO:0005539,glycosaminoglycan binding,1,S4:PC-B_neutrophil_granule,B1,6.11491345428868e-06,36.34364261168385,False
+GO:MF,GO:0001530,lipopolysaccharide binding,1,S4:PC-B_neutrophil_granule,B1,6.11491345428868e-06,97.92592592592594,False
+Reactome,R-HSA-1912408,Pre-NOTCH Transcription and Translation,1,S2,B1,6.548268859662436e-06,12.003177845874477,False
+Reactome,R-HSA-9970672,FXIIa activates plasma kallikrein-kinin system,1,S2,B1,6.548268859662436e-06,15.84317753809279,False
+Reactome,R-HSA-5250924,B-WICH complex positively regulates rRNA expression,1,S2,B1,6.548268859662436e-06,12.870877449190704,False
+Reactome,R-HSA-73728,RNA Polymerase I Promoter Opening,1,S2,B1,6.548268859662436e-06,16.691919191919194,False
+Reactome,R-HSA-5625886,Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3,1,S2,B1,6.548268859662436e-06,16.691919191919194,False
+Reactome,R-HSA-9940465,ChAHP complex assembly,1,S2,B1,6.548268859662436e-06,16.995408631772268,False
+Reactome,R-HSA-68616,Assembly of the ORC complex at the origin of replication,1,S2,B1,6.548268859662436e-06,15.323729094220896,False
+Reactome,R-HSA-427359,SIRT1 negatively regulates rRNA expression,1,S2,B1,6.548268859662436e-06,15.579124579124578,False
+Reactome,R-HSA-73772,RNA Polymerase I Promoter Escape,1,S2,B1,6.548268859662436e-06,12.717652717652719,False
+Reactome,R-HSA-5334118,DNA methylation,1,S2,B1,6.548268859662436e-06,16.691919191919194,False
+Reactome,R-HSA-9821002,Chromatin modifications during the maternal to zygotic transition (MZT),1,S2,B1,6.5814489362129575e-06,15.076572173346367,False
+Reactome,R-HSA-9843970,Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex,1,S2,B1,6.5814489362129575e-06,14.83726150392817,False
+Reactome,R-HSA-9816359,Maternal to zygotic transition (MZT),1,S2,B1,6.5814489362129575e-06,11.245082402977141,False
+Reactome,R-HSA-427413,NoRC negatively regulates rRNA expression,1,S2,B1,6.5814489362129575e-06,10.900845186559474,False
+Reactome,R-HSA-5250913,Positive epigenetic regulation of rRNA expression,1,S2,B1,6.5814489362129575e-06,10.900845186559474,False
+Reactome,R-HSA-9710421,Defective pyroptosis,1,S2,B1,6.5814489362129575e-06,14.380730380730379,False
+Reactome,R-HSA-9943962,"CHD6, CHD7, CHD8, CHD9 subfamily",1,S2,B1,6.5814489362129575e-06,14.16284052647689,False
+Reactome,R-HSA-9958957,NAD+ and Sirtuins regulate the circadian clock,1,S2,B1,6.5814489362129575e-06,13.951454846977235,False
+Reactome,R-HSA-212300,PRC2 methylates histones and DNA,1,S2,B1,6.5814489362129575e-06,14.16284052647689,False
+Reactome,R-HSA-2299718,Condensation of Prophase Chromosomes,1,S2,B1,6.5814489362129575e-06,14.380730380730379,False
+Reactome,R-HSA-427389,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,1,S2,B1,6.639440276880258e-06,13.746286393345217,False
+Reactome,R-HSA-5578749,Transcriptional regulation by small RNAs,1,S2,B1,7.0103061945360396e-06,13.547064851412678,False
+Reactome,R-HSA-5250941,Negative epigenetic regulation of rRNA expression,1,S2,B1,7.2156687565664465e-06,10.577057705770578,False
+GO:BP,GO:0002227,innate immune response in mucosa,1,S4:PC-B_neutrophil_granule,B1,7.3496132605097674e-06,132.20000000000002,False
+GO:BP,GO:0002446,neutrophil mediated immunity,1,S4:PC-B_neutrophil_granule,B1,8.262683247161176e-06,125.90476190476191,False
+Reactome,R-HSA-912446,Meiotic recombination,1,S2,B1,8.418541761111471e-06,12.804759928047599,False
+Reactome,R-HSA-73864,RNA Polymerase I Transcription,1,S2,B1,8.418541761111471e-06,10.271950271950272,False
+Reactome,R-HSA-9859713,Regulation of the circadian clock,1,S2,B1,8.418541761111471e-06,12.804759928047599,False
+Reactome,R-HSA-1912422,Pre-NOTCH Expression and Processing,1,S2,B1,8.418541761111471e-06,10.174122174122175,False
+GO:CC,GO:0031838,haptoglobin-hemoglobin complex,1,S4:PC-X_erythroid,B1,8.573050683155246e-06,587.5555555555555,False
+GO:CC,GO:0005833,hemoglobin complex,1,S4:PC-X_erythroid,B1,8.573050683155246e-06,528.8000000000001,False
+Reactome,R-HSA-382551,Transport of small molecules,1,S4:PC-X_erythroid,B1,9.5583407286358e-06,21.806185567010314,False
+Reactome,R-HSA-1442490,Collagen degradation,2,S2;S4:PC-B_neutrophil_granule,B1,1.1870495595016053e-05,77.76470588235294,True
+Reactome,R-HSA-977225,Amyloid fiber formation,1,S2,B1,1.2767516772862668e-05,11.983941983941982,False
+Reactome,R-HSA-2559580,Oxidative Stress Induced Senescence,1,S2,B1,1.4155008022153716e-05,9.370902002480952,False
+Reactome,R-HSA-9940951,Interaction of NuRD complexes with transcription factors,1,S2,B1,1.4155008022153716e-05,11.684343434343434,False
+Reactome,R-HSA-5625740,RHO GTPases activate PKNs,1,S2,B1,1.4766037064335815e-05,11.399359448139936,False
+Reactome,R-HSA-9764725,Negative Regulation of CDH1 Gene Transcription,1,S2,B1,1.4766037064335815e-05,11.54009228083302,False
+Reactome,R-HSA-201722,Formation of the beta-catenin:TCF transactivating complex,1,S2,B1,1.4766037064335815e-05,11.399359448139936,False
+Reactome,R-HSA-9616222,Transcriptional regulation of granulopoiesis,1,S2,B1,1.4766037064335815e-05,11.399359448139936,False
+GO:CC,GO:0030312,external encapsulating structure,1,S4:PC-B_neutrophil_granule,B1,1.5358677368350684e-05,16.024242424242424,False
+GO:CC,GO:0031012,extracellular matrix,1,S4:PC-B_neutrophil_granule,B1,1.5358677368350684e-05,16.14163614163614,False
+GO:BP,GO:0045087,innate immune response,1,S4:PC-B_neutrophil_granule,B1,1.6435621530910148e-05,13.024630541871922,False
+Reactome,R-HSA-9937850,NuRD complex assembly,1,S2,B1,1.688238980440972e-05,11.127946127946128,False
+GO:CC,GO:0071682,endocytic vesicle lumen,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,1.713053493661745e-05,330.50000000000006,False
+GO:CC,GO:0097013,phagocytic vesicle lumen,1,S4:PC-B_neutrophil_granule,B1,1.79897850353186e-05,352.5333333333333,False
+GO:MF,GO:0030492,hemoglobin binding,1,S4:PC-X_erythroid,B1,1.8520592546684434e-05,755.4285714285716,False
+GO:MF,GO:0005344,oxygen carrier activity,1,S4:PC-X_erythroid,B1,1.8520592546684434e-05,587.5555555555555,False
+GO:BP,GO:0002385,mucosal immune response,1,S4:PC-B_neutrophil_granule,B1,1.8905086725161357e-05,94.42857142857144,False
+GO:BP,GO:0002262,myeloid cell homeostasis,1,S4:PC-X_erythroid,B1,1.9212355185973147e-05,96.73170731707317,False
+GO:BP,GO:0015670,carbon dioxide transport,1,S4:PC-X_erythroid,B1,1.9212355185973147e-05,755.4285714285716,False
+GO:BP,GO:0034101,erythrocyte homeostasis,1,S4:PC-X_erythroid,B1,1.9212355185973147e-05,111.71830985915491,False
+GO:BP,GO:0030218,erythrocyte differentiation,1,S4:PC-X_erythroid,B1,1.9212355185973147e-05,118.38805970149254,False
+Reactome,R-HSA-9943965,"CHD3, CHD4, CHD5 subfamily",1,S2,B1,1.9713061576730727e-05,10.622130394857667,False
+Reactome,R-HSA-9764560,Regulation of CDH1 Gene Transcription,1,S2,B1,1.9713061576730727e-05,10.622130394857667,False
+Reactome,R-HSA-9845323,Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs),1,S2,B1,1.9713061576730727e-05,10.622130394857667,False
+Reactome,R-HSA-3214815,HDACs deacetylate histones,1,S2,B1,1.9713061576730727e-05,10.622130394857667,False
+Reactome,R-HSA-8936459,RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function,1,S2,B1,1.9713061576730727e-05,10.622130394857667,False
+Reactome,R-HSA-9909649,Regulation of PD-L1(CD274) transcription,1,S2,B1,1.9713061576730727e-05,10.744223847672123,False
+Reactome,R-HSA-9711123,Cellular response to chemical stress,1,S4:PC-X_erythroid,B1,2.236253029545149e-05,45.325714285714284,False
+Reactome,R-HSA-9645723,Diseases of programmed cell death,1,S2,B1,2.2373635157757265e-05,10.38608305274972,False
+GO:MF,GO:0019825,oxygen binding,1,S4:PC-X_erythroid,B1,2.2626003018880664e-05,440.6666666666667,False
+GO:BP,GO:0002251,organ or tissue specific immune response,1,S4:PC-B_neutrophil_granule,B1,2.264271449470391e-05,88.13333333333334,False
+Reactome,R-HSA-211000,Gene Silencing by RNA,1,S2,B1,2.531373152671203e-05,10.160298638559507,False
+GO:BP,GO:0015671,oxygen transport,1,S4:PC-X_erythroid,B1,2.6340398288617865e-05,587.5555555555555,False
+Reactome,R-HSA-9943411,CHD1 and CHD2 subfamily,1,S2,B1,2.6589520126554408e-05,10.051048115564244,False
+GO:BP,GO:0015669,gas transport,1,S4:PC-X_erythroid,B1,2.7433762186096792e-05,528.8000000000001,False
+GO:MF,GO:1901681,sulfur compound binding,1,S4:PC-B_neutrophil_granule,B1,2.9095732078950373e-05,23.81981981981982,False
+GO:BP,GO:0019755,one-carbon compound transport,1,S4:PC-X_erythroid,B1,3.0168004025174223e-05,440.6666666666667,False
+GO:BP,GO:0042744,hydrogen peroxide catabolic process,1,S4:PC-X_erythroid,B1,3.0168004025174223e-05,440.6666666666667,False
+GO:BP,GO:0022411,cellular component disassembly,1,S4:PC-B_neutrophil_granule,B1,3.184115878064978e-05,17.14656290531777,False
+Reactome,R-HSA-1500620,Meiosis,1,S2,B1,3.211768619037343e-05,9.736952861952862,False
+GO:BP,GO:0045229,external encapsulating structure organization,1,S4:PC-B_neutrophil_granule,B1,3.248650937641182e-05,29.875706214689263,False
+GO:BP,GO:0030198,extracellular matrix organization,1,S4:PC-B_neutrophil_granule,B1,3.248650937641182e-05,30.13105413105413,False
+GO:BP,GO:0043062,extracellular structure organization,1,S4:PC-B_neutrophil_granule,B1,3.248650937641182e-05,29.875706214689263,False
+Reactome,R-HSA-9843940,Regulation of endogenous retroelements by KRAB-ZFP proteins,1,S2,B1,3.365756220836198e-05,9.636571904613142,False
+KEGG,hsa04621,NOD-like receptor signaling pathway,1,S4:PC-B_neutrophil_granule,B1,3.542630606919746e-05,23.346578366445915,False
+KEGG,hsa04613,Neutrophil extracellular trap formation,2,S2;S4:PC-B_neutrophil_granule,B1,4.211129960721531e-05,21.109780439121757,False
+Reactome,R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),1,S2,B1,4.59341849788688e-05,9.164190928896812,False
+Reactome,R-HSA-9610379,HCMV Late Events,1,S2,B1,4.796382484175841e-05,9.075218201431793,False
+GO:BP,GO:0070944,neutrophil-mediated killing of bacterium,1,S4:PC-B_neutrophil_granule,B1,4.9638480930786516e-05,352.5333333333333,False
+GO:BP,GO:0048872,homeostasis of number of cells,1,S4:PC-X_erythroid,B1,5.41869562566225e-05,51.506493506493506,False
+Reactome,R-HSA-5617472,Activation of anterior HOX genes in hindbrain development during early embryogenesis,1,S2,B1,5.4518839541637065e-05,8.818372403278063,False
+Reactome,R-HSA-9006931,Signaling by Nuclear Receptors,1,S2,B1,5.4518839541637065e-05,5.472760390793177,False
+Reactome,R-HSA-5619507,Activation of HOX genes during differentiation,1,S2,B1,5.4518839541637065e-05,8.818372403278063,False
+Reactome,R-HSA-3214858,RMTs methylate histone arginines,1,S2,B1,5.516388192208635e-05,11.284677763551002,False
+Reactome,R-HSA-8939236,RUNX1 regulates transcription of genes involved in differentiation of HSCs,1,S2,B1,5.579307917725018e-05,8.735957707920326,False
+GO:BP,GO:0032680,regulation of tumor necrosis factor production,2,S1;S4:PC-B_neutrophil_granule,B1;B4,6.22163129863565e-05,25.002364066193852,True
+GO:BP,GO:0042743,hydrogen peroxide metabolic process,1,S4:PC-X_erythroid,B1,6.246381278832827e-05,278.3157894736842,False
+GO:BP,GO:0006508,proteolysis,1,S4:PC-B_neutrophil_granule,B1,6.458310154508296e-05,14.307359307359308,False
+GO:BP,GO:1903555,regulation of tumor necrosis factor superfamily cytokine production,2,S1;S4:PC-B_neutrophil_granule,B1;B4,6.59162549894858e-05,24.31264367816092,True
+GO:BP,GO:0050900,leukocyte migration,1,S4:PC-B_neutrophil_granule,B1,6.758736637717312e-05,23.98185941043084,False
+GO:BP,GO:0002444,myeloid leukocyte mediated immunity,1,S4:PC-B_neutrophil_granule,B1,6.758736637717312e-05,56.255319148936174,False
+KEGG,hsa05322,Systemic lupus erythematosus,2,S2;S4:PC-B_neutrophil_granule,B1,7.12296170841984e-05,16.171253822629968,True
+GO:BP,GO:0001909,leukocyte mediated cytotoxicity,1,S4:PC-B_neutrophil_granule,B1,7.486434216135076e-05,53.9591836734694,False
+GO:BP,GO:0030099,myeloid cell differentiation,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,7.696771624078848e-05,42.64516129032258,True
+GO:BP,GO:0048821,erythrocyte development,1,S4:PC-X_erythroid,B1,7.696771624078848e-05,229.91304347826087,False
+Reactome,R-HSA-1474165,Reproduction,1,S2,B1,7.819407909126054e-05,8.27210154643783,False
+Reactome,R-HSA-9851695,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,1,S2,B1,8.781914052561882e-05,8.058167885754091,False
+Reactome,R-HSA-9841922,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,1,S2,B1,8.781914052561882e-05,8.058167885754091,False
+Reactome,R-HSA-9818564,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,1,S2,B1,8.781914052561882e-05,8.058167885754091,False
+Reactome,R-HSA-9918481,Dengue Virus-Host Interactions,1,S2,B1,0.0001137753187454292,4.945753834642724,False
+GO:MF,GO:0016684,"oxidoreductase activity, acting on peroxide as acceptor",1,S4:PC-X_erythroid,B1,0.00011500880979684398,155.52941176470588,False
+GO:MF,GO:0004601,peroxidase activity,1,S4:PC-X_erythroid,B1,0.00011500880979684398,165.25000000000003,False
+Reactome,R-HSA-9609690,HCMV Early Events,1,S2,B1,0.00012384712540992808,7.599572965426623,False
+Reactome,R-HSA-68867,Assembly of the pre-replicative complex,1,S2,B1,0.00013507220825470655,7.477979797979797,False
+Reactome,R-HSA-9932444,ATP-dependent chromatin remodelers,1,S2,B1,0.0001403103652173849,6.210946676062956,False
+Reactome,R-HSA-2559583,Cellular Senescence,1,S2,B1,0.0001560898027305587,6.104473304473306,False
+Reactome,R-HSA-68875,Mitotic Prophase,1,S2,B1,0.00016272973766340984,7.190365190365189,False
+Reactome,R-HSA-9842860,Regulation of endogenous retroelements,1,S2,B1,0.00016272973766340984,7.190365190365189,False
+GO:BP,GO:0032677,regulation of interleukin-8 production,1,S4:PC-B_neutrophil_granule,B1,0.00018781209328474647,39.462686567164184,False
+Reactome,R-HSA-9018519,Estrogen-dependent gene expression,1,S2,B1,0.00019135227109602808,6.9757274234886175,False
+Reactome,R-HSA-3214847,HATs acetylate histones,1,S2,B1,0.00019135227109602808,6.9757274234886175,False
+GO:MF,GO:0032452,histone demethylase activity,1,S4:PC-T_sex_male_high,B1,0.0001980134201575613,157.38095238095238,False
+GO:MF,GO:0140457,protein demethylase activity,1,S4:PC-T_sex_male_high,B1,0.0001980134201575613,146.88888888888889,False
+GO:MF,GO:0141052,histone H3 demethylase activity,1,S4:PC-T_sex_male_high,B1,0.0001980134201575613,183.61111111111111,False
+GO:MF,GO:0016209,antioxidant activity,1,S4:PC-X_erythroid,B1,0.00020045048205770787,107.9183673469388,False
+Reactome,R-HSA-9764265,Regulation of CDH1 Expression and Function,1,S2,B1,0.00020279686044951187,5.805884936319719,False
+Reactome,R-HSA-9764274,Regulation of Expression and Function of Type I Classical Cadherins,1,S2,B1,0.00020279686044951187,5.805884936319719,False
+Reactome,R-HSA-201681,TCF dependent signaling in response to WNT,1,S2,B1,0.00020761603415653474,5.7745017745017755,False
+GO:CC,GO:0044194,cytolytic granule,1,S4:PC-B_neutrophil_granule,B1,0.0002124004822096044,103.68627450980392,False
+GO:BP,GO:0061515,myeloid cell development,1,S4:PC-X_erythroid,B1,0.0002410899313642106,125.90476190476191,False
+Reactome,R-HSA-9759476,Regulation of Homotypic Cell-Cell Adhesion,1,S2,B1,0.00024542843723905595,5.622541201488571,False
+Reactome,R-HSA-9609646,HCMV Infection,1,S2,B1,0.00024542843723905595,6.629414714521097,False
+Reactome,R-HSA-69002,DNA Replication Pre-Initiation,1,S2,B1,0.0002530260698882464,6.582728695404751,False
+Reactome,R-HSA-9937848,CHD chromatin remodelers,1,S2,B1,0.00026031283904739483,6.536695627604718,False
+Reactome,R-HSA-8939211,ESR-mediated signaling,1,S2,B1,0.00026031283904739483,5.53514418799393,False
+Reactome,R-HSA-9839923,Dengue Virus Infection,1,S2,B1,0.00027107531073941767,3.9486260454002386,False
+GO:MF,GO:0032451,demethylase activity,1,S4:PC-T_sex_male_high,B1,0.00027932872567311065,107.47967479674796,False
+Reactome,R-HSA-9917777,Epigenetic regulation by WDR5-containing histone modifying complexes,1,S2,B1,0.00028535885199564145,6.402379964023799,False
+Reactome,R-HSA-3214841,PKMTs methylate histone lysines,1,S2,B1,0.0002910239585287611,10.432449494949495,False
+GO:BP,GO:0098869,cellular oxidant detoxification,1,S4:PC-X_erythroid,B1,0.0003249742546616586,97.92592592592594,False
+GO:BP,GO:0072593,reactive oxygen species metabolic process,1,S4:PC-X_erythroid,B1,0.0003249742546616586,103.68627450980392,False
+GO:BP,GO:0048871,multicellular organismal-level homeostasis,1,S4:PC-X_erythroid,B1,0.0003249742546616586,23.677611940298505,False
+GO:MF,GO:0002020,protease binding,1,S4:PC-B_neutrophil_granule,B1,0.0003501115207016932,23.60714285714286,False
+GO:BP,GO:0140367,antibacterial innate immune response,2,S1;S4:PC-B_neutrophil_granule,B1;B4,0.00041423790027475755,117.5111111111111,True
+GO:BP,GO:0032717,negative regulation of interleukin-8 production,1,S4:PC-B_neutrophil_granule,B1,0.00041423790027475755,117.5111111111111,False
+GO:MF,GO:0020037,heme binding,1,S4:PC-X_erythroid,B1,0.00042567976762494857,68.67532467532469,False
+GO:MF,GO:0046906,tetrapyrrole binding,1,S4:PC-X_erythroid,B1,0.000432795988317428,63.71084337349398,False
+GO:BP,GO:0030574,collagen catabolic process,1,S4:PC-B_neutrophil_granule,B1,0.0004628195621028316,110.16666666666667,False
+Reactome,R-HSA-157118,Signaling by NOTCH,1,S2,B1,0.0004722419021973209,5.039069944730322,False
+GO:MF,GO:0016706,2-oxoglutarate-dependent dioxygenase activity,1,S4:PC-T_sex_male_high,B1,0.0004966925375452215,72.24043715846994,False
+GO:BP,GO:0042542,response to hydrogen peroxide,1,S4:PC-X_erythroid,B1,0.0005003379638523642,74.47887323943662,False
+GO:BP,GO:0030097,hemopoiesis,1,S4:PC-X_erythroid,B1,0.0005003379638523642,19.441176470588236,False
+Reactome,R-HSA-3214842,HDMs demethylate histones,2,S2;S4:PC-T_sex_male_high,B1,0.0005283170938286902,95.79710144927535,True
+GO:CC,GO:0045335,phagocytic vesicle,1,S4:PC-B_neutrophil_granule,B1,0.0005585984901587149,19.2992700729927,False
+Reactome,R-HSA-9909396,Circadian clock,1,S2,B1,0.0005643925514673869,5.699679724069968,False
+Reactome,R-HSA-9635486,Infection with Mycobacterium tuberculosis,1,S4:PC-B_neutrophil_granule,B1,0.0005766728569806526,67.7948717948718,False
+Reactome,R-HSA-418990,Adherens junctions interactions,1,S2,B1,0.0005925844762015374,4.85583103764922,False
+GO:MF,GO:0051213,dioxygenase activity,1,S4:PC-T_sex_male_high,B1,0.0006258770085150357,58.75555555555555,False
+GO:BP,GO:1990748,cellular detoxification,1,S4:PC-X_erythroid,B1,0.000632411741628669,64.48780487804879,False
+GO:BP,GO:0097237,cellular response to toxic substance,1,S4:PC-X_erythroid,B1,0.0007076782832226923,59.41573033707866,False
+Reactome,R-HSA-449147,Signaling by Interleukins,1,S4:PC-B_neutrophil_granule,B1,0.000834099776969636,9.60581289736603,False
+Reactome,R-HSA-171306,Packaging Of Telomere Ends,1,S2,B1,0.0008429536299402885,11.869809203142538,False
+Reactome,R-HSA-9909648,Regulation of PD-L1(CD274) expression,1,S2,B1,0.0008549852652277668,5.281059179364264,False
+Reactome,R-HSA-69306,DNA Replication,1,S2,B1,0.0008549852652277668,5.281059179364264,False
+GO:BP,GO:0098754,detoxification,1,S4:PC-X_erythroid,B1,0.0008675687305958913,52.35643564356436,False
+Reactome,R-HSA-421270,Cell-cell junction organization,1,S2,B1,0.0008947193314518281,4.526622153740798,False
+Reactome,R-HSA-110330,Recognition and association of DNA glycosylase with site containing an affected purine,1,S2,B1,0.001066275530994591,10.900845186559474,False
+Reactome,R-HSA-110331,Cleavage of the damaged purine,1,S2,B1,0.001066275530994591,10.900845186559474,False
+Reactome,R-HSA-73927,Depurination,1,S2,B1,0.001066275530994591,10.900845186559474,False
+GO:BP,GO:0071354,cellular response to interleukin-6,1,S4:PC-B_neutrophil_granule,B1,0.0011023153533460202,70.50666666666666,False
+GO:BP,GO:0042119,neutrophil activation,1,S4:PC-B_neutrophil_granule,B1,0.0011023153533460202,70.50666666666666,False
+KEGG,hsa05034,Alcoholism,1,S2,B1,0.0012161666374216772,6.773532425706339,False
+GO:BP,GO:0070741,response to interleukin-6,1,S4:PC-B_neutrophil_granule,B1,0.0012364985116502974,65.28395061728395,False
+GO:BP,GO:0035987,endodermal cell differentiation,1,S4:PC-B_neutrophil_granule,B1,0.0012364985116502974,65.28395061728395,False
+GO:BP,GO:0000302,response to reactive oxygen species,1,S4:PC-X_erythroid,B1,0.001266272000564581,42.304,False
+GO:MF,GO:0030527,structural constituent of chromatin,1,S2,B1,0.0012745951847990288,16.28479921162848,False
+GO:MF,GO:0016705,"oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen",1,S4:PC-T_sex_male_high,B1,0.001322933599712336,37.34463276836158,True
+Reactome,R-HSA-446728,Cell junction organization,1,S2,B1,0.0013950633831729268,4.189344424638542,False
+Reactome,R-HSA-389948,Co-inhibition by PD-1,1,S2,B1,0.0013950633831729268,4.7935767935767934,False
+GO:BP,GO:0150077,regulation of neuroinflammatory response,1,S4:PC-B_neutrophil_granule,B1,0.0014003707133406445,60.78160919540229,False
+Reactome,R-HSA-3247509,Chromatin modifying enzymes,2,S2;S4:PC-T_sex_male_high,B1,0.001415739422942388,17.213541666666668,True
+Reactome,R-HSA-73928,Depyrimidination,1,S2,B1,0.0014490148496057228,9.891507669285447,False
+Reactome,R-HSA-110328,Recognition and association of DNA glycosylase with site containing an affected pyrimidine,1,S2,B1,0.0014490148496057228,9.891507669285447,False
+Reactome,R-HSA-110329,Cleavage of the damaged pyrimidine,1,S2,B1,0.0014490148496057228,9.891507669285447,False
+GO:BP,GO:0036230,granulocyte activation,1,S4:PC-B_neutrophil_granule,B1,0.0014705792191706834,58.75555555555555,False
+GO:BP,GO:0001706,endoderm formation,1,S4:PC-B_neutrophil_granule,B1,0.0015332138474733455,56.86021505376344,False
+GO:BP,GO:0002443,leukocyte mediated immunity,1,S4:PC-B_neutrophil_granule,B1,0.0015332138474733455,17.986394557823132,False
+GO:BP,GO:0032963,collagen metabolic process,1,S4:PC-B_neutrophil_granule,B1,0.0015549874257630607,55.083333333333336,True
+GO:BP,GO:0002526,acute inflammatory response,1,S4:PC-B_neutrophil_granule,B1,0.0015549874257630607,55.083333333333336,False
+GO:CC,GO:0005796,Golgi lumen,1,S4:PC-B_neutrophil_granule,B1,0.0015986868611839132,35.97278911564626,True
+Reactome,R-HSA-73929,"Base-Excision Repair, AP Site Formation",1,S2,B1,0.0016464198519341047,9.538239538239539,False
+Reactome,R-HSA-8878171,Transcriptional regulation by RUNX1,1,S2,B1,0.001705095255770076,4.582095464448406,False
+GO:BP,GO:0007492,endoderm development,1,S4:PC-B_neutrophil_granule,B1,0.0017256471081483643,51.84313725490196,True
+Reactome,R-HSA-195721,Signaling by WNT,1,S2,B1,0.0017908136949721886,3.98612995627921,False
+GO:BP,GO:1904645,response to amyloid-beta,1,S4:PC-B_neutrophil_granule,B1,0.0019019860111317037,48.96296296296296,True
+GO:BP,GO:0009636,response to toxic substance,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,0.0019529815920505877,33.25786163522013,True
+GO:BP,GO:0006826,iron ion transport,1,S4:PC-B_neutrophil_granule,B1,0.0019752968961461444,47.63963963963964,True
+Reactome,R-HSA-157579,Telomere Maintenance,1,S2,B1,0.0021569812198669915,6.41996891996892,False
+Reactome,R-HSA-9670095,Inhibition of DNA recombination at telomere,1,S2,B1,0.0021825124734189297,8.756416625269084,False
+GO:BP,GO:0043030,regulation of macrophage activation,1,S4:PC-B_neutrophil_granule,B1,0.0022703863372201443,44.06666666666666,True
+Reactome,R-HSA-4839726,Chromatin organization,2,S2;S4:PC-T_sex_male_high,B1,0.0022919322180742973,12.662835249042145,True
+Reactome,R-HSA-1221632,Meiotic synapsis,1,S2,B1,0.0023456587524442866,8.478435145101813,False
+Reactome,R-HSA-606279,Deposition of new CENPA-containing nucleosomes at the centromere,1,S2,B1,0.0023456587524442866,8.478435145101813,False
+Reactome,R-HSA-1500931,Cell-Cell communication,1,S2,B1,0.0023456587524442866,3.7882369797263418,False
+Reactome,R-HSA-774815,Nucleosome assembly,1,S2,B1,0.0023456587524442866,8.478435145101813,False
+GO:MF,GO:0004222,metalloendopeptidase activity,1,S4:PC-B_neutrophil_granule,B1,0.002354516479532577,30.923976608187136,True
+GO:BP,GO:0071360,cellular response to exogenous dsRNA,5,S1;S2,B1;B2;B3:welch_t;B4,0.0024298147680779343,66.70666666666666,True
+GO:BP,GO:0071359,cellular response to dsRNA,5,S1;S2,B1;B2;B3:welch_t;B4,0.0024298147680779343,55.588888888888896,True
+Reactome,R-HSA-2559586,DNA Damage/Telomere Stress Induced Senescence,1,S2,B1,0.0026110048699464162,8.217560217560218,False
+Reactome,R-HSA-1266695,Interleukin-7 signaling,1,S2,B1,0.002616023783389141,13.353535353535353,False
+Reactome,R-HSA-195258,RHO GTPase Effectors,1,S2,B1,0.0026925454730278224,3.683733890630443,False
+GO:MF,GO:0140993,histone modifying activity,1,S4:PC-T_sex_male_high,B1,0.0027559957345464534,24.08014571948998,True
+GO:BP,GO:0009416,response to light stimulus,1,S4:PC-B_neutrophil_granule,B1,0.0028160234178954825,13.98941798941799,False
+Reactome,R-HSA-212165,Epigenetic regulation of gene expression,1,S2,B1,0.0028471356949435183,3.646016478780984,False
+GO:CC,GO:0005762,mitochondrial large ribosomal subunit,5,S1;S1/noIEA,B1;B2;B3:welch_t;B4,0.002946977971897631,19.24230769230769,True
+GO:CC,GO:0000315,organellar large ribosomal subunit,5,S1;S1/noIEA,B1;B2;B3:welch_t;B4,0.002946977971897631,19.24230769230769,True
+KEGG,hsa04657,IL-17 signaling pathway,1,S4:PC-B_neutrophil_granule,B1,0.002970468613035408,26.308457711442784,True
+GO:BP,GO:1903556,negative regulation of tumor necrosis factor superfamily cytokine production,1,S4:PC-B_neutrophil_granule,B1,0.0030310883282980085,37.50354609929078,True
+GO:MF,GO:0140104,molecular carrier activity,1,S4:PC-X_erythroid,B1,0.003296728779001303,21.583673469387755,True
+GO:BP,GO:0001704,formation of primary germ layer,1,S4:PC-B_neutrophil_granule,B1,0.0033737010851199118,35.25333333333333,True
+GO:BP,GO:0032757,positive regulation of interleukin-8 production,1,S4:PC-B_neutrophil_granule,B1,0.0034542739604360804,34.56209150326797,True
+GO:CC,GO:0000786,nucleosome,1,S2,B1,0.0036717154553741367,9.4038981362925,False
+Reactome,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,1,S4:PC-B_neutrophil_granule,B1,0.00401699888207688,22.891774891774894,True
+Reactome,R-HSA-5688426,Deubiquitination,2,S1;S2,B1;B4,0.0041095313648797675,4.78183990442055,True
+Reactome,R-HSA-388841,Regulation of T cell activation by CD28 family,1,S2,B1,0.004167532721715873,3.830932273555224,False
+GO:BP,GO:0048661,positive regulation of smooth muscle cell proliferation,1,S4:PC-B_neutrophil_granule,B1,0.004240717043905377,30.923976608187136,True
+GO:BP,GO:0001818,negative regulation of cytokine production,1,S4:PC-B_neutrophil_granule,B1,0.004340022577466988,11.699115044247788,False
+GO:BP,GO:0007369,gastrulation,1,S4:PC-B_neutrophil_granule,B1,0.004340022577466988,29.875706214689263,True
+GO:BP,GO:0071347,cellular response to interleukin-1,1,S4:PC-B_neutrophil_granule,B1,0.004340022577466988,29.875706214689263,True
+GO:CC,GO:0030139,endocytic vesicle,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,0.00446458025284169,17.986394557823132,True
+GO:CC,GO:0010494,cytoplasmic stress granule,1,S4:PC-B_neutrophil_granule,B1,0.00446458025284169,20.260536398467433,True
+Reactome,R-HSA-73886,Chromosome Maintenance,1,S2,B1,0.004605571060259855,5.257297383281635,False
+GO:BP,GO:0097529,myeloid leukocyte migration,1,S4:PC-B_neutrophil_granule,B1,0.005023082129303531,27.541666666666668,True
+GO:BP,GO:0032642,regulation of chemokine production,2,S1;S4:PC-B_neutrophil_granule,B1;B4,0.005261254766483247,26.707070707070706,True
+GO:BP,GO:0071674,mononuclear cell migration,1,S4:PC-B_neutrophil_granule,B1,0.00550157086076759,25.92156862745098,True
+GO:BP,GO:0030003,intracellular monoatomic cation homeostasis,1,S4:PC-X_erythroid,B1,0.005523475039175824,19.159420289855074,True
+GO:BP,GO:0006873,intracellular monoatomic ion homeostasis,1,S4:PC-X_erythroid,B1,0.005523475039175824,18.818505338078293,True
+GO:BP,GO:0002252,immune effector process,1,S4:PC-B_neutrophil_granule,B1,0.0055474516079980375,10.368627450980393,False
+GO:BP,GO:0000041,transition metal ion transport,1,S4:PC-B_neutrophil_granule,B1,0.0055474516079980375,25.545893719806763,True
+Reactome,R-HSA-983231,Factors involved in megakaryocyte development and platelet production,1,S2,B1,0.005571678921732132,5.020126072757652,False
+GO:MF,GO:0005506,iron ion binding,1,S4:PC-B_neutrophil_granule,B1,0.005650489375013314,18.953405017921146,True
+GO:BP,GO:0006954,inflammatory response,2,S4:PC-B_neutrophil_granule;S4:PC-X_erythroid,B1,0.005844468745104312,17.804713804713806,True
+GO:BP,GO:0055080,monoatomic cation homeostasis,1,S4:PC-X_erythroid,B1,0.005844468745104312,17.224755700325733,True
+GO:BP,GO:0050801,monoatomic ion homeostasis,1,S4:PC-X_erythroid,B1,0.005844468745104312,16.94871794871795,True
+GO:BP,GO:0006979,response to oxidative stress,1,S4:PC-X_erythroid,B1,0.005844468745104312,17.224755700325733,True
+Reactome,R-HSA-5689603,UCH proteinases,1,S2,B1,0.005947937167967962,6.435438724595352,False
+Reactome,R-HSA-73884,Base Excision Repair,1,S2,B1,0.006155966864744279,6.358826358826359,False
+GO:MF,GO:0019955,cytokine binding,1,S4:PC-B_neutrophil_granule,B1,0.006361808628698341,17.11326860841424,True
+GO:MF,GO:0008237,metallopeptidase activity,1,S4:PC-B_neutrophil_granule,B1,0.006361808628698341,16.473520249221185,True
+GO:BP,GO:0071705,nitrogen compound transport,1,S4:PC-X_erythroid,B1,0.006416412352547265,15.879879879879882,True
+GO:BP,GO:0009314,response to radiation,1,S4:PC-B_neutrophil_granule,B1,0.006638158984616756,9.684981684981686,False
+GO:BP,GO:0070555,response to interleukin-1,1,S4:PC-B_neutrophil_granule,B1,0.006650364815882835,22.891774891774894,True
+GO:BP,GO:0009746,response to hexose,1,S4:PC-B_neutrophil_granule,B1,0.00673115923734248,22.598290598290596,True
+GO:BP,GO:0050727,regulation of inflammatory response,1,S4:PC-B_neutrophil_granule,B1,0.007060909048835382,9.342756183745584,True
+GO:BP,GO:0030595,leukocyte chemotaxis,1,S4:PC-B_neutrophil_granule,B1,0.007234113672038076,21.495934959349594,True
+GO:BP,GO:0034284,response to monosaccharide,1,S4:PC-B_neutrophil_granule,B1,0.007314113001834395,21.23694779116466,True
+GO:BP,GO:0044093,positive regulation of molecular function,1,S4:PC-B_neutrophil_granule,B1,0.007633074672098816,8.872483221476509,True
+GO:BP,GO:0002573,myeloid leukocyte differentiation,1,S4:PC-B_neutrophil_granule,B1,0.007633074672098816,20.260536398467433,True
+GO:BP,GO:0048660,regulation of smooth muscle cell proliferation,1,S4:PC-B_neutrophil_granule,B1,0.007633074672098816,20.260536398467433,True
+GO:BP,GO:0055082,intracellular chemical homeostasis,1,S4:PC-X_erythroid,B1,0.007705294994748868,14.21505376344086,True
+GO:BP,GO:0072657,protein localization to membrane,1,S3,B1,0.008198296255705523,19.672619047619047,True
+GO:CC,GO:0005761,mitochondrial ribosome,5,S1;S1/noIEA,B1;B2;B3:welch_t;B4,0.00868090402428562,11.911904761904761,True
+GO:CC,GO:0000313,organellar ribosome,5,S1;S1/noIEA,B1;B2;B3:welch_t;B4,0.00868090402428562,11.911904761904761,True
+GO:CC,GO:0044391,ribosomal subunit,5,S1;S1/noIEA;S2,B1;B3:welch_t;B4,0.00868090402428562,7.453258845437617,True
+GO:CC,GO:0098798,mitochondrial protein-containing complex,4,S1;S1/noIEA,B1;B3:welch_t;B4,0.00868090402428562,7.33040293040293,True
+GO:BP,GO:0032760,positive regulation of tumor necrosis factor production,2,S1;S4:PC-B_neutrophil_granule,B1;B4,0.008849505096119759,18.55438596491228,True
+GO:BP,GO:0035821,modulation of process of another organism,1,S4:PC-B_neutrophil_granule,B1,0.008849505096119759,18.55438596491228,True
+GO:BP,GO:1903557,positive regulation of tumor necrosis factor superfamily cytokine production,2,S1;S4:PC-B_neutrophil_granule,B1;B4,0.009292517678866795,17.98639455782313,True
+GO:BP,GO:0009743,response to carbohydrate,1,S4:PC-B_neutrophil_granule,B1,0.009368971828151119,17.804713804713803,True
+GO:BP,GO:0043330,response to exogenous dsRNA,4,S1,B1;B2;B3:welch_t;B4,0.00952678947422632,33.050000000000004,True
+GO:BP,GO:0002274,myeloid leukocyte activation,1,S4:PC-B_neutrophil_granule,B1,0.009795140631225264,17.281045751633986,True
+GO:BP,GO:0045785,positive regulation of cell adhesion,1,S4:PC-B_neutrophil_granule,B1,0.009795140631225264,7.892537313432836,True
+GO:BP,GO:0071356,cellular response to tumor necrosis factor,1,S4:PC-B_neutrophil_granule,B1,0.010342223990727631,16.628930817610062,True
+GO:BP,GO:0019725,cellular homeostasis,1,S4:PC-X_erythroid,B1,0.010705271820102075,11.80357142857143,True
+GO:CC,GO:0005769,early endosome,1,S3,B1,0.01087570357673872,11.90990990990991,True
+GO:BP,GO:0043331,response to dsRNA,4,S1,B1;B2;B3:welch_t;B4,0.010992907488897797,28.73913043478261,True
+Reactome,R-HSA-9927418,Developmental Lineage of Mammary Gland Luminal Epithelial Cells,1,S2,B1,0.011754856484579666,15.710041592394536,True
+GO:BP,GO:0009411,response to UV,1,S4:PC-B_neutrophil_granule,B1,0.012179669393629116,15.195402298850572,True
+GO:BP,GO:0031349,positive regulation of defense response,1,S4:PC-B_neutrophil_granule,B1,0.012382685509336484,7.1653116531165315,True
+GO:BP,GO:0071478,cellular response to radiation,1,S4:PC-B_neutrophil_granule,B1,0.012996746954696945,14.448087431693988,True
+GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,1,S4:PC-B_neutrophil_granule,B1,0.012996746954696945,6.994708994708995,True
+GO:BP,GO:0034612,response to tumor necrosis factor,1,S4:PC-B_neutrophil_granule,B1,0.013269441876849261,14.21505376344086,True
+GO:BP,GO:0060326,cell chemotaxis,1,S4:PC-B_neutrophil_granule,B1,0.013542254521990737,13.98941798941799,True
+KEGG,hsa03082,ATP-dependent chromatin remodeling,1,S2,B1,0.01394229511544756,6.2988374309129025,True
+GO:BP,GO:0001819,positive regulation of cytokine production,1,S4:PC-B_neutrophil_granule,B1,0.013964090434730847,6.727735368956743,True
+GO:BP,GO:0002683,negative regulation of immune system process,1,S4:PC-B_neutrophil_granule,B1,0.014505677194669655,6.61,True
+GO:BP,GO:0051668,localization within membrane,1,S3,B1,0.01536659868500741,9.947328818660646,True
+GO:BP,GO:0002695,negative regulation of leukocyte activation,1,S4:PC-B_neutrophil_granule,B1,0.015423520343564248,12.8661800486618,True
+GO:CC,GO:0015934,large ribosomal subunit,2,S1;S1/noIEA,B1;B4,0.0159466863320276,9.17981651376147,True
+GO:CC,GO:0005840,ribosome,2,S1;S1/noIEA,B1;B4,0.016078808950346277,5.929481481481481,True
+GO:BP,GO:0007276,gamete generation,1,S4:PC-T_sex_male_high,B1,0.016561471387918535,12.04007285974499,True
+GO:BP,GO:0048609,multicellular organismal reproductive process,1,S4:PC-T_sex_male_high,B1,0.016561471387918535,10.747967479674795,True
+GO:BP,GO:0006412,translation,2,S1;S4:PC-T_sex_male_high,B1;B4,0.016561471387918535,11.90990990990991,True
+GO:BP,GO:0160307,protein biosynthetic process,2,S1;S4:PC-T_sex_male_high,B1;B4,0.016561471387918535,11.90990990990991,True
+GO:BP,GO:0002694,regulation of leukocyte activation,1,S4:PC-B_neutrophil_granule,B1,0.017310038105031206,6.148837209302326,True
+GO:BP,GO:0019953,sexual reproduction,1,S4:PC-T_sex_male_high,B1,0.018050005843742084,9.142461964038727,True
+GO:BP,GO:0050866,negative regulation of cell activation,1,S4:PC-B_neutrophil_granule,B1,0.018441751045199288,11.596491228070176,True
+GO:BP,GO:1904062,regulation of monoatomic cation transmembrane transport,1,S4:PC-B_neutrophil_granule,B1,0.019001478070025325,11.299145299145298,True
+GO:BP,GO:0032103,positive regulation of response to external stimulus,1,S4:PC-B_neutrophil_granule,B1,0.019001478070025325,5.888641425389755,True
+Reactome,R-HSA-9958863,SLC-mediated transport of amino acids,1,S2,B1,0.019321774728412844,12.13957759412305,True
+GO:BP,GO:0071345,cellular response to cytokine stimulus,1,S4:PC-B_neutrophil_granule,B1,0.019327794642992335,5.798245614035088,True
+Reactome,R-HSA-9837999,Mitochondrial protein degradation,2,S1;S2,B1;B4,0.02022286553288703,10.64468085106383,True
+Reactome,R-HSA-9692914,SARS-CoV-1-host interactions,2,S1;S2,B1;B4,0.02022286553288703,10.422916666666667,True
+Reactome,R-HSA-9937383,Mitochondrial ribosome-associated quality control,2,S1;S2,B1;B4,0.02022286553288703,11.370454545454546,True
+Reactome,R-HSA-9678108,SARS-CoV-1 Infection,2,S1;S2,B1;B4,0.02022286553288703,9.395305164319248,True
+Reactome,R-HSA-5368286,Mitochondrial translation initiation,2,S1;S2,B1;B4,0.02022286553288703,11.634883720930233,True
+Reactome,R-HSA-5389840,Mitochondrial translation elongation,2,S1;S2,B1;B4,0.02022286553288703,11.634883720930233,True
+Reactome,R-HSA-5419276,Mitochondrial translation termination,1,S1,B4,0.02022286553288703,10.006,True
+GO:BP,GO:0034765,regulation of monoatomic ion transmembrane transport,1,S4:PC-B_neutrophil_granule,B1,0.02034978319573541,10.682828282828282,True
+GO:BP,GO:0001934,positive regulation of protein phosphorylation,1,S4:PC-B_neutrophil_granule,B1,0.02034978319573541,10.682828282828282,True
+Reactome,R-HSA-9920588,Dengue virus activates/modulates innate and adaptive immune responses,2,S1;S2,B1;B4,0.02073027593390602,21.518279569892474,True
+Reactome,R-HSA-9924644,Developmental Lineages of the Mammary Gland,1,S2,B1,0.0208826116467741,11.611769872639439,True
+GO:BP,GO:0050865,regulation of cell activation,1,S4:PC-B_neutrophil_granule,B1,0.020963026217563224,5.566315789473685,True
+Reactome,R-HSA-5368287,Mitochondrial translation,1,S1,B4,0.021682437018206675,9.014414414414414,True
+GO:CC,GO:0036464,cytoplasmic ribonucleoprotein granule,1,S4:PC-B_neutrophil_granule,B1,0.02240600051918385,8.515297906602255,True
+GO:BP,GO:0048598,embryonic morphogenesis,1,S4:PC-B_neutrophil_granule,B1,0.023307358111573608,9.84729981378026,True
+GO:BP,GO:0042327,positive regulation of phosphorylation,1,S4:PC-B_neutrophil_granule,B1,0.023831613849075624,9.684981684981686,True
+GO:BP,GO:0045937,positive regulation of phosphate metabolic process,1,S4:PC-B_neutrophil_granule,B1,0.024356365757411926,9.527927927927928,True
+Reactome,R-HSA-5689896,Ovarian tumor domain proteases,2,S1;S2,B1;B4,0.025299736776422773,17.55438596491228,True
+Reactome,R-HSA-9692916,SARS-CoV-1 activates/modulates innate immune responses,1,S1,B4,0.025632995721080753,16.676666666666666,True
+GO:BP,GO:0042330,taxis,1,S4:PC-B_neutrophil_granule,B1,0.026437159162112943,8.993197278911564,True
+GO:BP,GO:0006935,chemotaxis,1,S4:PC-B_neutrophil_granule,B1,0.026437159162112943,8.993197278911564,True
+GO:CC,GO:0005759,mitochondrial matrix,1,S1/noIEA,B1,0.027190402601435463,3.23340321453529,True
+GO:BP,GO:0040011,locomotion,1,S4:PC-B_neutrophil_granule,B1,0.027475190573632128,8.769485903814262,True
+GO:BP,GO:0060760,positive regulation of response to cytokine stimulus,1,S1,B4,0.030931925603967163,15.634375,True
+GO:BP,GO:0071637,regulation of monocyte chemotactic protein-1 production,1,S1,B4,0.030931925603967163,37.05925925925926,True
+GO:BP,GO:0060759,regulation of response to cytokine stimulus,1,S1,B4,0.030931925603967163,7.756589147286822,True
+GO:BP,GO:0060340,positive regulation of type I interferon-mediated signaling pathway,1,S1,B4,0.030931925603967163,37.05925925925926,True
+GO:BP,GO:0001961,positive regulation of cytokine-mediated signaling pathway,1,S1,B4,0.030931925603967163,17.55438596491228,True
+GO:BP,GO:1903579,negative regulation of ATP metabolic process,1,S1,B4,0.030931925603967163,31.765079365079362,True
+GO:BP,GO:0001959,regulation of cytokine-mediated signaling pathway,1,S1,B4,0.030931925603967163,8.286542443064182,True
+GO:BP,GO:0006783,heme biosynthetic process,1,S1,B4,0.03117820294486681,29.002898550724638,True
+GO:BP,GO:1900543,negative regulation of purine nucleotide metabolic process,1,S1,B4,0.03117820294486681,27.794444444444448,True
+GO:BP,GO:0045980,negative regulation of nucleotide metabolic process,1,S1,B4,0.03117820294486681,27.794444444444448,True
+GO:BP,GO:0033014,tetrapyrrole biosynthetic process,1,S1,B4,0.03291513238831957,25.656410256410254,True
+GO:BP,GO:0006779,porphyrin-containing compound biosynthetic process,1,S1,B4,0.03291513238831957,25.656410256410254,True
+Reactome,R-HSA-112310,Neurotransmitter release cycle,1,S2,B1,0.03385591016539158,8.902356902356903,True
+GO:BP,GO:0043269,regulation of monoatomic ion transport,1,S4:PC-B_neutrophil_granule,B1,0.03471993121518562,7.697234352256187,True
+GO:BP,GO:1903131,mononuclear cell differentiation,1,S4:PC-B_neutrophil_granule,B1,0.03471993121518562,7.663768115942029,True
+GO:BP,GO:0022409,positive regulation of cell-cell adhesion,1,S4:PC-B_neutrophil_granule,B1,0.03524473398363056,7.565092989985694,True
+GO:BP,GO:0043085,positive regulation of catalytic activity,1,S4:PC-B_neutrophil_granule,B1,0.03524473398363056,7.532763532763533,True
+GO:BP,GO:0104004,cellular response to environmental stimulus,1,S4:PC-B_neutrophil_granule,B1,0.03547341963464367,7.406162464985995,True
+GO:BP,GO:0034762,regulation of transmembrane transport,1,S4:PC-B_neutrophil_granule,B1,0.03547341963464367,7.437412095639943,True
+GO:BP,GO:0071214,cellular response to abiotic stimulus,1,S4:PC-B_neutrophil_granule,B1,0.03547341963464367,7.406162464985995,True
+GO:CC,GO:0001772,immunological synapse,1,S1,B4,0.035888620094231063,12.586163522012578,True
+Reactome,R-HSA-68886,M Phase,1,S2,B1,0.036352520965276844,2.4794362725397208,True
+GO:CC,GO:0005743,mitochondrial inner membrane,1,S1/noIEA,B1,0.037742983353749045,3.125295508274232,True
+Reactome,R-HSA-9986646,Cotranslational targeting of proteins to the endoplasmic reticulum,1,S1,B4,0.0383663146857934,6.332911392405064,True
+Reactome,R-HSA-447115,Interleukin-12 family signaling,1,S1,B4,0.0383663146857934,11.911904761904761,True
+Reactome,R-HSA-9694516,SARS-CoV-2 Infection,1,S1,B4,0.0383663146857934,4.417660044150111,True
+GO:MF,GO:0120283,protein serine/threonine kinase binding,1,S1,B4,0.03886033607559519,23.002298850574714,True
+GO:MF,GO:0030551,cyclic nucleotide binding,1,S1,B4,0.03886033607559519,22.235555555555553,True
+GO:MF,GO:0003735,structural constituent of ribosome,1,S1,B4,0.03886033607559519,8.235390946502058,True
+KEGG,hsa03010,Ribosome,1,S1,B4,0.040343856610927986,7.580303030303031,True
+GO:BP,GO:0051051,negative regulation of transport,1,S4:PC-B_neutrophil_granule,B1,0.04140788775043386,6.7794871794871785,True
+GO:CC,GO:0101003,ficolin-1-rich granule membrane,1,S1,B4,0.04146146118959381,11.306214689265536,True
+GO:BP,GO:0010563,negative regulation of phosphorus metabolic process,1,S1,B4,0.04228214611727452,20.214141414141412,True
+GO:BP,GO:0030041,actin filament polymerization,1,S1,B4,0.04228214611727452,21.518279569892474,True
+GO:BP,GO:0032543,mitochondrial translation,1,S1,B4,0.04228214611727452,9.17981651376147,True
+GO:BP,GO:0002230,positive regulation of defense response to virus by host,1,S1,B4,0.04228214611727452,21.518279569892474,True
+Reactome,R-HSA-9821993,Replacement of protamines by nucleosomes in the male pronucleus,1,S2,B1,0.04263545620581143,7.630591630591631,True
+Reactome,R-HSA-5689901,Metalloprotease DUBs,1,S2,B1,0.04263545620581143,7.630591630591631,True
+GO:BP,GO:0046148,pigment biosynthetic process,1,S1,B4,0.043037763992954635,19.619607843137256,True
+GO:BP,GO:0002521,leukocyte differentiation,1,S4:PC-B_neutrophil_granule,B1,0.04401315360785653,6.5283950617283955,True
+GO:BP,GO:0046006,regulation of activated T cell proliferation,1,S1,B4,0.044026106804312896,18.02882882882883,True
+Reactome,R-HSA-9024446,NR1H2 and NR1H3-mediated signaling,1,S2,B1,0.04402653473291121,7.418630751964086,True
+Reactome,R-HSA-9734779,Developmental Cell Lineages of the Integumentary System,1,S2,B1,0.04402653473291121,7.418630751964086,True
+GO:BP,GO:0010817,regulation of hormone levels,1,S4:PC-B_neutrophil_granule,B1,0.04455144168475722,6.456654456654457,True
+GO:BP,GO:0031401,positive regulation of protein modification process,1,S4:PC-B_neutrophil_granule,B1,0.045088276471103965,6.386473429951691,True
+GO:BP,GO:0032102,negative regulation of response to external stimulus,1,S4:PC-B_neutrophil_granule,B1,0.04622109030818097,6.272835112692764,True
+GO:BP,GO:1903037,regulation of leukocyte cell-cell adhesion,1,S4:PC-B_neutrophil_granule,B1,0.047054663897551655,6.184795321637427,True
+GO:CC,GO:0019866,organelle inner membrane,1,S1/noIEA,B1,0.04707313939347051,2.899122807017544,True
+Reactome,R-HSA-5696394,DNA Damage Recognition in GG-NER,1,S2,B1,0.047226798793590964,7.028176501860713,True
+GO:BP,GO:0002833,positive regulation of response to biotic stimulus,1,S4:PC-B_neutrophil_granule,B1,0.048417749804851584,6.036529680365296,True
+GO:BP,GO:0001932,regulation of protein phosphorylation,1,S4:PC-B_neutrophil_granule,B1,0.048417749804851584,6.036529680365296,True
+GO:BP,GO:0060338,regulation of type I interferon-mediated signaling pathway,1,S1,B4,0.049612249782736935,16.676666666666666,True
+GO:BP,GO:0050691,regulation of defense response to virus by host,1,S1,B4,0.04974089521808939,15.882539682539681,True
+GO:BP,GO:0042168,heme metabolic process,1,S1,B4,0.04974089521808939,16.26991869918699,True
+GO:BP,GO:0032728,positive regulation of interferon-beta production,1,S1,B4,0.04974089521808939,15.882539682539681,True

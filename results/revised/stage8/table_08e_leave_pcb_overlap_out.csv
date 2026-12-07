@@ -1,0 +1,142 @@
+gene_set,database,background,term_id,term_name,subset_removed,genes_removed,n_input_genes_before,n_input_genes_after,n_set_before,n_set_after,p_adj_before,p_adj_after,still_significant
+S1,GO:BP,B1,GO:0071360,cellular response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.007111088800032693,0.13172537303287576,False
+S1,GO:BP,B1,GO:0071359,cellular response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.007111088800032693,0.13172537303287576,False
+S1,GO:BP,B1,GO:0043330,response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.00952678947422632,0.13172537303287576,False
+S1,GO:BP,B1,GO:0043331,response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.010992907488897797,0.13172537303287576,False
+S1,GO:BP,B2,GO:0071360,cellular response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.008561918690410257,0.1390939804130327,False
+S1,GO:BP,B2,GO:0071359,cellular response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.008561918690410257,0.1390939804130327,False
+S1,GO:BP,B2,GO:0043330,response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.01146245659454708,0.1390939804130327,False
+S1,GO:BP,B2,GO:0043331,response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.013219531968665174,0.1390939804130327,False
+S1,GO:BP,B3:welch_t,GO:0071360,cellular response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.007111088800032693,0.13172537303287576,False
+S1,GO:BP,B3:welch_t,GO:0071359,cellular response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.007111088800032693,0.13172537303287576,False
+S1,GO:BP,B3:welch_t,GO:0043330,response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.00952678947422632,0.13172537303287576,False
+S1,GO:BP,B3:welch_t,GO:0043331,response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.010992907488897797,0.13172537303287576,False
+S1,GO:BP,B4,GO:0071360,cellular response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.0024298147680779343,0.06841872718743582,False
+S1,GO:BP,B4,GO:0071359,cellular response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.0024298147680779343,0.06841872718743582,False
+S1,GO:BP,B4,GO:0043330,response to exogenous dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.0136398939087042,0.06868560888090763,False
+S1,GO:BP,B4,GO:0043331,response to dsRNA,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.014035531427345472,0.06885159048453135,False
+S1,GO:BP,B4,GO:0001961,positive regulation of cytokine-mediated signaling pathway,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.030931925603967163,0.08157403434855683,False
+S1,GO:BP,B4,GO:0060760,positive regulation of response to cytokine stimulus,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.030931925603967163,0.08683251364259627,False
+S1,GO:BP,B4,GO:0060340,positive regulation of type I interferon-mediated signaling pathway,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.030931925603967163,0.06841872718743582,False
+S1,GO:BP,B4,GO:0071637,regulation of monocyte chemotactic protein-1 production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,1,60,58,0.030931925603967163,0.1508867159405575,False
+S1,GO:BP,B4,GO:0001959,regulation of cytokine-mediated signaling pathway,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,3,60,58,0.030931925603967163,0.08157403434855683,False
+S1,GO:BP,B4,GO:0032680,regulation of tumor necrosis factor production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.030931925603967163,0.18318264237143156,False
+S1,GO:BP,B4,GO:0060759,regulation of response to cytokine stimulus,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,3,60,58,0.030931925603967163,0.08175211796962453,False
+S1,GO:BP,B4,GO:0140367,antibacterial innate immune response,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,1,60,58,0.030931925603967163,0.15776047384415895,False
+S1,GO:BP,B4,GO:1903579,negative regulation of ATP metabolic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.030931925603967163,0.06841872718743582,False
+S1,GO:BP,B4,GO:1903555,regulation of tumor necrosis factor superfamily cytokine production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.030931925603967163,0.18408752113341265,False
+S1,GO:BP,B4,GO:0006783,heme biosynthetic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03117820294486681,0.06841872718743582,False
+S1,GO:BP,B4,GO:0032642,regulation of chemokine production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,2,60,58,0.03117820294486681,0.10918305483899514,False
+S1,GO:BP,B4,GO:0045980,negative regulation of nucleotide metabolic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03117820294486681,0.06841872718743582,False
+S1,GO:BP,B4,GO:1900543,negative regulation of purine nucleotide metabolic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03117820294486681,0.06841872718743582,False
+S1,GO:BP,B4,GO:0006779,porphyrin-containing compound biosynthetic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03291513238831957,0.06841872718743582,False
+S1,GO:BP,B4,GO:0033014,tetrapyrrole biosynthetic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03291513238831957,0.06841872718743582,False
+S1,GO:BP,B4,GO:0002230,positive regulation of defense response to virus by host,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04228214611727452,0.06868560888090763,False
+S1,GO:BP,B4,GO:0030041,actin filament polymerization,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04228214611727452,0.06868560888090763,False
+S1,GO:BP,B4,GO:0032543,mitochondrial translation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.04228214611727452,0.06868560888090763,False
+S1,GO:BP,B4,GO:0010563,negative regulation of phosphorus metabolic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04228214611727452,0.06868560888090763,False
+S1,GO:BP,B4,GO:0032760,positive regulation of tumor necrosis factor production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,1,60,58,0.04228214611727452,0.3332808453457764,False
+S1,GO:BP,B4,GO:0046148,pigment biosynthetic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.043037763992954635,0.06868560888090763,False
+S1,GO:BP,B4,GO:1903557,positive regulation of tumor necrosis factor superfamily cytokine production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,1,60,58,0.04325334001456595,0.3388607171028752,False
+S1,GO:BP,B4,GO:0006412,translation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,5,60,58,0.044026106804312896,0.06868560888090763,False
+S1,GO:BP,B4,GO:0160307,protein biosynthetic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,5,60,58,0.044026106804312896,0.06868560888090763,False
+S1,GO:BP,B4,GO:0046006,regulation of activated T cell proliferation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.044026106804312896,0.06868560888090763,False
+S1,GO:BP,B4,GO:0060338,regulation of type I interferon-mediated signaling pathway,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.049612249782736935,0.06885159048453135,False
+S1,GO:BP,B4,GO:0042168,heme metabolic process,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04974089521808939,0.06885159048453135,False
+S1,GO:BP,B4,GO:0032728,positive regulation of interferon-beta production,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04974089521808939,0.06885159048453135,False
+S1,GO:BP,B4,GO:0050691,regulation of defense response to virus by host,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04974089521808939,0.06885159048453135,False
+S1,GO:CC,B1,GO:0035580,specific granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,3,60,58,0.00048533054728217543,0.04896543237529997,True
+S1,GO:CC,B1,GO:0070820,tertiary granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001245754320299059,0.05174427657256382,False
+S1,GO:CC,B1,GO:0042581,specific granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001245754320299059,0.05174427657256382,False
+S1,GO:CC,B1,GO:1904724,tertiary granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.001245754320299059,0.09498491956535039,False
+S1,GO:CC,B1,GO:0034774,secretory granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B1,GO:0000315,organellar large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.011958639332081517,0.04637774337491978,True
+S1,GO:CC,B1,GO:0005762,mitochondrial large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.011958639332081517,0.04637774337491978,True
+S1,GO:CC,B1,GO:0031983,vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B1,GO:0000313,organellar ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.03618795400772865,0.05174427657256382,False
+S1,GO:CC,B1,GO:0005761,mitochondrial ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.03618795400772865,0.05174427657256382,False
+S1,GO:CC,B1,GO:0044391,ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.0412478504043648,0.052928490975529326,False
+S1,GO:CC,B1,GO:0098798,mitochondrial protein-containing complex,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.0412478504043648,0.052928490975529326,False
+S1,GO:CC,B2,GO:0035580,specific granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,3,60,58,0.000538620212027013,0.05249041828776432,False
+S1,GO:CC,B2,GO:0070820,tertiary granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001550087386059418,0.060777044571595766,False
+S1,GO:CC,B2,GO:0042581,specific granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001550087386059418,0.060777044571595766,False
+S1,GO:CC,B2,GO:1904724,tertiary granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.001550087386059418,0.10430491799730629,False
+S1,GO:CC,B2,GO:0034774,secretory granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.013707182950580547,0.1257870864224001,False
+S1,GO:CC,B2,GO:0000315,organellar large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.013707182950580547,0.05249041828776432,False
+S1,GO:CC,B2,GO:0005762,mitochondrial large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.013707182950580547,0.05249041828776432,False
+S1,GO:CC,B2,GO:0031983,vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.013707182950580547,0.1257870864224001,False
+S1,GO:CC,B2,GO:0060205,cytoplasmic vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.013707182950580547,0.1257870864224001,False
+S1,GO:CC,B2,GO:0000313,organellar ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.04248451259989017,0.060777044571595766,False
+S1,GO:CC,B2,GO:0005761,mitochondrial ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.04248451259989017,0.060777044571595766,False
+S1,GO:CC,B3:welch_t,GO:0035580,specific granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,3,60,58,0.00048533054728217543,0.04896543237529997,True
+S1,GO:CC,B3:welch_t,GO:0070820,tertiary granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001245754320299059,0.05174427657256382,False
+S1,GO:CC,B3:welch_t,GO:0042581,specific granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001245754320299059,0.05174427657256382,False
+S1,GO:CC,B3:welch_t,GO:1904724,tertiary granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.001245754320299059,0.09498491956535039,False
+S1,GO:CC,B3:welch_t,GO:0034774,secretory granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B3:welch_t,GO:0000315,organellar large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.011958639332081517,0.04637774337491978,True
+S1,GO:CC,B3:welch_t,GO:0005762,mitochondrial large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.011958639332081517,0.04637774337491978,True
+S1,GO:CC,B3:welch_t,GO:0031983,vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B3:welch_t,GO:0060205,cytoplasmic vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.011958639332081517,0.12125655163072767,False
+S1,GO:CC,B3:welch_t,GO:0000313,organellar ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.03618795400772865,0.05174427657256382,False
+S1,GO:CC,B3:welch_t,GO:0005761,mitochondrial ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.03618795400772865,0.05174427657256382,False
+S1,GO:CC,B3:welch_t,GO:0044391,ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.0412478504043648,0.052928490975529326,False
+S1,GO:CC,B3:welch_t,GO:0098798,mitochondrial protein-containing complex,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.0412478504043648,0.052928490975529326,False
+S1,GO:CC,B4,GO:0035580,specific granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,3,60,58,6.032483146028907e-05,0.01106433211751087,True
+S1,GO:CC,B4,GO:0042581,specific granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.00014968037154919282,0.01106433211751087,True
+S1,GO:CC,B4,GO:0070820,tertiary granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.00014968037154919282,0.01106433211751087,True
+S1,GO:CC,B4,GO:1904724,tertiary granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.0002683098886675586,0.04290252369560155,True
+S1,GO:CC,B4,GO:0034774,secretory granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.002946977971897631,0.04641180620039428,True
+S1,GO:CC,B4,GO:0060205,cytoplasmic vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.002946977971897631,0.04641180620039428,True
+S1,GO:CC,B4,GO:0031983,vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.002946977971897631,0.04641180620039428,True
+S1,GO:CC,B4,GO:0000315,organellar large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.002946977971897631,0.01106433211751087,True
+S1,GO:CC,B4,GO:0005762,mitochondrial large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.002946977971897631,0.01106433211751087,True
+S1,GO:CC,B4,GO:0044391,ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.00868090402428562,0.01106433211751087,True
+S1,GO:CC,B4,GO:0000313,organellar ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.00868090402428562,0.01106433211751087,True
+S1,GO:CC,B4,GO:0005761,mitochondrial ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.00868090402428562,0.01106433211751087,True
+S1,GO:CC,B4,GO:0098798,mitochondrial protein-containing complex,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.00868090402428562,0.01106433211751087,True
+S1,GO:CC,B4,GO:0015934,large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.0159466863320276,0.01941158498425942,True
+S1,GO:CC,B4,GO:0005840,ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.016078808950346277,0.01941158498425942,True
+S1,GO:CC,B4,GO:0001772,immunological synapse,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.035888620094231063,0.04290252369560155,True
+S1,GO:CC,B4,GO:0101003,ficolin-1-rich granule membrane,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.04146146118959381,0.04641180620039428,True
+S1,GO:MF,B4,GO:0003735,structural constituent of ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.03886033607559519,0.03635909905617086,True
+S1,GO:MF,B4,GO:0120283,protein serine/threonine kinase binding,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03886033607559519,0.03635909905617086,True
+S1,GO:MF,B4,GO:0030551,cyclic nucleotide binding,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.03886033607559519,0.03635909905617086,True
+S1,KEGG,B4,hsa03010,Ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.040343856610927986,0.03558227507587087,True
+S1,Reactome,B1,R-HSA-6798695,Neutrophil degranulation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,9,7,60,58,0.008415517414166815,0.05112460901368572,False
+S1,Reactome,B2,R-HSA-6798695,Neutrophil degranulation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,9,7,60,58,0.011059047467969835,0.05727577042603684,False
+S1,Reactome,B3:welch_t,R-HSA-6798695,Neutrophil degranulation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,9,7,60,58,0.008415517414166815,0.05112460901368572,False
+S1,Reactome,B4,R-HSA-6798695,Neutrophil degranulation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,9,7,60,58,0.000461101424986875,0.018366514295033207,True
+S1,Reactome,B4,R-HSA-9678108,SARS-CoV-1 Infection,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-5368286,Mitochondrial translation initiation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-5389840,Mitochondrial translation elongation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-9937383,Mitochondrial ribosome-associated quality control,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-9837999,Mitochondrial protein degradation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-9692914,SARS-CoV-1-host interactions,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-5419276,Mitochondrial translation termination,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.02022286553288703,0.018366618427192744,True
+S1,Reactome,B4,R-HSA-9920588,Dengue virus activates/modulates innate and adaptive immune responses,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.02073027593390602,0.01939725509216721,True
+S1,Reactome,B4,R-HSA-5368287,Mitochondrial translation,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.021682437018206675,0.019708074605546917,True
+S1,Reactome,B4,R-HSA-5689896,Ovarian tumor domain proteases,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.025299736776422773,0.023683793440505897,True
+S1,Reactome,B4,R-HSA-9692916,SARS-CoV-1 activates/modulates innate immune responses,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.025632995721080753,0.023998918538969082,True
+S1,Reactome,B4,R-HSA-5688426,Deubiquitination,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.03612418926535137,0.0321151469533462,True
+S1,Reactome,B4,R-HSA-9986646,Cotranslational targeting of proteins to the endoplasmic reticulum,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.0383663146857934,0.03450008146313938,True
+S1,Reactome,B4,R-HSA-447115,Interleukin-12 family signaling,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,2,2,60,58,0.0383663146857934,0.03450008146313938,True
+S1,Reactome,B4,R-HSA-9694516,SARS-CoV-2 Infection,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.0383663146857934,0.03450008146313938,True
+S1/noIEA,GO:CC,B1,GO:0035580,specific granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,5,3,60,58,0.00039781192400178316,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0070820,tertiary granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001021110098605786,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0042581,specific granule,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.001021110098605786,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:1904724,tertiary granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,2,60,58,0.001021110098605786,0.0700661566511612,False
+S1/noIEA,GO:CC,B1,GO:0034774,secretory granule lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.009457477586341197,0.0921067795953831,False
+S1/noIEA,GO:CC,B1,GO:0000315,organellar large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.009457477586341197,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0005762,mitochondrial large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.009457477586341197,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0031983,vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.009457477586341197,0.0921067795953831,False
+S1/noIEA,GO:CC,B1,GO:0060205,cytoplasmic vesicle lumen,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,4,60,58,0.009457477586341197,0.0921067795953831,False
+S1/noIEA,GO:CC,B1,GO:0005759,mitochondrial matrix,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,7,7,60,58,0.027190402601435463,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0000313,organellar ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.027190402601435463,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0005761,mitochondrial ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.027190402601435463,0.03711167377130602,True
+S1/noIEA,GO:CC,B1,GO:0044391,ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.03020463336605189,0.037556752921776695,True
+S1/noIEA,GO:CC,B1,GO:0098798,mitochondrial protein-containing complex,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.03020463336605189,0.037556752921776695,True
+S1/noIEA,GO:CC,B1,GO:0015934,large ribosomal subunit,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,3,3,60,58,0.037742983353749045,0.04562559645279619,True
+S1/noIEA,GO:CC,B1,GO:0005743,mitochondrial inner membrane,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,6,60,58,0.037742983353749045,0.04562559645279619,True
+S1/noIEA,GO:CC,B1,GO:0005840,ribosome,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,4,4,60,58,0.04509558158207744,0.05180896067638583,False
+S1/noIEA,GO:CC,B1,GO:0019866,organelle inner membrane,"genes shared with Stage 7 PC-B (CAMP, MMP8)",CAMP;MMP8,6,6,60,58,0.04707313939347051,0.05180896067638583,False

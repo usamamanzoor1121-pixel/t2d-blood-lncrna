@@ -1,0 +1,297 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "EXT_ID:25605792 AND SRC:MED",
+  "internalQuery": "EXT_ID:25605792 AND SRC:MED",
+  "resultType": "CORE",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "25605792",
+    "source": "MED",
+    "pmid": "25605792",
+    "pmcid": "PMC4402510",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC4402510"
+     ]
+    },
+    "doi": "10.1093/nar/gkv007",
+    "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies.",
+    "authorString": "Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, Smyth GK.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Ritchie ME",
+       "lastName": "Ritchie",
+       "firstName": "Matthew E",
+       "initials": "ME",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7383-0609"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Molecular Medicine Division, The Walter and Eliza Hall Institute of Medical Research, 1G Royal Parade, Parkville, Victoria 3052, Australia Department of Mathematics and Statistics, The University of Melbourne, Parkville, Victoria 3010, Australia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Phipson B",
+       "lastName": "Phipson",
+       "firstName": "Belinda",
+       "initials": "B",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-1711-7454"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Murdoch Childrens Research Institute, Royal Children's Hospital, 50 Flemington Road, Parkville, Victoria 3052, Australia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Wu D",
+       "lastName": "Wu",
+       "firstName": "Di",
+       "initials": "D",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Statistics, Harvard University, 1 Oxford Street, Cambridge, MA 02138-2901, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Hu Y",
+       "lastName": "Hu",
+       "firstName": "Yifang",
+       "initials": "Y",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, 1G Royal Parade, Parkville, Victoria 3052, Australia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Law CW",
+       "lastName": "Law",
+       "firstName": "Charity W",
+       "initials": "CW",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-6082-6814"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute of Molecular Life Sciences, University of Zurich, Winterthurerstrasse 190, Zurich 8057, Switzerland."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Shi W",
+       "lastName": "Shi",
+       "firstName": "Wei",
+       "initials": "W",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, 1G Royal Parade, Parkville, Victoria 3052, Australia Department of Computing and Information Systems, The University of Melbourne, Parkville, Victoria 3010, Australia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Smyth GK",
+       "lastName": "Smyth",
+       "firstName": "Gordon K",
+       "initials": "GK",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-9221-2892"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Mathematics and Statistics, The University of Melbourne, Parkville, Victoria 3010, Australia Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, 1G Royal Parade, Parkville, Victoria 3052, Australia smyth@wehi.edu.au."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-6082-6814"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-9221-2892"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-1711-7454"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7383-0609"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "supporting_data",
+      "related_data",
+      "wikipedia"
+     ]
+    },
+    "journalInfo": {
+     "issue": "7",
+     "volume": "43",
+     "journalIssueId": 2276435,
+     "dateOfPublication": "2015 Apr",
+     "monthOfPublication": 4,
+     "yearOfPublication": 2015,
+     "journal": {
+      "medlineAbbreviation": "Nucleic Acids Res",
+      "title": "Nucleic acids research",
+      "essn": "1362-4962",
+      "issn": "0305-1048",
+      "nlmid": "0411011",
+      "isoabbreviation": "Nucleic Acids Res"
+     },
+     "printPublicationDate": "2015-04-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "e47",
+    "abstractText": "limma is an R/Bioconductor software package that provides an integrated solution for analysing data from gene expression experiments. It contains rich features for handling complex experimental designs and for information borrowing to overcome the problem of small sample sizes. Over the past decade, limma has been a popular choice for gene discovery through differential expression analyses of microarray and high-throughput PCR data. The package contains particularly strong facilities for reading, normalizing and exploring such data. Recently, the capabilities of limma have been significantly expanded in two important directions. First, the package can now perform both differential expression and differential splicing analyses of RNA sequencing (RNA-seq) data. All the downstream analysis tools previously restricted to microarray data are now available for RNA-seq as well. These capabilities allow users to analyse both RNA-seq and microarray data with very similar pipelines. Second, the package is now able to go past the traditional gene-wise expression analyses in a variety of ways, analysing expression profiles in terms of co-regulated sets of genes or in terms of higher-order expression signatures. This provides enhanced possibilities for biological interpretation of gene expression differences. This article reviews the philosophy and design of the limma package, summarizing both new and historical features, with an emphasis on recent enhancements and features that have not been previously described.",
+    "affiliation": "Molecular Medicine Division, The Walter and Eliza Hall Institute of Medical Research, 1G Royal Parade, Parkville, Victoria 3052, Australia Department of Mathematics and Statistics, The University of Melbourne, Parkville, Victoria 3010, Australia.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print-Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Oligonucleotide Array Sequence Analysis"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Sequence Analysis, RNA"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Gene Expression Regulation"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Software"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Unpaywall",
+       "url": "https://academic.oup.com/nar/article-pdf/43/7/e47/7207289/gkv007.pdf"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1093/nar/gkv007"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC4402510"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC4402510?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 33479,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "Y",
+    "dbCrossReferenceList": {
+     "dbName": [
+      "EMBL"
+     ]
+    },
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "geo"
+     ]
+    },
+    "dateOfCompletion": "2015-07-07",
+    "dateOfCreation": "2015-01-22",
+    "dateOfRevision": "2025-05-30",
+    "electronicPublicationDate": "2015-01-20",
+    "firstPublicationDate": "2015-01-20",
+    "firstIndexDate": "2015-01-22",
+    "fullTextReceivedDate": "2020-07-10",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:07.279749+00:00",
+ "_query": "EXT_ID:25605792 AND SRC:MED"
+}

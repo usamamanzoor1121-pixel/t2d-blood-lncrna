@@ -1,0 +1,8 @@
+approach,n_genes,n_fdr_lt_0_05,median_abs_log2FC,design,matched_universe_size,cohorts
+pooled_no_correction,7942,723,0.151099699631153,pooled (all samples as one experiment),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+meta_analysis_fixed_effect_welch_t,7942,124,0.05021218304770585,per-cohort meta-analysis (effect must hold in each cohort),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+pooled_combat_seq,7942,59,0.0629801868361992,pooled (all samples as one experiment),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+meta_analysis_fixed_effect_edgeR,7942,1,0.04127883226770425,per-cohort meta-analysis (effect must hold in each cohort),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+meta_analysis_fixed_effect_DESeq2,7942,1,0.04064184594633865,per-cohort meta-analysis (effect must hold in each cohort),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+meta_analysis_fixed_effect_limma_voom,7942,1,0.041403944513787094,per-cohort meta-analysis (effect must hold in each cohort),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192
+pooled_cohort_covariate,7942,0,0.0581699985815241,pooled (all samples as one experiment),7942,GSE221521;GSE280402;GSE154881;GSE153315;GSE181143;GSE114192

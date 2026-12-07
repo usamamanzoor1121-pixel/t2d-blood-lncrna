@@ -1,0 +1,53 @@
+HGNC approved records: 45,387
+distinct previous symbols : 15,761
+distinct alias symbols    : 43,484
+
+analysed genes                       : 39,541
+  with no GENCODE v44 symbol record  : 1,374
+    resolved to a single current symbol : 936 (68.1%)
+    ambiguous (>1 candidate, left alone): 5
+    unresolved (not in HGNC at all)     : 433
+    via prev_symbol  : 920
+    via alias_symbol : 21
+
+============================================================================================
+SPLIT LOCI: the same gene analysed twice, under two symbol vintages
+============================================================================================
+count: 822
+  with PERFECTLY DISJOINT cohort sets : 808 (98.3%)
+  (disjointness is the signature of a vintage split: no cohort can
+   report a gene under two symbols at once)
+
+the 15 split loci whose deprecated half ranked best in the published analysis:
+deprecated_symbol current_symbol  n_cohorts_old  n_cohorts_new  cohorts_disjoint    p_old  padj_old  conc_old    p_new  padj_new
+            H2AFY      MACROH2A1              3              5              True 0.000006  0.126200  1.000000 0.268778  0.908142
+             SARS          SARS1              3              5              True 0.000063  0.398315  1.000000 0.276715  0.908498
+             HARS          HARS1              3              5              True 0.000511  0.398315  1.000000 0.431495  0.941434
+            CBWD5          ZNG1E              5              3              True 0.001274  0.528952  1.000000 0.145963  0.873794
+           MESDC1         TLNRD1              3              5              True 0.001352  0.529496  1.000000 0.858472  0.991971
+           FAM45B      DENND10P1              3              5              True 0.001403  0.533512  1.000000 0.310084  0.911532
+          CXorf21           TASL              5              3              True 0.001516  0.537906  0.600000 0.690884  0.975716
+           ATP5A1        ATP5F1A              3              5              True 0.002077  0.580290  1.000000 0.038996  0.787235
+             H1FX          H1-10              3              5              True 0.002490  0.603947  0.666667 0.163722  0.883615
+            ASNA1           GET3              3              5              True 0.002699  0.603947  1.000000 0.557043  0.959163
+             CARS          CARS1              3              5              True 0.002715  0.603947  1.000000 0.147554  0.873922
+             NARS          NARS1              3              5              True 0.003321  0.603947  1.000000 0.250016  0.906509
+           AGPAT6          GPAT4              3              5              True 0.003599  0.603947  1.000000 0.658832  0.971142
+         HIST1H3I          H3C11              3              4              True 0.003756  0.603947  1.000000 0.236831  0.902763
+             AIM1         CRYBG1              3              5              True 0.003763  0.603947  0.666667 0.215511  0.898064
+
+split loci whose DEPRECATED half is in the published top 100: 4
+deprecated_symbol current_symbol    p_old  padj_old    p_new  padj_new
+            H2AFY      MACROH2A1 0.000006  0.126200 0.268778  0.908142
+             SARS          SARS1 0.000063  0.398315 0.276715  0.908498
+             HARS          HARS1 0.000511  0.398315 0.431495  0.941434
+            CBWD5          ZNG1E 0.001274  0.528952 0.145963  0.873794
+
+============================================================================================
+VERIFICATION of the H2AFY case against HGNC (not from recollection)
+============================================================================================
+  H2AFY      -> ['MACROH2A1']   (via prev_symbol)
+  H2AFY2     -> ['MACROH2A2']   (via prev_symbol)
+  SARS       -> ['SARS1']   (via prev_symbol)
+  ATP5A1     -> ['ATP5F1A']   (via prev_symbol)
+  HGNC record for MACROH2A1: hgnc_id=HGNC:4740, name='macroH2A.1 histone', prev_symbol='H2AFY', location=5q31.1, ensembl=ENSG00000113648

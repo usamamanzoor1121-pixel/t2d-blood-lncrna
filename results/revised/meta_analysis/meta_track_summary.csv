@@ -1,0 +1,4 @@
+track,n_rows,n_genes,n_sig_fixed_effect_stratum,n_sig_stouffer_stratum,n_sig_fixed_effect_global,cohort_set,bh_method,min_cohorts
+A_protein_coding,86471,13220,186,70,131,GSE221521;GSE280402;GSE154881;GSE153315;GSE184050;GSE181143;GSE114192,Benjamini-Hochberg,3
+B_lncRNA,4785,984,14,18,2,GSE221521;GSE280402;GSE154881;GSE153315;GSE184050;GSE181143;GSE114192,Benjamini-Hochberg,3
+C_combined,96039,15096,213,92,150,GSE221521;GSE280402;GSE154881;GSE153315;GSE184050;GSE181143;GSE114192,Benjamini-Hochberg,3

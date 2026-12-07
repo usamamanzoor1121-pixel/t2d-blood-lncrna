@@ -1,0 +1,314 @@
+{
+ "version": "6.9",
+ "hitCount": 1,
+ "request": {
+  "queryString": "EXT_ID:29141660 AND SRC:MED",
+  "internalQuery": "EXT_ID:29141660 AND SRC:MED",
+  "resultType": "CORE",
+  "cursorMark": "*",
+  "pageSize": 1,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "29141660",
+    "source": "MED",
+    "pmid": "29141660",
+    "pmcid": "PMC5688663",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC5688663"
+     ]
+    },
+    "doi": "10.1186/s13059-017-1349-1",
+    "title": "xCell: digitally portraying the tissue cellular heterogeneity landscape.",
+    "authorString": "Aran D, Hu Z, Butte AJ.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Aran D",
+       "lastName": "Aran",
+       "firstName": "Dvir",
+       "initials": "D",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-6334-5039"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Computational Health Sciences, University of California, San Francisco, California, 94158, USA. dvir.aran@ucsf.edu."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Hu Z",
+       "lastName": "Hu",
+       "firstName": "Zicheng",
+       "initials": "Z",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Computational Health Sciences, University of California, San Francisco, California, 94158, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Butte AJ",
+       "lastName": "Butte",
+       "firstName": "Atul J",
+       "initials": "AJ",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7433-2740"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Computational Health Sciences, University of California, San Francisco, California, 94158, USA. atul.butte@ucsf.edu."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-6334-5039"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7433-2740"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "recommended_reviews"
+     ]
+    },
+    "journalInfo": {
+     "issue": "1",
+     "volume": "18",
+     "journalIssueId": 2612702,
+     "dateOfPublication": "2017 Nov",
+     "monthOfPublication": 11,
+     "yearOfPublication": 2017,
+     "journal": {
+      "medlineAbbreviation": "Genome Biol",
+      "title": "Genome biology",
+      "essn": "1474-760X",
+      "issn": "1474-7596",
+      "nlmid": "100960660",
+      "isoabbreviation": "Genome Biol"
+     },
+     "printPublicationDate": "2017-11-01"
+    },
+    "pubYear": "2017",
+    "pageInfo": "220",
+    "abstractText": "Tissues are complex milieus consisting of numerous cell types. Several recent methods have attempted to enumerate cell subsets from transcriptomes. However, the available methods have used limited sources for training and give only a partial portrayal of the full cellular landscape. Here we present xCell, a novel gene signature-based method, and use it to infer 64 immune and stromal cell types. We harmonized 1822 pure human cell type transcriptomes from various sources and employed a curve fitting approach for linear comparison of cell types and introduced a novel spillover compensation technique for separating them. Using extensive in silico analyses and comparison to cytometry immunophenotyping, we show that xCell outperforms other methods. xCell is available at http://xCell.ucsf.edu/ .",
+    "affiliation": "Institute for Computational Health Sciences, University of California, San Francisco, California, 94158, USA. dvir.aran@ucsf.edu.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Division of Intramural Research, National Institute of Allergy and Infectious Diseases (US)",
+       "grantId": "HHSN272201200028C",
+       "orderIn": 0
+      },
+      {
+       "agency": "National Cancer Institute (US)",
+       "grantId": "U24 CA195858",
+       "orderIn": 0
+      },
+      {
+       "agency": "NIAID NIH HHS",
+       "acronym": "AI",
+       "grantId": "HHSN272201200028C",
+       "orderIn": 0
+      },
+      {
+       "agency": "Gruss Lipper Postdoctoral Fellowship",
+       "orderIn": 0
+      },
+      {
+       "agency": "NCI NIH HHS",
+       "acronym": "CA",
+       "grantId": "U24 CA195858",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Cells",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "Y",
+          "abbreviation": "ME",
+          "qualifierName": "metabolism"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Neoplasms",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "GE",
+          "qualifierName": "genetics"
+         },
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "PA",
+          "qualifierName": "pathology"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Flow Cytometry"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Reproducibility of Results"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Organ Specificity"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Gene Expression Regulation, Neoplastic"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Computer Simulation"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Software"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Transcriptome"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Unpaywall",
+       "url": "https://escholarship.org/uc/item/8s31d521"
+      },
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1186/s13059-017-1349-1"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC5688663"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC5688663?pdf=render"
+      }
+     ]
+    },
+    "commentCorrectionList": {
+     "commentCorrection": [
+      {
+       "source": "PPR",
+       "id": "PPR21657",
+       "type": "Preprint in",
+       "note": "CrossRef Pre-print loader",
+       "orderIn": 10002
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 3865,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "geo",
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2018-06-22",
+    "dateOfCreation": "2017-11-17",
+    "dateOfRevision": "2022-03-16",
+    "electronicPublicationDate": "2017-11-15",
+    "firstPublicationDate": "2017-11-15",
+    "firstIndexDate": "2017-11-16",
+    "fullTextReceivedDate": "2025-02-03",
+    "hasEvaluations": "N"
+   }
+  ]
+ },
+ "_access_datetime_utc": "2026-11-14T07:03:08.159736+00:00",
+ "_query": "EXT_ID:29141660 AND SRC:MED"
+}

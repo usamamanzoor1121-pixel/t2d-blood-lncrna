@@ -1,0 +1,12 @@
+file,present,url,access_date,version,bytes,sha256
+go-basic.obo,True,https://current.geneontology.org/ontology/go-basic.obo,2026-11-13,releases/2026-07-26,32227785,b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc
+goa_human.gaf.gz,True,https://current.geneontology.org/annotations/goa_human.gaf.gz,2026-11-13,"GAF 2.2, generated 2026-05-21T08:10",15041996,db472faff1785878521693af62646546cea6af4a386609dd01c72c0554a46a30
+NCBI2Reactome_All_Levels.txt,True,https://reactome.org/download/current/NCBI2Reactome_All_Levels.txt,2026-11-13,Reactome v98,97248132,272ca73c16eb285be1698e07c81912335a1d3804e125f789f5160dff150be243
+ReactomePathways.txt,True,https://reactome.org/download/current/ReactomePathways.txt,2026-11-13,Reactome v98,1596703,b8103a50d625ffb6acd18cddffcce0ceb0fdf36b19392d104c32bb1fcc7e2f9f
+ReactomePathwaysRelation.txt,True,https://reactome.org/download/current/ReactomePathwaysRelation.txt,2026-11-13,Reactome v98,635604,aa3609ee852442899b400bf4817b36311d820883ecd75259ed77531d93d8f1dc
+kegg_pathway_hsa_list.tsv,True,https://rest.kegg.jp/list/pathway/hsa,2026-11-13,Last update 2026/11/09,22213,9f7233e5aeb75087a33a265905992ca580f83f263985e5d289559aa089851c3a
+kegg_pathway_hsa_link.tsv,True,https://rest.kegg.jp/link/pathway/hsa,2026-11-13,Last update 2026/11/09,934519,3ec243e3a189a81e20fd5034c53de1555dcd80094211938639a56e0e3de97a05
+kegg_info.txt,True,https://rest.kegg.jp/info/kegg,2026-11-13,,811,17cc0c79ca2d1e6c04d0e94e6e823667958c9623a1058061ff0f59a958bf3415
+kegg_info_pathway.txt,True,https://rest.kegg.jp/info/pathway,2026-11-13,,219,524c81c161438e9e309916a5cc6f24d487e5d62c88959221fc8a93b4eccd290d
+reactome_version.txt,True,https://reactome.org/ContentService/data/database/version,2026-11-13,,3,4960a9ce196ee53a9ae6f2b038ebf5bb7949312406eabe79835e766b4a3d0d88
+hgnc_complete_set.txt,True,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,2026-11-13,"HGNC complete set, fetched in Stage 3",17006236,86cc190fcae1abcd77a13ddba9a34327150477f4e3c6bcadd7f445b26dd31246
