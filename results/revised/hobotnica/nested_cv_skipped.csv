@@ -1,0 +1,5 @@
+"cohort","reason"
+"GSE280402","not eligible for nested CV: min group size 8 < 30 (review's threshold)"
+"GSE154881","not eligible for nested CV: min group size 5 < 30 (review's threshold)"
+"GSE153315","not eligible for nested CV: min group size 10 < 30 (review's threshold)"
+"GSE184050","not eligible for nested CV: min group size 25 < 30 (review's threshold)"
